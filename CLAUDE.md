@@ -50,7 +50,8 @@ The app runs only in containers. OCR tools exist only there, so debug the runnin
   2 minutes). Output is `backend/src/main/resources/law/`. Never change a library already loaded: new file name, new migration.
 - `frontend/` React. `Confirm.tsx` is the confirmation screen, `Checks.tsx` the checklist, `Library.tsx` the law library pages,
   `Arguments.tsx` both sides, `Analysis.tsx` the analysis and the judge's findings, `Draft.tsx` the draft order
-  and sentence. `Desk.tsx` puts these in one screen, `#/cases/<no>/summary|analysis|draft|arguments|trace`, with `Papers.tsx` beside them.
+  and sentence. `Shell.tsx` is the header, access bar, footer and case cover (design rules in `docs/ui-plan.md`:
+  no emblem or government name). `Desk.tsx` puts these in one screen, `#/cases/<no>/summary|analysis|draft|arguments|trace`, with `Papers.tsx` beside them.
 - `prompts/extract/` what the extractor is asked, its fields and its answer format. One copy, used by app and agent.
 - `prompts/argue/` instructions and answer formats for every step from issues to draft order, `order-rules.json` (law per outcome), and `defences.json`: the seven defences and their law.
 - `.claude/` the agents (`nyaya-extractor`, `nyaya-counsel`), the `/run-case` skill, and `job-guard.ps1`, which confines an agent to one job folder and logs

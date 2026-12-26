@@ -6,6 +6,7 @@ import { Draft } from './Draft';
 import { actionText, answerText, longDate, nextStep, outcomes, sentenceText, show, sideName, stageName, stateText } from './logic';
 import { Notice } from './main';
 import { Pane, Papers, Source, type Target } from './Papers';
+import { Cover } from './Shell';
 
 const message = (e: unknown) => e instanceof Error ? e.message : 'Something went wrong';
 export type Tab = 'summary' | 'analysis' | 'draft' | 'arguments' | 'trace';
@@ -83,8 +84,8 @@ export function Desk({ reference, tab, me }: { reference: string; tab: Tab; me: 
     arguments: () => <Arguments key={shown} reference={reference} canRun={me.role === 'CLERK' || judge} role={me.role} open={open && !old} round={old ? shown : undefined} tick={tick} changed={changed} />,
     trace: () => <Trace reference={reference} tick={tick} />,
   };
-  return <Pane.Provider value={setTarget}><main className="wide desk"><a href={`#/cases/${reference}`}>Back to {reference}</a>
-    <div className="head"><div><h1>{desk.file.title}</h1><p className="sub">{reference} · {desk.file.courtName}</p></div><p className={`state ${desk.state}`}>{stateText[desk.state]}</p></div>
+  return <Pane.Provider value={setTarget}><main className="wide desk"><a className="back" href="#/">All cases</a>
+    <Cover reference={reference} title={desk.file.title} court={desk.file.courtName} at="desk"><p className={`state ${desk.state}`}>{stateText[desk.state]}</p></Cover>
     <p className="label">AI-assisted draft. Not a judgment.</p>
     <div className={`next ${desk.state}`} role="status"><b>{next.text}</b> {next.tab && next.tab !== tab && <a href={`#/cases/${reference}/${next.tab}`}>{next.link}</a>}{!open && last?.instructions && <p>{last.instructions}</p>}{next.run && <p>In Claude Code, opened on this project folder, type: <code>/run-case {reference}</code></p>}</div>
     {judge && <Actions desk={desk} draft={draft} analysis={analysis} ready={next.ready} done={changed} path={path} />}

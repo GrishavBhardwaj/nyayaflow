@@ -58,7 +58,7 @@ for (const ref of ['GG-2026-002', 'DL-2026-001']) test(`${ref} goes from upload 
     await page.getByRole('link', { name: `Back to ${ref}` }).click();
   }
   await expect(page.locator('.status.CONFIRMED')).toHaveCount(papers);
-  await page.getByRole('link', { name: 'Open checklist' }).click();
+  await page.getByRole('link', { name: 'Checklist' }).click();
   await page.getByRole('button', { name: 'Run checks' }).click();
   await expect(page.locator('.check-row', { hasText: 'Papers agree with each other' })).toContainText('Needs a person'); // the cheque number was changed above
   await expect(page.locator('.check-row', { hasText: 'Complaint not filed late' })).toContainText('Met');
@@ -80,6 +80,7 @@ test('the judge can look but not decide, and only the admin sees the audit log',
 test('pages fit a phone screen', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 812 });
   await signIn(page, 'clerk');
+  await page.getByRole('button', { name: 'Increase text size' }).click(); // the hardest case for a narrow screen
   for (const hash of ['#/', '#/cases/GG-2026-002']) {
     await page.goto('/' + hash);
     await page.waitForLoadState('networkidle');
@@ -114,6 +115,7 @@ test('the checklist shows every way of counting, and works for a judge on a phon
 test('a judge finds law in both languages, and fake citations are blocked', async ({ page }) => {
   await signIn(page, 'judge');
   await page.getByRole('link', { name: 'Law library' }).click();
+  await expect(page.getByRole('heading', { name: 'Law library' })).toBeVisible(); // the case list has a search box too
   await page.getByRole('searchbox').fill('section 143A');
   await page.getByRole('button', { name: 'Search' }).click();
   await expect(page.locator('.hit').first()).toContainText('Negotiable Instruments Act, 1881, Section 143A');
@@ -166,7 +168,8 @@ test.describe.serial('one case, read and then sent back', () => {
 test('both sides argue every issue, every defence is dealt with, and it reads on a phone', async ({ page }) => {
   await signIn(page, 'judge');
   await page.goto('/#/cases/GG-2026-006');
-  await page.getByRole('link', { name: 'Open arguments' }).click();
+  await page.getByRole('link', { name: 'Case desk' }).click();
+  await page.locator('.tabs').getByRole('link', { name: 'Arguments' }).click();
   await expect(page.getByText('AI-assisted draft. Not a judgment.')).toBeVisible();
   await expect(page.getByText(/These are not findings/)).toBeVisible();
   const issues = page.locator('.issue'), n = await issues.count();

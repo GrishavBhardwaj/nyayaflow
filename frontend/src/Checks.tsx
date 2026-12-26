@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { api, post, type CheckResult, type ChecksView, type CheckStep, type Outcome, type Rule } from './api';
 import { longDate, outcomeText, readings, show } from './logic';
 import { Source } from './Library';
+import { Cover } from './Shell';
 import { Notice } from './main';
 
 const message = (e: unknown) => e instanceof Error ? e.message : 'Something went wrong';
@@ -34,7 +35,7 @@ export function Checks({ reference, canRun }: { reference: string; canRun: boole
   async function run() { setBusy(true); setError(''); try { await post(path, {}); await load(); } catch (e) { setError(message(e)); } finally { setBusy(false); } }
   if (!view) return <main>{error ? <Notice>{error}</Notice> : <p>Loading…</p>}</main>;
   const { run: last, results } = view, count = (o: Outcome) => results.filter(r => r.outcome === o).length, unverified = view.rules.some(r => r.status === 'unverified'), disputed = view.rules.filter(r => r.status === 'disputed');
-  return <main><a href={`#/cases/${reference}`}>Back to {reference}</a><div className="head"><div><h1>Checklist</h1><p className="sub">{view.file.title} · {view.file.courtName}</p></div>{canRun && <button className={!last || view.stale ? 'primary' : ''} disabled={busy} onClick={run}>{last ? 'Run again' : 'Run checks'}</button>}</div>
+  return <main><a className="back" href="#/">All cases</a><Cover reference={reference} title={view.file.title} court={view.file.courtName} at="checks" /><div className="head"><h2>Checklist</h2>{canRun && <button className={!last || view.stale ? 'primary' : ''} disabled={busy} onClick={run}>{last ? 'Run again' : 'Run checks'}</button>}</div>
     <p className="label">AI-assisted draft. Not a judgment.</p>{error && <Notice>{error}</Notice>}
     {view.unconfirmed > 0 && <Notice tone="warn">{view.unconfirmed} {view.unconfirmed === 1 ? 'paper is' : 'papers are'} still to be confirmed. Only confirmed facts are checked.</Notice>}
     {!last ? <p>No checks yet. They use confirmed facts and dated rules. No AI is involved.</p> : <>

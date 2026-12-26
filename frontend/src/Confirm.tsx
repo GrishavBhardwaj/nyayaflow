@@ -37,7 +37,7 @@ export function Confirm({ id, canDecide }: { id: string; canDecide: boolean }) {
   const at = (b: Box) => ({ left: `${b[0] * 100}%`, top: `${b[1] * 100}%`, width: `${(b[2] - b[0]) * 100}%`, height: `${(b[3] - b[1]) * 100}%` });
   const live = drag && dragBox(drag.from, drag.to), done = view.fields.filter(f => latest(view.decisions, f.id)).length, size = view.pages.find(p => p.pageNo === page);
 
-  return <main className="wide"><a href={`#/cases/${view.caseReference}`}>Back to {view.caseReference}</a>
+  return <main className="wide"><a className="back" href={`#/cases/${view.caseReference}`}>Back to {view.caseReference}</a>
     <div className="head"><div><h1>{view.typeLabel}</h1><p className="sub">{view.document.originalName}</p></div>{view.fields.length > 0 && <p className="progress" aria-live="polite">{done} of {view.fields.length} decided</p>}</div>
     {error && <p className="notice bad" role="alert">{error}</p>}
     {view.warnings && view.warnings.length > 0 && <div className="notice warn" role="status"><b>This paper contains text that tries to instruct an AI.</b> The AI is told to ignore it. Compare every value with the page.{view.warnings.map((w, i) => <blockquote key={i}>Page {w.page}: {w.quote}</blockquote>)}</div>}
