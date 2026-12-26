@@ -69,6 +69,8 @@ The app runs only in containers. OCR tools exist only there, so debug the runnin
 - The Delhi Government web copy of section 138 is out of date (15-day notice). Do not use it.
 - `mvn -o test` cannot run in the build image: the test runner is not cached, and it fails before any test starts.
 
+- Passage ids are new in every database. Order law search results by stable things (source key, sort number), never by id, or the
+  replayed rounds fail at random.
 - A POST that returns nothing must answer 204. The page reads any other success as JSON and shows an error.
 - Test databases on one server share the `nyaya_app` role, so two apps must not migrate at the same moment.
 - The India Code copy of the General Clauses Act still says "registered post" in section 27. Act 37 of 2025 is reported to have

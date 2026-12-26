@@ -77,14 +77,14 @@ class Law {
         String gloss = gloss(q), low = q.toLowerCase(java.util.Locale.ENGLISH), words = q + " " + gloss + LEGAL_WORDS.entrySet().stream().filter(e -> low.matches("(?s).*\\b(" + e.getKey() + ")\\b.*")).map(e -> " " + e.getValue()).collect(java.util.stream.Collectors.joining());
         String named = citations.check(q).citations().stream().filter(i -> i.passageId() != null && (i.status() == Citations.Status.FOUND || i.status() == Citations.Status.NEEDS_PLACE)).map(i -> i.passageId().toString()).distinct().limit(5).collect(java.util.stream.Collectors.joining(","));
         return db.sql("""
-            WITH meaning AS ((SELECT passage_id, chunk_no, row_number() OVER (ORDER BY embedding <=> CAST(:v AS vector)) AS n FROM passage_chunk ORDER BY n LIMIT 60)
-              UNION ALL (SELECT passage_id, chunk_no, row_number() OVER (ORDER BY embedding <=> CAST(:g AS vector)) AS n FROM passage_chunk WHERE :g IS NOT NULL ORDER BY n LIMIT 60)),
-            word AS (SELECT passage_id, chunk_no, row_number() OVER (ORDER BY sum(score) DESC) AS n FROM chunk_word WHERE word = ANY(tsvector_to_array(to_tsvector('english', :q))) GROUP BY 1, 2 ORDER BY n LIMIT 60),
+            WITH meaning AS ((SELECT passage_id, chunk_no, rank() OVER (ORDER BY embedding <=> CAST(:v AS vector)) AS n FROM passage_chunk ORDER BY n FETCH FIRST 60 ROWS WITH TIES)
+              UNION ALL (SELECT passage_id, chunk_no, rank() OVER (ORDER BY embedding <=> CAST(:g AS vector)) AS n FROM passage_chunk WHERE :g IS NOT NULL ORDER BY n FETCH FIRST 60 ROWS WITH TIES)),
+            word AS (SELECT passage_id, chunk_no, rank() OVER (ORDER BY sum(score) DESC) AS n FROM chunk_word WHERE word = ANY(tsvector_to_array(to_tsvector('english', :q))) GROUP BY 1, 2 ORDER BY n FETCH FIRST 60 ROWS WITH TIES),
             named AS (SELECT p AS passage_id, 1 AS chunk_no, 1 AS n FROM unnest(string_to_array(:named, ',')::uuid[]) p),
             scored AS (SELECT passage_id, chunk_no, sum(s) AS s, bool_or(exact) AS exact FROM (SELECT passage_id, chunk_no, 1.0 / (30 + n) AS s, false AS exact FROM meaning UNION ALL SELECT passage_id, chunk_no, 1.0 / (30 + n), false FROM word UNION ALL SELECT passage_id, chunk_no, 1, true FROM named) x GROUP BY 1, 2),
-            best AS (SELECT DISTINCT ON (passage_id) passage_id, chunk_no, s, exact FROM scored ORDER BY passage_id, s DESC)
+            best AS (SELECT DISTINCT ON (passage_id) passage_id, chunk_no, s, exact FROM scored ORDER BY passage_id, s DESC, chunk_no)
             SELECT p.id AS passage_id, s.title AS source_title, s.citation, s.kind, p.locator, p.heading, c.text AS snippet, s.status, s.in_force_from, s.in_force_to, b.exact
-            FROM best b JOIN passage_chunk c ON c.passage_id = b.passage_id AND c.chunk_no = CASE WHEN b.chunk_no > 100 THEN 1 ELSE b.chunk_no END JOIN source_passage p ON p.id = b.passage_id JOIN legal_source s ON s.id = p.source_id ORDER BY b.s * CASE WHEN s.key = 'ni' THEN 1.25 WHEN s.kind = 'JUDGMENT' THEN 1.1 ELSE 1 END DESC, s.in_force_from DESC LIMIT :limit""")
+            FROM best b JOIN passage_chunk c ON c.passage_id = b.passage_id AND c.chunk_no = CASE WHEN b.chunk_no > 100 THEN 1 ELSE b.chunk_no END JOIN source_passage p ON p.id = b.passage_id JOIN legal_source s ON s.id = p.source_id ORDER BY b.s * CASE WHEN s.key = 'ni' THEN 1.25 WHEN s.kind = 'JUDGMENT' THEN 1.1 ELSE 1 END DESC, s.in_force_from DESC, s.key, p.sort_no, p.locator LIMIT :limit""")
             .param("v", java.util.Arrays.toString(model.query(q))).param("g", gloss.isEmpty() ? null : java.util.Arrays.toString(model.query(gloss)), java.sql.Types.VARCHAR).param("q", words).param("named", named).param("limit", limit).query(Hit.class).list();
     }
 

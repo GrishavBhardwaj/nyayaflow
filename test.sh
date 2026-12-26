@@ -9,7 +9,8 @@ export JOBS_DIR=./jobs-test WEB_PORT=${TEST_PORT:-8099} DB_OWNER_PASSWORD=local-
 [ "${1:-}" = --keep ] && export DEMO_PASSWORD=nyaya-demo-2026
 dc() { docker compose -p nyayaflow-test -f docker-compose.yml -f docker-compose.test.yml "$@"; }
 tools() { dc run --rm -T -e PLANTED="${PLANTED:-}" -e NYAYA_TEST_COPY=yes -e APP_URL=http://nyayaflow-test-web-1 tools sh -c "cp -r /work/cases/*.mjs /work/e2e/* . && $1"; }
-clean() { dc --profile tools down -v --remove-orphans >/dev/null 2>&1; rm -rf jobs-test; }
+# The app writes job files as its own user, so on Linux only it can delete them.
+clean() { dc exec -T backend sh -c 'rm -rf /jobs/*' >/dev/null 2>&1; dc --profile tools down -v --remove-orphans >/dev/null 2>&1; rm -rf jobs-test; }
 [ "${1:-}" = --stop ] && { clean; echo "Test copy removed"; exit 0; }
 [ "${1:-}" = --keep ] || trap clean EXIT
 clean; mkdir -p jobs-test logs-test && chmod 777 jobs-test
