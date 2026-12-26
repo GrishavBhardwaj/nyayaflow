@@ -37,6 +37,7 @@ class Citations {
         NUMBER = Pattern.compile("(\\d{1,3})\\s?([A-Z]{0,2})\\b((?:\\s?\\([0-9A-Za-z]{1,4}\\))*)"),
         ACT = Pattern.compile("^[,\\s]*(?:of\\s+)?(?:the\\s+)?((?:[A-Z][\\w.&'’-]*\\s+(?:of\\s+)?){0,5}?(?:Act|Code|Sanhita|Adhiniyam|Rules|Constitution)\\b|(?:Cr\\.?\\s?P\\.?\\s?C|I\\.?P\\.?C|C\\.?P\\.?C|N\\.?\\s?I\\.?\\s?Act|B\\.?N\\.?S\\.?S|B\\.?N\\.?S|B\\.?S\\.?A|I\\.?E\\.?A|G\\.?C\\.?A)\\b)\\.?"),
         PARA = Pattern.compile("(?i)\\bpara(?:graph)?s?\\.?\\s?(\\d{1,3}(?:\\.\\d{1,2})?)"),
+        PLACE = Pattern.compile("(?i)^[,\\s]*((?:para(?:graph)?s?\\.?\\s?\\d{1,3}(?:\\.\\d{1,2})?|opening)(?:, page \\d{1,3}| \\(opinion \\d\\)))"),
         QUOTE = Pattern.compile("“([^”]{15,})”|\"([^\"]{15,})\"");
     private static final Set<String> NOISE = Set.of("ltd", "limited", "pvt", "private", "the", "and", "of", "ors", "others", "another", "anr", "state", "union", "india", "sri", "shri", "smt", "dr", "company", "co", "in", "see", "also", "since", "deceased", "through", "ms", "promoters");
     private static final Set<String> COMMON = Set.of("singh", "kumar", "patel", "shah", "sharma", "gupta", "rao", "khan", "jain", "das", "verma", "reddy", "devi", "bar", "bank", "association", "enterprises", "industries", "pradesh", "uttar", "punjab");
@@ -90,6 +91,9 @@ class Citations {
             @SuppressWarnings("unchecked") var numbers = (List<String>) c[3];
             Matcher after = PARA.matcher(text.substring(end, Math.min(limit, end + 40))), before = Pattern.compile("(?i)para(?:graph)?s?\\.?\\s?(\\d{1,3}(?:\\.\\d{1,2})?)\\s+(?:of|in)\\s+(?:the\\s+)?$").matcher(text.substring(Math.max(0, start - 30), start));
             String para = after.find() ? after.group(1) : before.find() ? before.group(1) : null;
+            // Some paragraphs run over pages or are in a second opinion, and are listed as "Para 17, page 16" or "Para 8 (opinion 2)".
+            Matcher place = PLACE.matcher(text.substring(end, Math.min(limit, end + 40)));
+            if (place.find()) para = place.group(1);
             found.add(judgment(text.substring(start, end).trim(), (java.util.regex.MatchResult) c[2], numbers, para, cited, whole));
             used.add(new int[] {start, end});
         }
@@ -130,12 +134,22 @@ class Citations {
         if (hit == null) return item(label, Status.NOT_IN_LIBRARY, "This judgment is not in the library." + mention(label), null, null, null);
         UUID id = hit.id();
         var here = places.get(id);
+        if (para != null && (para.contains(", page ") || para.contains(" (opinion "))) {
+            String asked = para.replaceFirst("(?i)^para(?:graph)?s?\\.?\\s?", "Para ");
+            var one = here.stream().filter(p -> p.locator().equalsIgnoreCase(asked)).findFirst();
+            if (one.isPresent()) {
+                cited.add(one.get().id());
+                return item(label + ", " + one.get().locator(), Status.FOUND, "Found in " + hit.title() + ".", one.get().id(), hit.title(), one.get().locator());
+            }
+            para = asked.startsWith("Para ") ? asked.substring(5).split("[, ]")[0] : null;
+        }
         if (para == null) {
             if (here.stream().noneMatch(p -> p.locator().startsWith("Para"))) { whole.add(id); return item(label, Status.NEEDS_PLACE, "In the library. It has no paragraph numbers, so choose the page from the library.", here.getFirst().id(), hit.title(), null); }
             whole.add(id);
             return item(label, Status.NEEDS_PLACE, "In the library as " + hit.citation() + ". Give the paragraph relied on.", here.getFirst().id(), hit.title(), null);
         }
-        var places = here.stream().filter(p -> p.locator().equals("Para " + para) || p.locator().startsWith("Para " + para + ", ") || p.locator().startsWith("Para " + para + " (")).toList();
+        String number = para;
+        var places = here.stream().filter(p -> p.locator().equals("Para " + number) || p.locator().startsWith("Para " + number + ", ") || p.locator().startsWith("Para " + number + " (")).toList();
         if (places.isEmpty()) return item(label + ", para " + para, Status.NO_SUCH_PLACE, "The judgment is in the library, but it has no separate paragraph " + para + ". The last is " + here.getLast().locator().replaceFirst("Para", "paragraph") + ".", here.getFirst().id(), hit.title(), null);
         places.forEach(p -> cited.add(p.id()));
         return item(label + ", para " + para, Status.FOUND, "Found in " + hit.title() + ".", places.getFirst().id(), hit.title(), places.getFirst().locator());

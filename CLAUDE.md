@@ -71,6 +71,8 @@ The app runs only in containers. OCR tools exist only there, so debug the runnin
 
 - Passage ids are new in every database. Order law search results by stable things (source key, sort number), never by id, or the
   replayed rounds fail at random.
+- Search by meaning ranks differently on different processors, so a test must never depend on it choosing a passage. The replay
+  (`cases/replay-arguments.mjs`) asks for the recorded passages by name instead.
 - A POST that returns nothing must answer 204. The page reads any other success as JSON and shows an error.
 - Test databases on one server share the `nyaya_app` role, so two apps must not migrate at the same moment.
 - The India Code copy of the General Clauses Act still says "registered post" in section 27. Act 37 of 2025 is reported to have

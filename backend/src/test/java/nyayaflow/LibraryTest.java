@@ -98,6 +98,8 @@ class LibraryTest {
         assertEquals("Section 143A", law.search("section 143A", 5).getFirst().locator());
         assertEquals("Para 14", law.search("Rangappa v. Sri Mohan para 14", 5).getFirst().locator());
         assertEquals("Sainaba v. State of Kerala", law.search("2026 INSC 1069", 5).getFirst().sourceTitle());
+        // a paragraph printed over two pages, named the way the app shows it
+        assertEquals("Para 17, page 16", law.search("Bijoy Kumar Moni v. Paresh Manna, Para 17, page 16", 5).getFirst().locator());
         assertFalse(law.search("'); DROP TABLE claim; -- & | ! :*", 5).isEmpty());
     }
 
