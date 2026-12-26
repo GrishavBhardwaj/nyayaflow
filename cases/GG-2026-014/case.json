@@ -1,0 +1,246 @@
+{
+  "reference": "GG-2026-014",
+  "title": "Ananya Bose v. Kuldeep Hooda",
+  "court": "GURUGRAM",
+  "language": "en",
+  "about": "No paper says when, or whether, the notice arrived.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "Ananya Bose"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "Kuldeep Hooda"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "119975"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-04-02"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "176000"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "Metro Specimen Bank, Sector 31 Branch"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-04-08"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "Funds Insufficient"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "professional fees for interior design work finished on 20 January 2026"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-04-21"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-04-22"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": null
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "Aravalli Demo Bank, Sector 31 Branch, Gurugram"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-05-29"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "119975"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-04-02"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "Ananya Bose"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "176000"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "One Lakh Seventy Six Thousand Only"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "Kuldeep Hooda"
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "Metro Specimen Bank, Sector 31 Branch"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "119975"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "176000"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-04-07"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-04-08"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "Funds Insufficient"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-04-21"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "Kuldeep Hooda"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "119975"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "176000"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "EH222704663IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "Kuldeep Hooda"
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-04-22"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Item Booked"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "Ananya Bose"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "Complainant"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-05-29"
+        }
+      ]
+    }
+  ]
+}

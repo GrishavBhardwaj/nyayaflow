@@ -1,0 +1,277 @@
+{
+  "reference": "GG-2026-020",
+  "title": "Northfield Agro Supplies v. Brightloom Textiles Pvt. Ltd.",
+  "court": "GURUGRAM",
+  "language": "en",
+  "about": "Company accused. One director joined in the case had resigned before the cheque was drawn.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "Northfield Agro Supplies"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "Brightloom Textiles Pvt. Ltd."
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "081556"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-05-05"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "640000"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "Metro Specimen Bank, Udyog Estate Branch"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-05-11"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "Funds Insufficient"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "raw cotton supplied under invoices NA/207 and NA/219"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-05-25"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-05-26"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": "2026-05-29"
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "Aravalli Demo Bank, Udyog Estate Branch, Gurugram"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-07-03"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "081556"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-05-05"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "Northfield Agro Supplies"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "640000"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "Six Lakh Forty Thousand Only"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "Brightloom Textiles Pvt. Ltd."
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "Metro Specimen Bank, Udyog Estate Branch"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "081556"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "640000"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-05-08"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-05-11"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "Funds Insufficient"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-05-25"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "Brightloom Textiles Pvt. Ltd."
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "081556"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "640000"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "EH223100418IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "Brightloom Textiles Pvt. Ltd."
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-05-26"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Item Delivered"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": "2026-05-29"
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "Bhupinder Gill"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "Proprietor"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-07-03"
+        }
+      ]
+    },
+    {
+      "file": "other-paper.pdf",
+      "type": "OTHER_PAPER",
+      "expected": [
+        {
+          "key": "paper_title",
+          "item": 1,
+          "value": "EXTRACT FROM THE COMPANY REGISTER"
+        },
+        {
+          "key": "paper_date",
+          "item": 1,
+          "value": "2026-06-22"
+        },
+        {
+          "key": "signed_by",
+          "item": 1,
+          "value": "Registrar of Companies (specimen)"
+        },
+        {
+          "key": "main_statement",
+          "item": 1,
+          "value": "Brightloom Textiles Pvt. Ltd. Suresh Menon, Managing Director since 4 June 2021, in charge of day to day business. Alia Kapoor, Director, resigned with effect from 31 December 2025."
+        },
+        {
+          "key": "amount_stated",
+          "item": 1,
+          "value": null
+        }
+      ]
+    }
+  ]
+}

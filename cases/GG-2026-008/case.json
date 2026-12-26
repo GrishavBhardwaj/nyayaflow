@@ -1,0 +1,246 @@
+{
+  "reference": "GG-2026-008",
+  "title": "अब्दुल रहमान बनाम पूजा शर्मा",
+  "court": "GURUGRAM",
+  "language": "hi",
+  "about": "Hindi papers. Notice and complaint are each one day late.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "अब्दुल रहमान"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "पूजा शर्मा"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "902655"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-02-10"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "88000"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "हरियाणा नमूना बैंक, सेक्टर 22 शाखा"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-02-16"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "अपर्याप्त राशि"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "सिलाई मशीनों की बिक्री का बकाया 88,000 रुपये"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-03-18"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-03-19"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": "2026-03-26"
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "अरावली नमूना बैंक, सेक्टर 22 शाखा, गुरुग्राम"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-05-12"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "902655"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-02-10"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "अब्दुल रहमान"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "88000"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "अट्ठासी हज़ार मात्र"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "पूजा शर्मा"
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "हरियाणा नमूना बैंक, सेक्टर 22 शाखा"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "902655"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "88000"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-02-13"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-02-16"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "अपर्याप्त राशि"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-03-18"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "पूजा शर्मा"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "902655"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "88000"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "EH222400381IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "पूजा शर्मा"
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-03-19"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Item Delivered"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": "2026-03-26"
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "अब्दुल रहमान"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "परिवादी"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-05-12"
+        }
+      ]
+    }
+  ]
+}

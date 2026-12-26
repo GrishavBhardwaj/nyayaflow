@@ -1,0 +1,303 @@
+{
+  "reference": "DL-2026-031",
+  "title": "अनिल सक्सेना बनाम ज़ैनब हुसैन",
+  "court": "DELHI",
+  "language": "hi",
+  "about": "Hindi papers. The accused reported the cheque lost to the police a month before the date written on it.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "अनिल सक्सेना"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "ज़ैनब हुसैन"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "861147"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-07-06"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "190000"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "यमुना नमूना बैंक, रोहिणी शाखा"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-07-10"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "भुगतान रोका गया"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "दुकान में साझेदारी का हिसाब चुकाने के 1,90,000 रुपये"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-07-22"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-07-23"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": "2026-07-27"
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "राजधानी नमूना बैंक, रोहिणी शाखा, दिल्ली"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-08-31"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "861147"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-07-06"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "अनिल सक्सेना"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "190000"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "एक लाख नब्बे हज़ार मात्र"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "ज़ैनब हुसैन"
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "यमुना नमूना बैंक, रोहिणी शाखा"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "861147"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "190000"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-07-09"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-07-10"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "भुगतान रोका गया"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-07-22"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "ज़ैनब हुसैन"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "861147"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "190000"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "ED453788163IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "ज़ैनब हुसैन"
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-07-23"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Item Delivered"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": "2026-07-27"
+        }
+      ]
+    },
+    {
+      "file": "reply.pdf",
+      "type": "REPLY",
+      "expected": [
+        {
+          "key": "reply_date",
+          "item": 1,
+          "value": "2026-08-06"
+        },
+        {
+          "key": "sender_name",
+          "item": 1,
+          "value": "ज़ैनब हुसैन"
+        },
+        {
+          "key": "defence_stated",
+          "item": 1,
+          "value": "यह चेक खो गया था, इसकी सूचना पुलिस और बैंक को दी गई थी और परिवादी को यह चेक कभी नहीं दिया गया"
+        },
+        {
+          "key": "amount_already_paid",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "अनिल सक्सेना"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "परिवादी"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-08-31"
+        }
+      ]
+    },
+    {
+      "file": "other-paper.pdf",
+      "type": "OTHER_PAPER",
+      "expected": [
+        {
+          "key": "paper_title",
+          "item": 1,
+          "value": "गुमशुदगी की पुलिस रिपोर्ट"
+        },
+        {
+          "key": "paper_date",
+          "item": 1,
+          "value": "2026-06-02"
+        },
+        {
+          "key": "signed_by",
+          "item": 1,
+          "value": "ज़ैनब हुसैन"
+        },
+        {
+          "key": "main_statement",
+          "item": 1,
+          "value": "मेरी चेक बुक का हस्ताक्षर किया हुआ चेक संख्या 861147 दिनांक 1 जून 2026 को बाज़ार में खो गया है।"
+        },
+        {
+          "key": "amount_stated",
+          "item": 1,
+          "value": null
+        }
+      ]
+    }
+  ]
+}

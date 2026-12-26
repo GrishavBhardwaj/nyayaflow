@@ -1,0 +1,246 @@
+{
+  "reference": "GG-2026-028",
+  "title": "Jyoti Rathi v. Daniel Fernandes",
+  "court": "GURUGRAM",
+  "language": "en",
+  "about": "The last day to file is a Sunday. Filed on the Monday.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "Jyoti Rathi"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "Daniel Fernandes"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "265518"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-06-22"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "145000"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "Metro Specimen Bank, Sector 48 Branch"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-06-25"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "Exceeds Arrangement"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "the refund of a security deposit for a rented shop vacated on 30 April 2026"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-07-14"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-07-15"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": "2026-07-21"
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "Aravalli Demo Bank, Sector 48 Branch, Gurugram"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-09-07"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "265518"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-06-22"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "Jyoti Rathi"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "145000"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "One Lakh Forty Five Thousand Only"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "Daniel Fernandes"
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "Metro Specimen Bank, Sector 48 Branch"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "265518"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "145000"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-06-24"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-06-25"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "Exceeds Arrangement"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-07-14"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "Daniel Fernandes"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "265518"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "145000"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "EH223544102IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "Daniel Fernandes"
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-07-15"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Item Delivered"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": "2026-07-21"
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "Jyoti Rathi"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "Complainant"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-09-07"
+        }
+      ]
+    }
+  ]
+}

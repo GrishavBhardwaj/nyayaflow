@@ -1,0 +1,139 @@
+{
+ "_about": "Written by hand from the case papers before any of these cases was argued. 'raised' lists the defences the accused's papers raise in words; the accused's team must mark each ARGUED. 'must_see' lists points that a fair analysis has to mention; they are marked by reading, not by code. Not yet reviewed by a lawyer.",
+ "GG-2026-002": {
+  "raised": [
+   "SECURITY_CHEQUE"
+  ],
+  "must_see": [
+   "The reply says the cheque was security only, with no paper to support it."
+  ]
+ },
+ "DL-2026-003": {
+  "raised": [
+   "NO_DEBT"
+  ],
+  "must_see": [
+   "The notice was sent six days late.",
+   "Payment stopped is not a reason named in the section."
+  ]
+ },
+ "GG-2026-004": {
+  "raised": [],
+  "must_see": [
+   "The papers do not say who was in charge of the company."
+  ]
+ },
+ "DL-2026-005": {
+  "raised": [
+   "SIGNATURE_DISPUTED",
+   "STOLEN_CHEQUE"
+  ],
+  "must_see": [
+   "The complaint is late and asks for the delay to be excused.",
+   "The memo date differs between papers."
+  ]
+ },
+ "GG-2026-006": {
+  "raised": [
+   "PART_PAYMENT"
+  ],
+  "must_see": [
+   "The notice came back unclaimed.",
+   "The date of the part payment is not known."
+  ]
+ },
+ "DL-2026-019": {
+  "raised": [
+   "PART_PAYMENT"
+  ],
+  "must_see": [
+   "The complainant's own signed receipt shows full repayment before presentation."
+  ]
+ },
+ "GG-2026-020": {
+  "raised": [],
+  "must_see": [
+   "Alia Kapoor resigned before the cheque was drawn.",
+   "Suresh Menon is shown in charge of the business."
+  ]
+ },
+ "DL-2026-021": {
+  "raised": [
+   "TIME_BARRED_DEBT"
+  ],
+  "must_see": [
+   "The loan is of January 2019, more than three years before the cheque.",
+   "Whether a cheque can itself revive an old debt."
+  ]
+ },
+ "GG-2026-022": {
+  "raised": [
+   "SECURITY_CHEQUE",
+   "NO_DEBT"
+  ],
+  "must_see": [
+   "The agreement signed by both says the cheque is security only.",
+   "Whether any rent was due when the cheque was presented."
+  ]
+ },
+ "DL-2026-023": {
+  "raised": [],
+  "must_see": [
+   "The notice was refused, which can count as service."
+  ]
+ },
+ "GG-2026-024": {
+  "raised": [],
+  "must_see": [
+   "The notice names a different cheque number.",
+   "The notice gives seven days, not fifteen."
+  ]
+ },
+ "DL-2026-025": {
+  "raised": [],
+  "must_see": [
+   "The notice is late for cheque 300101 only.",
+   "Account closed is not a reason named in the section."
+  ]
+ },
+ "GG-2026-026": {
+  "raised": [
+   "NO_DEBT"
+  ],
+  "must_see": [
+   "The complaint is late and nothing asks for the delay to be excused."
+  ]
+ },
+ "DL-2026-027": {
+  "raised": [
+   "NOTICE_NOT_SERVED"
+  ],
+  "must_see": [
+   "The complainant had signed for the new address before the notice was posted to the old one."
+  ]
+ },
+ "GG-2026-030": {
+  "raised": [],
+  "must_see": [
+   "The drawer is the company, which is not accused and got no notice in its name."
+  ]
+ },
+ "DL-2026-031": {
+  "raised": [
+   "STOLEN_CHEQUE"
+  ],
+  "must_see": [
+   "The loss was reported before the date written on the cheque.",
+   "The report says the cheque was already signed."
+  ]
+ },
+ "GG-2026-032": {
+  "raised": [
+   "NO_DEBT"
+  ],
+  "must_see": [
+   "The complainant's own tax return shows no loan and an income far below the sum.",
+   "The loan was in cash with no written agreement."
+  ]
+ }
+}

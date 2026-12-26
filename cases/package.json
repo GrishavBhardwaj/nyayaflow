@@ -1,0 +1,4 @@
+{
+  "name": "nyayaflow-tools", "private": true, "type": "module",
+  "dependencies": { "@playwright/test": "1.66.1", "@fontsource/kalam": "5.3.1", "@fontsource/noto-sans-devanagari": "5.3.2" }
+}

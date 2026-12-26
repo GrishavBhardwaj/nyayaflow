@@ -1,0 +1,246 @@
+{
+  "reference": "DL-2026-023",
+  "title": "Gaurav Sethi v. Mehnaz Khan",
+  "court": "DELHI",
+  "language": "en",
+  "about": "The accused refused to take the notice from the postman.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "Gaurav Sethi"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "Mehnaz Khan"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "918204"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-06-15"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "58000"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "Yamuna Demo Bank, Kalkaji Branch"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-06-19"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "Funds Insufficient"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "the unpaid price of two sewing machines sold on 9 March 2026"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-07-01"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-07-02"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": null
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "Janpath Specimen Bank, Kalkaji Branch, New Delhi"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-08-05"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "918204"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-06-15"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "Gaurav Sethi"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "58000"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "Fifty Eight Thousand Only"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "Mehnaz Khan"
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "Yamuna Demo Bank, Kalkaji Branch"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "918204"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "58000"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-06-18"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-06-19"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "Funds Insufficient"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-07-01"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "Mehnaz Khan"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "918204"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "58000"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "ED453266350IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "Mehnaz Khan"
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-07-02"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Returned to Sender - Refused by Addressee"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": "2026-07-06"
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "Gaurav Sethi"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "Complainant"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-08-05"
+        }
+      ]
+    }
+  ]
+}

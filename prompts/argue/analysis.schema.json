@@ -1,0 +1,285 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "issues"
+  ],
+  "properties": {
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "no",
+          "for_complainant",
+          "for_accused",
+          "law",
+          "open_questions",
+          "view"
+        ],
+        "properties": {
+          "no": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10
+          },
+          "for_complainant": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "text",
+                "uses",
+                "cites"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 900
+                },
+                "uses": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(C|A)(A|R)[0-9]{1,3}$"
+                  },
+                  "minItems": 0,
+                  "maxItems": 8
+                },
+                "cites": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "ref",
+                      "quote"
+                    ],
+                    "properties": {
+                      "ref": {
+                        "type": "string",
+                        "pattern": "^(F|C|L|LC|LA|LS|J)[0-9]{1,3}$"
+                      },
+                      "quote": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "maxLength": 900
+                      }
+                    }
+                  },
+                  "minItems": 1,
+                  "maxItems": 6
+                }
+              }
+            },
+            "minItems": 0,
+            "maxItems": 4
+          },
+          "for_accused": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "text",
+                "uses",
+                "cites"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 900
+                },
+                "uses": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(C|A)(A|R)[0-9]{1,3}$"
+                  },
+                  "minItems": 0,
+                  "maxItems": 8
+                },
+                "cites": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "ref",
+                      "quote"
+                    ],
+                    "properties": {
+                      "ref": {
+                        "type": "string",
+                        "pattern": "^(F|C|L|LC|LA|LS|J)[0-9]{1,3}$"
+                      },
+                      "quote": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "maxLength": 900
+                      }
+                    }
+                  },
+                  "minItems": 1,
+                  "maxItems": 6
+                }
+              }
+            },
+            "minItems": 0,
+            "maxItems": 4
+          },
+          "law": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "text",
+                "uses",
+                "cites"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "minLength": 10,
+                  "maxLength": 900
+                },
+                "uses": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(C|A)(A|R)[0-9]{1,3}$"
+                  },
+                  "minItems": 0,
+                  "maxItems": 8
+                },
+                "cites": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "ref",
+                      "quote"
+                    ],
+                    "properties": {
+                      "ref": {
+                        "type": "string",
+                        "pattern": "^(F|C|L|LC|LA|LS|J)[0-9]{1,3}$"
+                      },
+                      "quote": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "maxLength": 900
+                      }
+                    }
+                  },
+                  "minItems": 1,
+                  "maxItems": 6
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 4
+          },
+          "open_questions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 5,
+              "maxLength": 400
+            },
+            "minItems": 0,
+            "maxItems": 6
+          },
+          "view": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "answer",
+              "reasons"
+            ],
+            "properties": {
+              "answer": {
+                "enum": [
+                  "YES",
+                  "NO",
+                  "OPEN"
+                ]
+              },
+              "reasons": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "text",
+                    "uses",
+                    "cites"
+                  ],
+                  "properties": {
+                    "text": {
+                      "type": "string",
+                      "minLength": 10,
+                      "maxLength": 900
+                    },
+                    "uses": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "pattern": "^(C|A)(A|R)[0-9]{1,3}$"
+                      },
+                      "minItems": 0,
+                      "maxItems": 8
+                    },
+                    "cites": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": [
+                          "ref",
+                          "quote"
+                        ],
+                        "properties": {
+                          "ref": {
+                            "type": "string",
+                            "pattern": "^(F|C|L|LC|LA|LS|J)[0-9]{1,3}$"
+                          },
+                          "quote": {
+                            "type": [
+                              "string",
+                              "null"
+                            ],
+                            "maxLength": 900
+                          }
+                        }
+                      },
+                      "minItems": 1,
+                      "maxItems": 6
+                    }
+                  }
+                },
+                "minItems": 1,
+                "maxItems": 3
+              }
+            }
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 10
+    }
+  }
+}

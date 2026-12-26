@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: nyaya_app            # limited account: cannot change the audit log
+    password: ${DB_APP_PASSWORD}
+  flyway:
+    url: ${DB_URL}
+    user: nyaya_owner
+    password: ${DB_OWNER_PASSWORD}
+    placeholders: { appPassword: "${DB_APP_PASSWORD}" }
+  servlet:
+    multipart: { max-file-size: 20MB, max-request-size: 21MB }
+server:
+  servlet:
+    session:
+      timeout: 8h
+      cookie: { http-only: true, same-site: strict }
+nyaya:
+  files-dir: ${FILES_DIR:/data/files}
+  jobs-dir: ${JOBS_PATH:/jobs}
+  prompts-dir: ${PROMPTS_DIR:/app/prompts}
+  model-dir: ${MODEL_DIR:/app/model}
+  file-key: ${FILE_KEY}
+  demo-password: ${DEMO_PASSWORD:}
+  max-pages: 30

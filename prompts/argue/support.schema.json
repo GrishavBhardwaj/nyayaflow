@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "claims"
+  ],
+  "properties": {
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "claim",
+          "cites",
+          "whole",
+          "reason"
+        ],
+        "properties": {
+          "claim": {
+            "type": "string",
+            "pattern": "^([AR]|N|O)[0-9]{1,3}$"
+          },
+          "cites": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "ref",
+                "supports",
+                "reason"
+              ],
+              "properties": {
+                "ref": {
+                  "type": "string",
+                  "pattern": "^(F|C|L|LC|LA|LS|J)[0-9]{1,3}$"
+                },
+                "supports": {
+                  "type": "boolean"
+                },
+                "reason": {
+                  "type": "string",
+                  "minLength": 0,
+                  "maxLength": 600
+                }
+              }
+            },
+            "minItems": 1,
+            "maxItems": 6
+          },
+          "whole": {
+            "type": "boolean"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 600
+          }
+        }
+      },
+      "minItems": 0,
+      "maxItems": 140
+    }
+  }
+}

@@ -1,0 +1,50 @@
+name: nyayaflow
+services:
+  db:
+    image: pgvector/pgvector:pg18
+    environment:
+      POSTGRES_DB: nyaya
+      POSTGRES_USER: nyaya_owner
+      POSTGRES_PASSWORD: ${DB_OWNER_PASSWORD:-local-owner-only}
+    volumes: ["pgdata:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "nyaya_owner", "-d", "nyaya"]
+      interval: 2s
+      timeout: 3s
+      retries: 40
+
+  backend:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/nyaya
+      DB_OWNER_PASSWORD: ${DB_OWNER_PASSWORD:-local-owner-only}
+      DB_APP_PASSWORD: ${DB_APP_PASSWORD:-local-app-only}
+      DEMO_PASSWORD: ${DEMO_PASSWORD:-nyaya-demo-2026}
+      FILE_KEY: ${FILE_KEY:-bG9jYWwtZGVtby1rZXktbm90LWZvci1yZWFsLWRhdGE=}
+    volumes:
+      - files:/data/files
+      - ${JOBS_DIR:-./jobs}:/jobs
+    depends_on: { db: { condition: service_healthy } }
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/api/health"]
+      interval: 3s
+      timeout: 3s
+      retries: 40
+
+  web:
+    build: ./frontend
+    ports: ["127.0.0.1:${WEB_PORT:-8088}:80"]
+    depends_on: { backend: { condition: service_healthy } }
+
+  # Helper for synthetic papers and the browser test. Only runs when asked.
+  tools:
+    build: { context: ., dockerfile: cases/Dockerfile }
+    profiles: [tools]
+    environment: { DEMO_PASSWORD: "${DEMO_PASSWORD:-nyaya-demo-2026}" }
+    volumes: [".:/work"]
+    working_dir: /tools
+    ipc: host
+
+volumes:
+  pgdata:
+  files:

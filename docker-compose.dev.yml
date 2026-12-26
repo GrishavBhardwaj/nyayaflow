@@ -1,0 +1,9 @@
+# Optional, for working on the code: opens the database and the Java debugger to programs on this PC only.
+#   docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d --build --wait
+services:
+  db:
+    ports: ["127.0.0.1:5433:5432"]
+  backend:
+    environment:
+      JAVA_TOOL_OPTIONS: "-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005"
+    ports: ["127.0.0.1:5005:5005"]

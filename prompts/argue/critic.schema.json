@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "notes",
+    "issues",
+    "defences"
+  ],
+  "properties": {
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "issue_no",
+          "claim",
+          "defence",
+          "text",
+          "refs"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "UNSUPPORTED",
+              "WRONG_CITATION",
+              "PERSON_COMMENT",
+              "MISSED_ARGUMENT",
+              "MISSED_DEFENCE",
+              "ONE_SIDED"
+            ]
+          },
+          "issue_no": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 10
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "claim": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^((C|A)(A|R)|N)[0-9]{1,3}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "defence": {
+            "anyOf": [
+              {
+                "enum": [
+                  "SECURITY_CHEQUE",
+                  "NO_DEBT",
+                  "SIGNATURE_DISPUTED",
+                  "STOLEN_CHEQUE",
+                  "PART_PAYMENT",
+                  "NOTICE_NOT_SERVED",
+                  "TIME_BARRED_DEBT"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 900
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^((F|C|L|LC|LA)|(C|A)(A|R)|N)[0-9]{1,3}$"
+            },
+            "minItems": 0,
+            "maxItems": 8
+          }
+        }
+      },
+      "minItems": 0,
+      "maxItems": 20
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "no",
+          "ok",
+          "reason"
+        ],
+        "properties": {
+          "no": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10
+          },
+          "ok": {
+            "type": "boolean"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 5,
+            "maxLength": 500
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 10
+    },
+    "defences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "key",
+          "ok",
+          "reason"
+        ],
+        "properties": {
+          "key": {
+            "enum": [
+              "SECURITY_CHEQUE",
+              "NO_DEBT",
+              "SIGNATURE_DISPUTED",
+              "STOLEN_CHEQUE",
+              "PART_PAYMENT",
+              "NOTICE_NOT_SERVED",
+              "TIME_BARRED_DEBT"
+            ]
+          },
+          "ok": {
+            "type": "boolean"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 5,
+            "maxLength": 500
+          }
+        }
+      },
+      "minItems": 7,
+      "maxItems": 7
+    }
+  }
+}

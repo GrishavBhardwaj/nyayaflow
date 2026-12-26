@@ -1,0 +1,272 @@
+{
+  "reference": "DL-2026-005",
+  "title": "रमेश चंद्र बनाम इमरान खान",
+  "court": "DELHI",
+  "language": "hi",
+  "about": "Late complaint with a delay application. The complaint and the memo give different memo dates.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "रमेश चंद्र"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "इमरान खान"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "556120"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-02-27"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "72000"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "यमुना नमूना बैंक, सदर शाखा"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-03-08"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "हस्ताक्षर मेल नहीं खाते"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "दुकान के माल का बकाया 72,000 रुपये"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-03-20"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-03-20"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": "2026-03-23"
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "राजधानी नमूना बैंक, चाँदनी चौक शाखा, दिल्ली"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-05-25"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": "बीमारी के कारण हुई देरी को क्षमा करने का आवेदन साथ में संलग्न है"
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "556120"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-02-27"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "रमेश चंद्र"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "72000"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "बहत्तर हज़ार मात्र"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "इमरान खान"
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "यमुना नमूना बैंक, सदर शाखा"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "556120"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "72000"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-03-05"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-03-06"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "हस्ताक्षर मेल नहीं खाते"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-03-20"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "इमरान खान"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "556120"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "72000"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "ED451903377IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "इमरान खान"
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-03-20"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Item Delivered"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": "2026-03-23"
+        }
+      ]
+    },
+    {
+      "file": "reply.pdf",
+      "type": "REPLY",
+      "expected": [
+        {
+          "key": "reply_date",
+          "item": 1,
+          "value": "2026-04-02"
+        },
+        {
+          "key": "sender_name",
+          "item": 1,
+          "value": "इमरान खान"
+        },
+        {
+          "key": "defence_stated",
+          "item": 1,
+          "value": "चेक पर मेरे हस्ताक्षर नहीं हैं और यह चेक चोरी हो गया था"
+        },
+        {
+          "key": "amount_already_paid",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "रमेश चंद्र"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "परिवादी"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-05-25"
+        }
+      ]
+    }
+  ]
+}

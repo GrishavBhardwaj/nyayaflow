@@ -1,0 +1,18 @@
+# Added on top of docker-compose.yml by test.sh. Uses its own project name, database, files and jobs folder.
+services:
+  backend-test:
+    build: { context: ., dockerfile: backend/Dockerfile, target: build }
+    command: ["mvn", "-B", "test"]
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/unit
+      DB_OWNER_PASSWORD: local-owner-only
+      DB_APP_PASSWORD: local-app-only
+      DEMO_PASSWORD: test-only
+      FILE_KEY: bG9jYWwtZGVtby1rZXktbm90LWZvci1yZWFsLWRhdGE=
+      FILES_DIR: /tmp/files
+      JOBS_PATH: /tmp/jobs
+      PROMPTS_DIR: /prompts
+      CASES_DIR: /cases
+      EVALS_DIR: /evals
+      MODEL_DIR: /model
+    volumes: ["./prompts:/prompts:ro", "./cases:/cases:ro", "./evals:/evals:ro"]

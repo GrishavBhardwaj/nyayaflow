@@ -1,0 +1,2716 @@
+{
+ "about": "Real answers from claude-haiku-5-5, recorded for replay. Not reviewed by a lawyer.",
+ "steps": {
+  "frame": {
+   "issues": [
+    {
+     "no": 1,
+     "why": "The accused's name and bank account appear on the cheque (F19, F20), and the payee is named as Prakash Iyer (F16). The accused's defence list includes a signature dispute and a lost or stolen cheque claim, which bear on whether the accused issued the cheque.",
+     "facts": [
+      "F3",
+      "F14",
+      "F16",
+      "F19",
+      "F20"
+     ],
+     "checks": [],
+     "defences": [
+      "SIGNATURE_DISPUTED",
+      "STOLEN_CHEQUE"
+     ],
+     "question": "Did the accused sign and issue cheque No. 447190, and was the cheque lost or stolen before the payee took it?",
+     "searches": [
+      "signature dispute cheque dishonour Negotiable Instruments Act burden of proof",
+      "cheque lost or stolen defence drawer issued cheque presumption"
+     ]
+    },
+    {
+     "no": 2,
+     "why": "The complaint says the money was a friendly loan given on 18 December 2025 (F9). The accused's defence list includes a denial that any debt was owed, so the existence of the debt is contested in principle.",
+     "facts": [
+      "F1",
+      "F2",
+      "F5",
+      "F9",
+      "F17",
+      "F18"
+     ],
+     "checks": [],
+     "defences": [
+      "NO_DEBT"
+     ],
+     "question": "Was the cheque given to pay a debt or liability of Rs. 1,60,000 owed by the accused to the complainant?",
+     "searches": [
+      "existence of legally enforceable debt cheque dishonour section 138 Negotiable Instruments Act",
+      "loan proof friendly loan cheque issued for antecedent debt"
+     ]
+    },
+    {
+     "no": 3,
+     "why": "The complaint gives the loan date as 18 December 2025 (F9) and the cheque date as 29 June 2026 (F4, F15). The accused's defence list includes a claim that the debt was too old to enforce. No check on this point has been worked out in the record.",
+     "facts": [
+      "F4",
+      "F9",
+      "F15"
+     ],
+     "checks": [],
+     "defences": [
+      "TIME_BARRED_DEBT"
+     ],
+     "question": "Was the debt or liability one that the law still allowed to be enforced on the date of the cheque?",
+     "searches": [
+      "limitation period enforcement of debt cheque dishonour complaint",
+      "time barred debt cheque issued after limitation Negotiable Instruments Act"
+     ]
+    },
+    {
+     "no": 4,
+     "why": "The cheque and the demand notice both state Rs. 1,60,000 (F5, F17, F29). The accused's defence list includes a claim of part payment. The record does not show any paper recording a payment.",
+     "facts": [
+      "F5",
+      "F17",
+      "F22",
+      "F29"
+     ],
+     "checks": [
+      "C4"
+     ],
+     "defences": [
+      "PART_PAYMENT"
+     ],
+     "question": "Did the accused prove that part of the Rs. 1,60,000 was already paid, so that the cheque amount does not match the debt?",
+     "searches": [
+      "part payment defence cheque dishonour amount in cheque exceeds debt",
+      "part payment evidence Negotiable Instruments Act cheque"
+     ]
+    },
+    {
+     "no": 5,
+     "why": "The cheque is signed by the account holder and made out to the payee (F14, F16, F19), and the complaint describes a loan (F9). The accused's defence list includes a claim that the cheque was given only as security, which the judge would weigh against that presumption.",
+     "facts": [
+      "F9",
+      "F14",
+      "F16",
+      "F19"
+     ],
+     "checks": [],
+     "defences": [
+      "SECURITY_CHEQUE"
+     ],
+     "question": "If the accused says the cheque was only security, does the accused's evidence answer the presumption that the cheque was issued for a legally enforceable debt or liability?",
+     "searches": [
+      "cheque given as security presumption debt or liability rebuttal",
+      "security cheque dishonour Negotiable Instruments Act presumption"
+     ]
+    },
+    {
+     "no": 6,
+     "why": "The cheque was presented on 2 July 2026 (F23) and returned with the reason Funds Insufficient (F8, F25). Both checks on presentation and reason pass, so this issue requires confirmation only.",
+     "facts": [
+      "F8",
+      "F15",
+      "F21",
+      "F23",
+      "F25"
+     ],
+     "checks": [
+      "C1",
+      "C2"
+     ],
+     "defences": [],
+     "question": "Was the cheque presented to the bank in time and returned for a reason that the law covers?",
+     "searches": [
+      "presentation of cheque within validity period dishonour section 138 Negotiable Instruments Act",
+      "electronic bank return memo certificate Bharatiya Sakshya Adhiniyam section 63"
+     ]
+    },
+    {
+     "no": 7,
+     "why": "The notice is dated 20 July 2026 and was dispatched on 21 July 2026 (F26, F11, F33), and it demands the cheque amount (F29, C4). The postal proof records the delivery status as returned, addressee left without instructions, on 3 August 2026 (F34, F35). The accused's defence list includes a claim that the notice was not served.",
+     "facts": [
+      "F26",
+      "F27",
+      "F28",
+      "F29",
+      "F31",
+      "F32",
+      "F33",
+      "F34",
+      "F35",
+      "F39",
+      "F40",
+      "F41",
+      "F42"
+     ],
+     "checks": [
+      "C3",
+      "C4"
+     ],
+     "defences": [
+      "NOTICE_NOT_SERVED"
+     ],
+     "question": "Was the demand notice for Rs. 1,60,000 properly served on the accused?",
+     "searches": [
+      "service of demand notice cheque dishonour returned unclaimed deemed service",
+      "demand notice sent by registered post addressee refused or left Negotiable Instruments Act"
+     ]
+    },
+    {
+     "no": 8,
+     "why": "The notice period is 15 days (F30) and the complaint was filed on 14 September 2026 (F13). No confirmed paper says when the notice was received, so both timing checks are unclear and no date has been assumed.",
+     "facts": [
+      "F10",
+      "F11",
+      "F13",
+      "F30",
+      "F35",
+      "F38"
+     ],
+     "checks": [
+      "C5",
+      "C6"
+     ],
+     "defences": [],
+     "question": "Was the complaint filed neither too early nor too late, given that the date the notice was received is not in the record?",
+     "searches": [
+      "limitation for complaint after demand notice period cheque dishonour",
+      "date of receipt of demand notice cheque complaint filed too early"
+     ]
+    },
+    {
+     "no": 9,
+     "why": "The complainant's account is at Janpath Specimen Bank, Naraina Branch, New Delhi (F12), and the court is in Delhi. Usual papers are present, and names, dates and amounts match across papers (C7, C8, C9, C10). The check on the court complex within the city does not cover which complex the case belongs in.",
+     "facts": [
+      "F1",
+      "F2",
+      "F12",
+      "F36",
+      "F37",
+      "F38"
+     ],
+     "checks": [
+      "C7",
+      "C8",
+      "C9",
+      "C10"
+     ],
+     "defences": [],
+     "question": "Was the complaint filed in a court with jurisdiction, and are the supporting papers complete and consistent with each other?",
+     "searches": [
+      "territorial jurisdiction complaint cheque dishonour place of drawee bank branch",
+      "electronic record certificate complaint papers Negotiable Instruments Act"
+     ]
+    }
+   ]
+  },
+  "accused-research": {
+   "issues": [
+    {
+     "no": 1,
+     "law": [
+      {
+       "ref": "Tedhi Singh v. Narayan Dass Mahant, Para 10",
+       "why": "Tedhi Singh (para 10) looked at whether a lost-cheque defence was reported to the police or the bank and set up in the reply notice. Those are the points the accused's team would need to meet if a loss or theft is claimed (F16, F19)."
+      },
+      {
+       "ref": "Rangappa v. Sri Mohan, Para 15",
+       "why": "Rangappa (para 15) rejected a lost-cheque defence that was taken up late, where the stop-payment instructions did not mention a loss. Against the accused if the defence is raised late."
+      },
+      {
+       "ref": "Bir Singh v. Mukesh Kumar, Para 38",
+       "why": "Bir Singh (para 38) holds that a signed blank cheque, voluntarily given and later filled in by the payee, is not invalid for that reason, and the onus stays on the accused. Against the accused if the cheque was given signed but blank."
+      },
+      {
+       "ref": "Laxmi Dyechem v. State of Gujarat, Para 14",
+       "why": "Laxmi Dyechem (para 14) notes that failing to put up a probable defence can justify conviction even where the drawer says the cheque was lost and misused. Against the accused."
+      },
+      {
+       "ref": "Basalingappa v. Mudibasappa, Para 23",
+       "why": "Basalingappa (para 23(iii)) allows the accused to raise a probable defence from the complainant's own materials, which is a route if the signature or the loss point can be tested on the complainant's papers."
+      }
+     ],
+     "gaps": [
+      "Whether the accused says the signature on cheque 447190 is not theirs. No statement from the accused is in the files.",
+      "No bank specimen signature or handwriting report is in the files.",
+      "No police complaint, bank stop-payment instruction or report of a lost cheque book or cheque leaf is in the files.",
+      "How and when the cheque left the accused's control is not shown; no account from the accused is in the files.",
+      "Whether the cheque was signed blank and filled in later is not shown."
+     ],
+     "facts": [
+      {
+       "ref": "F19",
+       "why": "The cheque names the accused as account holder, which ties the cheque to the accused's account (F20). Against the accused on whether the account is theirs; it does not show who signed."
+      },
+      {
+       "ref": "F14",
+       "why": "The cheque itself carries number 447190, the same as in the complaint (F3). Neutral; it identifies the instrument in issue."
+      },
+      {
+       "ref": "F16",
+       "why": "The cheque names Prakash Iyer as payee. The accused's loss or theft point would need to say how the payee came to hold the cheque. Neutral until the accused gives an account."
+      },
+      {
+       "ref": "F20",
+       "why": "The cheque names the drawee bank and branch from which it is drawn. Neutral; the bank's specimen signature is not in the files."
+      },
+      {
+       "ref": "F25",
+       "why": "The return memo gives Funds Insufficient, not a signature mismatch. Helps the accused only in that the signature is not the stated reason for return; it does not show the signature is genuine."
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "law": [
+      {
+       "ref": "Negotiable Instruments Act, 1881, Section 139",
+       "why": "Section 139 presumes, unless the contrary is proved, that the cheque was received for a debt or liability. Against the accused: it is the starting presumption the accused must rebut on this issue."
+      },
+      {
+       "ref": "Tedhi Singh v. Narayan Dass Mahant, Para 9",
+       "why": "Tedhi Singh (para 9) says the complainant need not show capacity at first unless the reply notice put capacity in issue, and that the accused may later show lack of means through independent material, witnesses or cross-examination. Helpful to the accused if a capacity point is pleaded."
+      },
+      {
+       "ref": "Basalingappa v. Mudibasappa, Para 28",
+       "why": "Basalingappa (para 28) holds that where defence evidence questions the complainant's financial capacity, the complainant was expected to explain it, and the court cannot insist that the accused prove a negative. Helpful if the accused leads such evidence."
+      },
+      {
+       "ref": "Kuntegowda v. Thurubaiah, Para 6.7",
+       "why": "Kuntegowda (para 6.7) says failure to reply to the statutory notice gives an inference that the complainant's version has merit, and that a capacity defence should be pleaded in the reply to the notice. Against the accused, since no reply is in the files (F26)."
+      },
+      {
+       "ref": "Basalingappa v. Mudibasappa, Para 17",
+       "why": "Basalingappa (para 17, quoting Kumar Exports para 20) says a bare denial of debt would not serve the accused's purpose; something probable must be put on record. Against a bare denial."
+      }
+     ],
+     "gaps": [
+      "No loan document, bank transfer or receipt showing Rs. 1,60,000 was lent on or about 18 December 2025 is in the files.",
+      "The complainant's financial capacity to lend Rs. 1,60,000 is not shown; no statement of the complainant's means is in the files.",
+      "No reply to the demand notice is in the files, so it is not known whether the accused raised a capacity point in it.",
+      "The accused's own account of the transaction and of any debt is not in the files."
+     ],
+     "facts": [
+      {
+       "ref": "F9",
+       "why": "The complaint says the Rs. 1,60,000 was a friendly loan given on 18 December 2025. It gives a date and a description, which helps the complainant's account. The accused's team would need to test it."
+      },
+      {
+       "ref": "F1",
+       "why": "The complainant is named as Prakash Iyer. Neutral; identifies the party who says the loan was given."
+      },
+      {
+       "ref": "F2",
+       "why": "The accused is named as Shalini Dutta. Neutral; identifies the party who is said to owe the debt."
+      },
+      {
+       "ref": "F18",
+       "why": "The amount in words on the cheque matches the figures in F17. Neutral; the consistency of the amount is not disputed on the papers."
+      },
+      {
+       "ref": "C9",
+       "why": "The papers agree on names, dates and amounts wherever two papers give the same detail. Against the accused, since the papers give no internal inconsistency to rely on."
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "law": [
+      {
+       "ref": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 14",
+       "why": "Dashrathbhai (para 14) states the test as whether there was a legally enforceable debt on the date mentioned in the cheque. Frames the issue around the cheque date (F4, F15) and the loan date (F9)."
+      },
+      {
+       "ref": "K. Hymavathi v. State of Andhra Pradesh, Para 10",
+       "why": "K. Hymavathi (para 10) treats whether a debt was time-barred as a mixed question of law and fact, to be decided on evidence; quashing at the threshold is limited to out-and-out non-recoverable amounts. The accused's point would need to be proved at trial."
+      },
+      {
+       "ref": "K. Hymavathi v. State of Andhra Pradesh, Para 8",
+       "why": "K. Hymavathi (para 8, quoting Natarajan para 7) says whether the debt was time-barred can be decided only after the evidence is adduced. Shows that the accused must lead evidence on this point."
+      },
+      {
+       "ref": "Indian Contract Act, 1872, Section 25",
+       "why": "Contract Act s.25(3) says a written, signed promise to pay a debt barred by limitation is a contract. Against the accused if any such signed writing exists; none is shown in the files."
+      },
+      {
+       "ref": "Limitation Act, 1963, Section 18",
+       "why": "Limitation Act s.18 says an acknowledgment of liability in writing, signed by the party, restarts the period. Against the accused if an acknowledgment exists; the files show none."
+      }
+     ],
+     "gaps": [
+      "The date on which the loan was due for repayment is not in the files.",
+      "The limitation period for recovering this loan is not in the files; no passage on the period is in the law files.",
+      "No signed writing by the accused acknowledging or promising to pay the loan is in the files.",
+      "Whether any demand or payment was made before the cheque date is not shown."
+     ],
+     "facts": [
+      {
+       "ref": "F9",
+       "why": "The complaint gives the loan date as 18 December 2025. This is the starting point for any limitation argument, but the complaint gives no repayment date."
+      },
+      {
+       "ref": "F4",
+       "why": "The cheque is dated 29 June 2026, which is the date on which the debt must be enforceable under L10. Neutral until the due date of the loan is known."
+      },
+      {
+       "ref": "F15",
+       "why": "The cheque itself shows the same date, 29 June 2026. Confirms F4."
+      },
+      {
+       "ref": "F42",
+       "why": "The paper of 12 May 2026 signed by the accused states only a change of address; on its face it does not acknowledge any debt. Helpful to the accused on any acknowledgment argument."
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "law": [
+      {
+       "ref": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 30",
+       "why": "Dashrathbhai (para 30(ii)-(iii)) says a part-payment reduces the legally enforceable debt, and must be endorsed on the cheque under s.56; an endorsed cheque dishonoured on encashment can still attract s.138. Helpful only if a payment was made and endorsed."
+      },
+      {
+       "ref": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 29",
+       "why": "Dashrathbhai (para 29) says that where a part-payment was made after the cheque was drawn but before encashment and was not endorsed, s.138 is not attracted. Helpful to the accused if such a payment is proved (none is shown in F5, F17, F29)."
+      },
+      {
+       "ref": "Negotiable Instruments Act, 1881, Section 56",
+       "why": "Section 56 allows a note of part-payment to be endorsed on the instrument, which may then be negotiated for the balance. Explains the endorsement step that the accused's part-payment case would depend on."
+      },
+      {
+       "ref": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 15",
+       "why": "Dashrathbhai (para 15) notes that cheques issued as security are contemplated to be partly or fully paid before encashment. Helpful to the accused if part payment is proved."
+      },
+      {
+       "ref": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 16",
+       "why": "Dashrathbhai (para 16) says the offence is not made out if the sum on the cheque does not represent a legally enforceable debt at maturity or encashment because of a material change. Helpful to the accused if such a change is proved."
+      }
+     ],
+     "gaps": [
+      "No receipt, bank entry or other paper recording any part payment is in the files.",
+      "The files do not show whether the cheque bears any endorsement; the cheque entries in the file (F14 to F20) record none.",
+      "The amount, date and mode of any payment are not in the files.",
+      "The accused's own account of payments made is not in the files."
+     ],
+     "facts": [
+      {
+       "ref": "F29",
+       "why": "The demand notice asks for the full Rs. 1,60,000 with no credit for any part payment. Against the accused on the part-payment point, unless a payment is proved."
+      },
+      {
+       "ref": "F5",
+       "why": "The cheque amount in figures is Rs. 1,60,000. Neutral; the accused's part-payment argument depends on a payment that is not yet shown."
+      },
+      {
+       "ref": "F17",
+       "why": "The cheque shows the amount in figures as Rs. 1,60,000. Neutral."
+      },
+      {
+       "ref": "F22",
+       "why": "The return memo shows the amount as Rs. 1,60,000. Neutral; consistent with the cheque."
+      },
+      {
+       "ref": "C4",
+       "why": "The cheque total and the amount demanded are the same, Rs. 1,60,000. Against the accused on any point that the notice demanded a different sum."
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "law": [
+      {
+       "ref": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 12",
+       "why": "Dashrathbhai (para 12, principles (ii) and (iii)) says that for a security cheque the loan can be repaid by another mode before maturity, and that if the loan was discharged or there was an altered situation, the cheque should not be presented. Helpful to the accused if either is shown."
+      },
+      {
+       "ref": "Sripati Singh v. State of Jharkhand, Para 17",
+       "why": "Sripati Singh (para 17) says prior discharge of the loan, or an altered situation with an understanding between the parties, is a sine qua non for not presenting a security cheque. Against the accused unless one of those is proved."
+      },
+      {
+       "ref": "Sripati Singh v. State of Jharkhand, Para 16",
+       "why": "Sripati Singh (para 16) says a security cheque matures for presentation if the loan is not repaid in another form by the due date and there is no agreement to defer. Against the accused on this point."
+      },
+      {
+       "ref": "Negotiable Instruments Act, 1881, Section 139",
+       "why": "Section 139 presumes, unless the contrary is proved, that the cheque was received for a debt or liability. Against the accused: the presumption applies to the cheque the accused's team says was security."
+      },
+      {
+       "ref": "Basalingappa v. Mudibasappa, Para 23",
+       "why": "Basalingappa (para 23(ii)) says the accused must raise a probable defence, with the standard being preponderance of probabilities. Frames what the accused's security defence must show."
+      }
+     ],
+     "gaps": [
+      "No loan agreement, repayment schedule or due date is in the files.",
+      "No account from the accused of why the cheque was given, whether as security or otherwise, is in the files.",
+      "No evidence that the loan was repaid in another form before the cheque date, or that the situation changed, is in the files.",
+      "No understanding between the parties to defer repayment is shown in the files."
+     ],
+     "facts": [
+      {
+       "ref": "F9",
+       "why": "The complaint describes the money as a friendly loan and does not mention any security or repayment date. Helpful to the accused's team to test what the security arrangement was, if any."
+      },
+      {
+       "ref": "F14",
+       "why": "The cheque is in the file with its number and signature details recorded as in F19. Confirms the instrument on which the security point would be raised."
+      },
+      {
+       "ref": "F16",
+       "why": "The cheque names Prakash Iyer as payee. Against the accused on any point about who held the cheque as security."
+      },
+      {
+       "ref": "F19",
+       "why": "The cheque names Shalini Dutta as account holder. Against the accused on the presumption that the account holder issued the cheque for a debt."
+      },
+      {
+       "ref": "F4",
+       "why": "The cheque is dated 29 June 2026, after the loan date in F9. Whether this date was a repayment date is not shown."
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "law": [
+      {
+       "ref": "Negotiable Instruments Act, 1881, Section 138",
+       "why": "Section 138 applies where the cheque is returned unpaid because funds are insufficient, and the proviso (a) requires presentation within six months or the validity period. Against the accused on the reason; the presentation point is met on the papers (C1)."
+      },
+      {
+       "ref": "Laxmi Dyechem v. State of Gujarat, Para 15",
+       "why": "Laxmi Dyechem (para 15) reads the reasons in s.138 as a genus, so the stated reason for return falls within it. Against any narrow reading of the return reason."
+      }
+     ],
+     "gaps": [
+      "The bank's statement of the account balance on or about 2 July 2026 is not in the files.",
+      "The original return memo and the bank's record of how and by whom the cheque was presented are not in the files.",
+      "Whether any overdraft or arrangement with the bank existed on the presentation date is not shown."
+     ],
+     "facts": [
+      {
+       "ref": "F8",
+       "why": "The complaint states the return reason as Funds Insufficient. Against the accused; this is the reason s.138 names (C2)."
+      },
+      {
+       "ref": "F25",
+       "why": "The return memo gives Funds Insufficient as the reason. Against the accused; matches F8."
+      },
+      {
+       "ref": "F23",
+       "why": "The cheque was presented on 2 July 2026. Presentment appears in time (C1), so the accused's argument on this point is limited."
+      },
+      {
+       "ref": "F21",
+       "why": "The return memo gives cheque number 447190. Confirms the cheque returned is the one in issue."
+      },
+      {
+       "ref": "C1",
+       "why": "The cheque was presented in time. Against the accused on this point; the check passes."
+      },
+      {
+       "ref": "C2",
+       "why": "The reason for return is one that section 138 names. Against the accused; the check passes."
+      }
+     ]
+    },
+    {
+     "no": 7,
+     "law": [
+      {
+       "ref": "C.C. Alavi Haji v. Palapetty Muhammed, Para 14",
+       "why": "C.C. Alavi Haji (para 14) says that where a notice sent by registered post is returned with a postal endorsement such as house locked or addressee not in station, due service is presumed. Against the accused, since the postal proof records a return (F34)."
+      },
+      {
+       "ref": "Sainaba v. State of Kerala, Para 20",
+       "why": "Sainaba (para 20, quoting K. Bhaskaran para 24) says a notice sent by post to the correct address is deemed served unless the sendee proves it was not really served and that non-service was not his responsibility. The correct-address point is the accused's route; the record does not show the address used."
+      },
+      {
+       "ref": "General Clauses Act, 1897, Section 27",
+       "why": "General Clauses Act s.27 deems service by registered post effected by properly addressing and posting, unless the contrary is proved. Helpful to the accused on whether the address was proper and whether the notice was sent by registered post, which the files do not show."
+      },
+      {
+       "ref": "C.C. Alavi Haji v. Palapetty Muhammed, Para 17",
+       "why": "C.C. Alavi Haji (para 17) says a drawer who claims non-receipt can pay the cheque amount within 15 days of receiving the summons and the complaint, and the complaint is then liable to be rejected. This is the accused's practical route if non-receipt is pursued."
+      },
+      {
+       "ref": "Rangappa v. Sri Mohan, Para 15",
+       "why": "Rangappa (para 15) says failure to reply to the statutory notice leads to an inference that the complainant's version has merit. Against the accused, since no reply is in the files."
+      }
+     ],
+     "gaps": [
+      "The full address on the postal item and the notice is not in the files; F32 gives only the name. Whether it was sent to the address in F42 is not shown.",
+      "Whether the notice was sent by registered post is not shown; the postal proof gives a tracking number only (F31).",
+      "Whether the accused received the notice, or was at the address when it was delivered, is not shown; no statement from the accused is in the files.",
+      "The envelope and the postal return slip are not in the files.",
+      "Whether the accused replied to the notice (F26), or paid within 15 days of receiving the summons, is not shown; no such paper is in the files."
+     ],
+     "facts": [
+      {
+       "ref": "F42",
+       "why": "The paper signed by the accused on 12 May 2026 states a new address at 230, Canal View, Pitampura and that it was received by hand and signed by the complainant on that date. Helpful to the accused if the notice went to the former address."
+      },
+      {
+       "ref": "F39",
+       "why": "The paper is titled as a letter about change of address. Helpful to the accused on the question of which address the complainant knew."
+      },
+      {
+       "ref": "F40",
+       "why": "The change-of-address paper is dated 12 May 2026. Helpful to the accused on the timing of the address change, before the notice was dispatched on 21 July 2026 (F33)."
+      },
+      {
+       "ref": "F41",
+       "why": "The change-of-address paper is signed or issued by the accused. Helpful to the accused on who gave the new address."
+      },
+      {
+       "ref": "F32",
+       "why": "The postal proof records the item as addressed to Shalini Dutta, without a street address in the file. Against the accused unless the address used is shown to be the old one."
+      },
+      {
+       "ref": "F27",
+       "why": "The demand notice is addressed to Shalini Dutta. Neutral; the address on the notice is not recorded in the file."
+      },
+      {
+       "ref": "F31",
+       "why": "The postal proof gives tracking number ED453502648IN and does not say the item was sent by registered post. Helpful to the accused on whether L21 and L24 apply."
+      },
+      {
+       "ref": "F33",
+       "why": "The notice was dispatched on 21 July 2026. Neutral; establishes the dispatch date."
+      },
+      {
+       "ref": "F34",
+       "why": "The postal proof records the delivery status as returned, addressee left without instructions. Against the accused, since it supports a presumption of service."
+      },
+      {
+       "ref": "F35",
+       "why": "The postal proof records 3 August 2026 as the delivery or return date. Against the accused on the date; whether it is a return or delivery date is not clear from the file."
+      },
+      {
+       "ref": "F26",
+       "why": "The demand notice is dated 20 July 2026. Neutral; establishes the notice date."
+      },
+      {
+       "ref": "C3",
+       "why": "The notice was sent in time. Against the accused on any argument that the notice was sent late."
+      }
+     ]
+    },
+    {
+     "no": 8,
+     "law": [
+      {
+       "ref": "Negotiable Instruments Act, 1881, Section 142",
+       "why": "Section 142(1)(b) requires the complaint within one month of the date on which the cause of action arises under the s.138 proviso (c), with a proviso allowing the court to take cognizance later for sufficient cause. Frames the lateness argument, which depends on a cause-of-action date that the files do not fix."
+      },
+      {
+       "ref": "Negotiable Instruments Act, 1881, Section 138",
+       "why": "Section 138 proviso (b) requires notice within thirty days of the receipt of information from the bank, and proviso (c) gives fifteen days from receipt of the notice to pay. Frames the timing checks, whose dates are not in the record."
+      },
+      {
+       "ref": "Sainaba v. State of Kerala, Para 20",
+       "why": "Sainaba (para 20, quoting K. Bhaskaran para 25) says that where a notice is returned as unclaimed, that date is the commencing date for the 15 days. Shows why the return date matters to the timing argument, and cuts both ways."
+      }
+     ],
+     "gaps": [
+      "The date on which the complainant received the bank's information of the return is not in the files; F7 and F24 give only the memo date.",
+      "The date on which the accused received the notice is not in the files; C5 and C6 cannot be worked out without it.",
+      "Whether F35 is the date of return to the sender or of delivery is not stated in the files.",
+      "The cause-of-action date under s.142(1)(b) is not fixed in the files, so the one-month limit cannot be checked."
+     ],
+     "facts": [
+      {
+       "ref": "F13",
+       "why": "The complaint was filed on 14 September 2026. The lateness and earliness arguments both depend on dates not in the file (C5, C6)."
+      },
+      {
+       "ref": "F10",
+       "why": "The demand notice is dated 20 July 2026. Neutral; starts the notice timeline."
+      },
+      {
+       "ref": "F11",
+       "why": "The complaint says the notice was dispatched on 21 July 2026. Neutral; consistent with F33."
+      },
+      {
+       "ref": "F7",
+       "why": "The complaint gives the return memo date as 3 July 2026. Neutral; the date of the memo is not the date the complainant received information from the bank."
+      },
+      {
+       "ref": "F24",
+       "why": "The return memo is dated 3 July 2026. Neutral; relevant to when the 30-day window in s.138 proviso (b) started, which the files do not fix."
+      },
+      {
+       "ref": "F30",
+       "why": "The demand notice gives 15 days to pay. Neutral; matches the statutory period in proviso (c)."
+      },
+      {
+       "ref": "F35",
+       "why": "The postal proof records 3 August 2026 as the delivery or return date. The accused's point depends on which it is, and the file does not say."
+      },
+      {
+       "ref": "F38",
+       "why": "The affidavit was sworn on 14 September 2026, the same day as the complaint (F13). Neutral; no timing argument on its own."
+      },
+      {
+       "ref": "C5",
+       "why": "The check on whether the complaint was filed too early is unclear, because no paper says when the notice was received. Helpful to the accused on the point that the date is not proved."
+      },
+      {
+       "ref": "C6",
+       "why": "The check on whether the complaint was filed too late is unclear, because no paper says when the notice was received. Helpful to the accused on the point that the date is not proved."
+      }
+     ]
+    },
+    {
+     "no": 9,
+     "law": [
+      {
+       "ref": "Negotiable Instruments Act, 1881, Section 142",
+       "why": "Section 142(2) places the trial in the court within whose local jurisdiction the drawee bank branch where the drawer keeps the account is situated, or for collection, the payee's bank branch. Both the drawee branch (F20) and the complainant's branch (F12) are at Naraina, so the accused's point is limited to which court complex covers the area."
+      }
+     ],
+     "gaps": [
+      "Which court complex covers the Naraina branch area is not in the files; C7 does not check the complex.",
+      "How the cheque was presented, whether through the payee's account or directly, is not shown in the files, which decides which limb of s.142(2) applies."
+     ],
+     "facts": [
+      {
+       "ref": "F20",
+       "why": "The cheque is drawn on Yamuna Demo Bank, Naraina Branch, which is the drawee branch under s.142(2)(b). Neutral; this places the offence at the Naraina branch."
+      },
+      {
+       "ref": "F6",
+       "why": "The drawer's bank is Yamuna Demo Bank, Naraina Branch. Neutral; confirms F20."
+      },
+      {
+       "ref": "F12",
+       "why": "The complainant's bank branch is Janpath Specimen Bank, Naraina Branch, New Delhi. Neutral; relevant if the cheque was delivered for collection through the payee's account under s.142(2)(a)."
+      },
+      {
+       "ref": "C7",
+       "why": "The check passes on city, but it does not check which court complex covers the branch. Helpful to the accused on the court complex point, which is not resolved."
+      },
+      {
+       "ref": "C8",
+       "why": "The usual papers are present. Against the accused; no missing paper is shown."
+      },
+      {
+       "ref": "C9",
+       "why": "Names, dates and amounts agree wherever two papers give the same detail. Against the accused on any paper-consistency argument."
+      },
+      {
+       "ref": "C10",
+       "why": "Each event comes after the one before it. Against the accused on any date-order argument."
+      },
+      {
+       "ref": "F36",
+       "why": "The affidavit is deposed by Prakash Iyer as complainant. Neutral; the complaint is supported by a sworn affidavit."
+      },
+      {
+       "ref": "F37",
+       "why": "The affidavit gives the complainant's capacity as complainant. Neutral."
+      }
+     ]
+    }
+   ],
+   "searches": [
+    "Limitation Act 1963 period for recovery of money lent and time-bar defence in NI Act section 138 cases",
+    "General Clauses Act section 27 deemed service of notice by unregistered post or speed post under NI Act section 138",
+    "Section 142(1)(b) NI Act one month limit cause of action date when notice returned unclaimed"
+   ]
+  },
+  "complainant-research": {
+   "issues": [
+    {
+     "no": 1,
+     "law": [
+      {
+       "ref": "Negotiable Instruments Act, 1881, Section 139",
+       "why": "Section 139 presumes that a cheque was received for a debt or liability unless the contrary is proved. Helps the complainant once the cheque is shown to be the accused's, but the record does not yet show that the signature is admitted."
+      },
+      {
+       "ref": "Rangappa v. Sri Mohan, Para 15",
+       "why": "Rangappa treated a loss-of-blank-cheque defence taken up belatedly as not a probable defence. Helps; the passage reports the court's view on its own facts."
+      },
+      {
+       "ref": "Tedhi Singh v. Narayan Dass Mahant, Para 10",
+       "why": "Tedhi Singh notes that no complaint of the loss was made to the police or the bank. Helps if, as the record shows, no loss report exists for cheque 447190."
+      },
+      {
+       "ref": "Bir Singh v. Mukesh Kumar, Para 38",
+       "why": "Even where a signed blank cheque was voluntarily given and later filled in, the onus stays on the accused to show no debt was discharged. Helps by keeping the onus on the accused."
+      }
+     ],
+     "gaps": [
+      "The record does not show whether the accused admits signing cheque 447190. The accused's reply, if any, is not in the record.",
+      "No police report, bank stop-payment instruction or other paper about a loss or theft of cheque 447190 is in the record.",
+      "No handwriting or signature comparison is in the record."
+     ],
+     "facts": [
+      {
+       "ref": "F3",
+       "why": "The complaint gives cheque number 447190, which matches the cheque itself (F14) and the return memo (F21). Helps: the papers agree on which cheque is in issue (C9)."
+      },
+      {
+       "ref": "F16",
+       "why": "The payee on the cheque is Prakash Iyer, the complainant (F1). Helps: the complainant is the named payee."
+      },
+      {
+       "ref": "F19",
+       "why": "The account holder on the cheque is Shalini Dutta, the accused (F2). Helps: the cheque is on the accused's account."
+      },
+      {
+       "ref": "F20",
+       "why": "The cheque is drawn on Yamuna Demo Bank, Naraina Branch. Helps: it ties the cheque to the accused's account."
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "law": [
+      {
+       "ref": "Negotiable Instruments Act, 1881, Section 139",
+       "why": "Section 139 presumes that the holder received the cheque for a debt or liability unless the contrary is proved. Helps: the presumption favours the complainant on the debt question."
+      },
+      {
+       "ref": "Basalingappa v. Mudibasappa, Para 23",
+       "why": "Basalingappa states that once execution of the cheque is admitted, Section 139 mandates a presumption that the cheque was for a debt or liability. Helps, but only after execution is admitted, which the record does not yet show."
+      },
+      {
+       "ref": "Tedhi Singh v. Narayan Dass Mahant, Para 9",
+       "why": "Tedhi Singh holds that the complainant need not first show financial capacity unless the reply to the statutory notice sets up a lack of means. Helps if the accused's reply does not raise it; the record does not say whether a reply was sent."
+      },
+      {
+       "ref": "Basalingappa v. Mudibasappa, Para 28",
+       "why": "In Basalingappa the accused's evidence questioned the complainant's financial capacity, and the complainant was held to have had to explain it. Against: it shows that capacity can be put in issue by the accused's evidence."
+      },
+      {
+       "ref": "Rajesh Jain v. Ajay Singh, Para 15",
+       "why": "This passage reports the trial court's grounds, which included no dates for the loans and no formal loan agreement. Against, but it reports the trial court's reasons, not a holding."
+      }
+     ],
+     "gaps": [
+      "The record has no loan agreement, receipt, bank transfer or ledger for the Rs. 1,60,000 said to be lent on 18 December 2025 (F9).",
+      "The record does not show how or when the money was handed over to the accused.",
+      "The record does not show the complainant's means to lend Rs. 1,60,000 at that time. Whether this must be shown depends on whether the accused raised it in the reply (L13).",
+      "The record does not say whether the accused replied to the demand notice (F26). A reply that denies the loan or the complainant's means would change what the complainant must prove."
+     ],
+     "facts": [
+      {
+       "ref": "F9",
+       "why": "The complaint says the money was a friendly loan of Rs. 1,60,000 given on 18 December 2025. Helps as the stated debt; the record contains no loan paper for it."
+      },
+      {
+       "ref": "F17",
+       "why": "The amount in figures on the cheque is Rs. 1,60,000. Helps: the cheque is for the sum said to be owed (C9)."
+      },
+      {
+       "ref": "F18",
+       "why": "The amount in words is One Lakh Sixty Thousand Only. Helps: the words match the figures on the cheque."
+      },
+      {
+       "ref": "F36",
+       "why": "The affidavit by Prakash Iyer, sworn on 14 September 2026 (F38), supports the complaint's account of the loan. Helps, though it is a party's own statement."
+      },
+      {
+       "ref": "C9",
+       "why": "Names, dates and amounts match across the papers where two papers give the same detail. Helps: the complainant's papers are consistent."
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "law": [
+      {
+       "ref": "K. Hymavathi v. State of Andhra Pradesh, Para 10",
+       "why": "K. Hymavathi says limitation is a mixed question of law and fact to be decided on the evidence, so it is not normally decided at the quashing stage. Helps: the time-bar defence has to be proved at trial."
+      },
+      {
+       "ref": "K. Hymavathi v. State of Andhra Pradesh, Para 8",
+       "why": "This passage reports the holding in S. Natarajan that whether a debt was time-barred can be decided only after the evidence is adduced. Helps: the defence cannot be decided on the papers alone."
+      },
+      {
+       "ref": "Indian Contract Act, 1872, Section 25",
+       "why": "Section 25(3) of the Contract Act treats a signed written promise to pay a debt barred by limitation as a contract. Helps only if such a signed writing exists; none appears in the record."
+      },
+      {
+       "ref": "Limitation Act, 1963, Section 18",
+       "why": "Section 18 of the Limitation Act restarts the period on a signed written acknowledgment of liability. Helps only if the accused signed such an acknowledgment; the record does not show one."
+      }
+     ],
+     "gaps": [
+      "No law passage in the files states the limitation period for recovering a loan of this kind. A library search is requested.",
+      "No writing signed by the accused acknowledging the debt after 18 December 2025 is in the record.",
+      "The repayment due date for the loan is not in the record."
+     ],
+     "facts": [
+      {
+       "ref": "F9",
+       "why": "The loan is dated 18 December 2025 (F9). Relevant to whether the debt was enforceable on the cheque date."
+      },
+      {
+       "ref": "F15",
+       "why": "The cheque is dated 29 June 2026, the date on which the debt must be enforceable (F4). Relevant to the time gap."
+      },
+      {
+       "ref": "F40",
+       "why": "The letter about change of address is dated 12 May 2026. Neutral: on the facts summary it does not mention the loan, so it is not shown to acknowledge the debt."
+      },
+      {
+       "ref": "F42",
+       "why": "The letter says the accused moved to Pitampura and asks for letters there. Neutral for this issue: it does not mention any debt."
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "law": [
+      {
+       "ref": "Basalingappa v. Mudibasappa, Para 23",
+       "why": "Basalingappa says the accused must raise a probable defence and prove it on a preponderance of probabilities. Helps: the accused carries the burden on part payment."
+      },
+      {
+       "ref": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 30",
+       "why": "Dashrathbhai holds that a part payment made before encashment changes the legally enforceable debt, and in that case the part-payment defence succeeded. Against: a proven part payment can defeat the offence for the amount paid."
+      },
+      {
+       "ref": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 29",
+       "why": "Dashrathbhai says part payment must be endorsed on the cheque, and if an unendorsed cheque is dishonoured the offence is not attracted. Against if part payment is proved; helps if no endorsement exists."
+      },
+      {
+       "ref": "Negotiable Instruments Act, 1881, Section 56",
+       "why": "Section 56 of the NI Act allows a note of part payment to be endorsed on the instrument. Helps: a part payment should appear on the cheque, and the record shows none."
+      }
+     ],
+     "gaps": [
+      "No paper in the record records any part payment by the accused.",
+      "No endorsement of part payment on cheque 447190 is recorded in the facts (F14 to F20).",
+      "The accused's version of any payment is not in the record."
+     ],
+     "facts": [
+      {
+       "ref": "F5",
+       "why": "The cheque amount is Rs. 1,60,000 (F17). Helps: the cheque is for the full sum claimed."
+      },
+      {
+       "ref": "F22",
+       "why": "The return memo states the amount as Rs. 1,60,000. Helps: the same amount appears in the bank's record."
+      },
+      {
+       "ref": "F29",
+       "why": "The demand notice demands Rs. 1,60,000. Helps: the notice and cheque match, which C4 confirms."
+      },
+      {
+       "ref": "C4",
+       "why": "The cheque total and the notice demand are the same amount. Helps: the notice demanded the cheque amount."
+      }
+     ]
+    },
+    {
+     "no": 5,
+     "law": [
+      {
+       "ref": "Sripati Singh v. State of Jharkhand, Para 16",
+       "why": "Sripati Singh holds that a cheque issued as security for a financial transaction is not a worthless paper in every case. Helps: a security cheque can be presented."
+      },
+      {
+       "ref": "Sripati Singh v. State of Jharkhand, Para 17",
+       "why": "Sripati Singh says there is no hard and fast rule that a security cheque can never be presented, and that prior discharge or an altered situation is the drawer's defence. Helps: the drawer must show discharge or an altered situation."
+      },
+      {
+       "ref": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 12",
+       "why": "Dashrathbhai principle (i) says that where the borrower defaults on repaying a loan within the agreed time, a cheque issued for security matures for presentation and s.138 is attracted. Helps if the loan fell due before the cheque date and was not repaid; the record does not show that."
+      },
+      {
+       "ref": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 15",
+       "why": "Dashrathbhai says security cheques are issued with the contemplation that the sum may be paid before encashment. Against: it supports the accused's reading that part or full repayment can happen before presentation."
+      }
+     ],
+     "gaps": [
+      "The agreed repayment date for the loan is not in the record, so it cannot be shown whether the loan fell due before 29 June 2026 (F4).",
+      "The record does not say whether the cheque was given as security or as payment.",
+      "The record does not show any repayment or altered situation; the accused's version is not in the record."
+     ],
+     "facts": [
+      {
+       "ref": "F9",
+       "why": "The complaint describes the money as a friendly loan, not as security (F9). Helps: the complaint's own account is a loan."
+      },
+      {
+       "ref": "F4",
+       "why": "The cheque is dated 29 June 2026. Relevant to whether the loan had fallen due by that date."
+      },
+      {
+       "ref": "F15",
+       "why": "The cheque on record is dated 29 June 2026. Confirms the cheque date in the complaint."
+      }
+     ]
+    },
+    {
+     "no": 6,
+     "law": [
+      {
+       "ref": "Negotiable Instruments Act, 1881, Section 138",
+       "why": "Proviso (a) to Section 138 requires presentation within six months from the date of the cheque or its validity, whichever is earlier. Helps: presentation on 2 July 2026 is in time (C1)."
+      },
+      {
+       "ref": "Laxmi Dyechem v. State of Gujarat, Para 15",
+       "why": "Laxmi Dyechem holds that insufficiency of funds is a genus and that the specific reasons are species of it. Helps: Funds Insufficient is the core ground under Section 138."
+      }
+     ],
+     "gaps": [
+      "The date on which the complainant received the bank's information of the return is not in the record. Proviso (b) of L1 measures the demand window from that information."
+     ],
+     "facts": [
+      {
+       "ref": "F8",
+       "why": "The reason for return is Funds Insufficient. Helps: the reason falls within Section 138 (C2)."
+      },
+      {
+       "ref": "F23",
+       "why": "The cheque was presented on 2 July 2026. Helps: presentation was within the time limit (C1)."
+      },
+      {
+       "ref": "F24",
+       "why": "The return memo is dated 3 July 2026. Helps: it confirms the date of the return."
+      },
+      {
+       "ref": "F25",
+       "why": "The return memo gives Funds Insufficient as the reason. Helps: the bank's own record gives the same reason."
+      },
+      {
+       "ref": "C1",
+       "why": "The cheque was presented in time. Helps: the presentation proviso is met."
+      },
+      {
+       "ref": "C2",
+       "why": "The reason for return is covered by Section 138. Helps: the dishonour ground is met."
+      }
+     ]
+    },
+    {
+     "no": 7,
+     "law": [
+      {
+       "ref": "C.C. Alavi Haji v. Palapetty Muhammed, Para 14",
+       "why": "C.C. Alavi Haji says that a notice sent by registered post to the correct address is presumed served under Section 27. Helps only if the notice went to the correct address and by registered post; the record shows neither. The endorsement in F34 is not one of the listed examples."
+      },
+      {
+       "ref": "Sainaba v. State of Kerala, Para 20",
+       "why": "Sainaba, quoting K. Bhaskaran, says a notice sent by post to the correct address may be deemed served unless the sendee proves non-service that was not his fault. Helps if the accused cannot show non-service."
+      },
+      {
+       "ref": "General Clauses Act, 1897, Section 27",
+       "why": "Section 27 of the General Clauses Act deems service by registered post effected unless the contrary is proved. Helps by analogy, since the NI Act does not itself require post; the passage applies only to Central Acts that authorise post."
+      },
+      {
+       "ref": "C.C. Alavi Haji v. Palapetty Muhammed, Para 17",
+       "why": "C.C. Alavi Haji says a drawer who claims non-receipt can pay within 15 days of receiving the summons, and a drawer who does not is not in a position to contend improper service. Helps by putting the accused's remedy after summons."
+      }
+     ],
+     "gaps": [
+      "The address to which the notice and postal article were sent is not in the record. The facts give only the addressee's name (F27, F32).",
+      "The record does not say whether the postal article was sent by registered post, which the presumption in L21 and L24 requires.",
+      "No certificate of posting, and no postal tracking record beyond the tracking number (F31), is in the record.",
+      "The record does not show whether the accused paid within 15 days of receiving the summons, as L22 contemplates.",
+      "No reply by the accused to the notice is in the record."
+     ],
+     "facts": [
+      {
+       "ref": "F26",
+       "why": "The demand notice is dated 20 July 2026. Helps: the notice is on the record."
+      },
+      {
+       "ref": "F27",
+       "why": "The notice is addressed to Shalini Dutta. Helps: the addressee is the accused."
+      },
+      {
+       "ref": "F33",
+       "why": "The postal article was dispatched on 21 July 2026. Helps: dispatch is recorded (C3)."
+      },
+      {
+       "ref": "F34",
+       "why": "The postal proof says the delivery status was Returned, Addressee Left Without Instructions. Hurts: the endorsement is not one of those listed in L21, and whether it counts as unclaimed is open."
+      },
+      {
+       "ref": "F35",
+       "why": "The return date is 3 August 2026. Helps if that date starts the period as an unclaimed return (L23)."
+      },
+      {
+       "ref": "F42",
+       "why": "The accused's letter dated 12 May 2026 asks for letters to go to 230, Canal View, Pitampura. Hurts: it predates the notice (F26), and the record does not say whether the notice went there."
+      },
+      {
+       "ref": "C3",
+       "why": "The notice was sent in time. Helps: the notice timing is met."
+      },
+      {
+       "ref": "C4",
+       "why": "The notice demands the cheque amount. Helps: the notice content matches (F29)."
+      }
+     ]
+    },
+    {
+     "no": 8,
+     "law": [
+      {
+       "ref": "Sainaba v. State of Kerala, Para 20",
+       "why": "Sainaba, quoting K. Bhaskaran, says that when a notice is returned as unclaimed, that date is the start of the 15-day period. Helps if the return on 3 August 2026 (F35) is treated as an unclaimed return; the endorsement wording in F34 must be checked."
+      },
+      {
+       "ref": "Negotiable Instruments Act, 1881, Section 142",
+       "why": "Section 142(1)(b) requires a complaint within one month of the cause of action under clause (c), and the proviso lets the court take cognizance later on sufficient cause. Helps: if the window is missed, sufficient cause may be shown."
+      },
+      {
+       "ref": "Negotiable Instruments Act, 1881, Section 138",
+       "why": "Proviso (c) to Section 138 requires payment within fifteen days of receipt of the notice. Helps: the start of that period is what decides the filing window, and the record does not fix it."
+      }
+     ],
+     "gaps": [
+      "No paper gives the date on which the notice was received, so the fifteen-day period cannot be fixed (C5, C6).",
+      "The record does not fix the cause-of-action date under clause (c), which the one-month period in s.142 runs from.",
+      "If the complaint is treated as late, no sufficient-cause explanation for the delay is in the record.",
+      "The Sainaba return-date rule is stated for a notice returned as unclaimed. The postal wording in F34 is 'left without instructions', so whether the rule applies is open."
+     ],
+     "facts": [
+      {
+       "ref": "F10",
+       "why": "The demand notice date is 20 July 2026. Relevant to the notice timeline (C3)."
+      },
+      {
+       "ref": "F11",
+       "why": "The notice was dispatched on 21 July 2026. Relevant to the timeline."
+      },
+      {
+       "ref": "F13",
+       "why": "The complaint was filed on 14 September 2026. Relevant to whether it was filed within the window."
+      },
+      {
+       "ref": "F30",
+       "why": "The notice gives 15 days to pay. Relevant to the 15-day period in proviso (c) of L1."
+      },
+      {
+       "ref": "F35",
+       "why": "The postal return date is 3 August 2026. Relevant if the return date starts the period (L23)."
+      },
+      {
+       "ref": "C5",
+       "why": "The check on filing too early is unclear. The receipt date of the notice is not in the record, so it passes or fails only once that date is known."
+      },
+      {
+       "ref": "C6",
+       "why": "The check on filing too late is unclear for the same reason. No date is assumed."
+      }
+     ]
+    },
+    {
+     "no": 9,
+     "law": [
+      {
+       "ref": "Negotiable Instruments Act, 1881, Section 142",
+       "why": "Section 142(2) requires that the offence be tried by the court in whose local jurisdiction the relevant bank branch is situated, namely the payee's branch for collection or the drawee branch for direct presentation. Helps if Naraina falls within this court's local limits; the record does not confirm that."
+      }
+     ],
+     "gaps": [
+      "The court complex and its local limits are not in the record, so whether Naraina lies within them is not confirmed.",
+      "The record does not say whether the cheque was delivered for collection through the complainant's account or presented directly (F23).",
+      "The court's rank is not in the record. Section 142(1)(c) needs a court not inferior to a Metropolitan Magistrate or Judicial Magistrate of the first class."
+     ],
+     "facts": [
+      {
+       "ref": "F1",
+       "why": "The complainant is Prakash Iyer, who files the complaint. Helps: the complainant is the payee who may complain (L4)."
+      },
+      {
+       "ref": "F6",
+       "why": "The drawer's bank is Yamuna Demo Bank, Naraina Branch. Helps if this is the drawee branch where the accused holds the account (L4(2)(b))."
+      },
+      {
+       "ref": "F12",
+       "why": "The complainant's bank is Janpath Specimen Bank, Naraina Branch, New Delhi. Helps if the cheque was delivered for collection through this branch (L4(2)(a))."
+      },
+      {
+       "ref": "F36",
+       "why": "The affidavit is sworn by the complainant (F37). Helps: the supporting papers are present (C8)."
+      },
+      {
+       "ref": "C7",
+       "why": "The complainant's account is in this court's city. Helps at city level only; it does not confirm the court complex (C7)."
+      },
+      {
+       "ref": "C8",
+       "why": "The usual papers are present. Helps: the complaint is supported by the papers."
+      }
+     ]
+    }
+   ],
+   "searches": [
+    "Limitation Act 1963 period for suit to recover money lent, applied to NI Act section 138 complaint",
+    "General Clauses Act section 27 notice returned addressee left without instructions NI Act 138 deemed service",
+    "NI Act section 142(2) territorial jurisdiction drawee bank branch drawer account Delhi court complex",
+    "NI Act section 138 demand notice sent to changed address deemed service presumption"
+   ]
+  },
+  "complainant-draft": {
+   "issues": [
+    {
+     "no": 1,
+     "gaps": [
+      "The accused's reply, if any, is not in the record, so it is not known whether the accused admits signing cheque 447190.",
+      "No police report, bank stop-payment instruction or other paper about a loss or theft of cheque 447190 is in the record.",
+      "No handwriting or signature comparison is in the record."
+     ],
+     "claims": [
+      {
+       "text": "The cheque is drawn on the accused's account at Yamuna Demo Bank, Naraina Branch, and names the complainant as payee.",
+       "cites": [
+        {
+         "ref": "F19",
+         "quote": null
+        },
+        {
+         "ref": "F20",
+         "quote": null
+        },
+        {
+         "ref": "F16",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "Basalingappa holds that once execution of the cheque is admitted, section 139 mandates a presumption that the cheque was for a debt or liability.",
+       "cites": [
+        {
+         "ref": "Basalingappa v. Mudibasappa, Para 23",
+         "quote": "Once the execution of cheque is admitted Section 139 of the Act mandates a presumption"
+        }
+       ],
+       "defence": "SIGNATURE_DISPUTED"
+      },
+      {
+       "text": "Rangappa held that a loss-of-blank-cheque defence taken up belatedly was not a probable defence on its own facts.",
+       "cites": [
+        {
+         "ref": "Rangappa v. Sri Mohan, Para 15",
+         "quote": "the defence of the loss of a blank cheque was taken up belatedly"
+        }
+       ],
+       "defence": "STOLEN_CHEQUE"
+      },
+      {
+       "text": "Tedhi Singh notes that no complaint of a loss of the cheque book or signed cheque leaf was made to the police or the bank, which bears on a later plea of loss.",
+       "cites": [
+        {
+         "ref": "Tedhi Singh v. Narayan Dass Mahant, Para 10",
+         "quote": "No complaint was given of the loss of the cheque book or the signed cheque leaf either to the police or to the bank."
+        }
+       ],
+       "defence": "STOLEN_CHEQUE"
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says the cheque is drawn on the accused's account and names the complainant as payee. Whether the accused admits signing it is not yet in the record, and a plea of loss or theft would need support."
+    },
+    {
+     "no": 2,
+     "gaps": [
+      "The record has no loan agreement, receipt, bank transfer or ledger for the loan sum said to have been lent.",
+      "The record does not show how or when the money was handed over to the accused.",
+      "The record does not show the complainant's means to lend the money at that time.",
+      "The accused's reply to the demand notice, if any, is not in the record. A reply denying the loan or the complainant's means would change what must be proved.",
+      "The affidavit facts record only the deponent, the capacity and the date sworn; what the affidavit says about the loan is not in the record."
+     ],
+     "claims": [
+      {
+       "text": "The complaint says the money was a friendly loan of Rs. 1,60,000 given on 18 December 2025.",
+       "cites": [
+        {
+         "ref": "F9",
+         "quote": null
+        }
+       ],
+       "defence": "NO_DEBT"
+      },
+      {
+       "text": "Section 139 presumes that the holder received the cheque for a debt or liability unless the contrary is proved.",
+       "cites": [
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 139",
+         "quote": "It shall be presumed, unless the contrary is proved, that the holder of a cheque received the cheque"
+        }
+       ],
+       "defence": "NO_DEBT"
+      },
+      {
+       "text": "Rangappa says there is an initial presumption favouring the complainant on the question of a legally enforceable debt.",
+       "cites": [
+        {
+         "ref": "Rangappa v. Sri Mohan, Para 14",
+         "quote": "there can be no doubt that there is an initial presumption which favours the complainant"
+        }
+       ],
+       "defence": "NO_DEBT"
+      },
+      {
+       "text": "Tedhi Singh holds that the complainant need not first lead evidence of financial capacity unless the reply to the statutory notice sets up that the complainant lacked the means.",
+       "cites": [
+        {
+         "ref": "Tedhi Singh v. Narayan Dass Mahant, Para 9",
+         "quote": "it cannot be expected of the complainant to initially lead evidence to show that he had the financial capacity"
+        }
+       ],
+       "defence": "NO_DEBT"
+      },
+      {
+       "text": "Basalingappa is the strongest law against the complainant: where the accused's evidence questions financial capacity, the complainant was held to have had to explain it.",
+       "cites": [
+        {
+         "ref": "Basalingappa v. Mudibasappa, Para 28",
+         "quote": "it was incumbent on the complainant to have explained his financial capacity"
+        }
+       ],
+       "defence": null
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says a loan was given and the cheque was issued for it, and that the statutory presumption favours the complainant until the accused raises a probable defence. The record contains no loan paper, which the accused may use."
+    },
+    {
+     "no": 3,
+     "gaps": [
+      "No law passage in the files states the limitation period for recovering a loan of this kind. A library search is needed.",
+      "No writing signed by the accused acknowledging the debt after the loan was made is in the record.",
+      "The repayment due date for the loan is not in the record."
+     ],
+     "claims": [
+      {
+       "text": "The Supreme Court in K. Hymavathi, quoting S. Natarajan, held that whether a debt was time-barred can be decided only after the evidence is adduced.",
+       "cites": [
+        {
+         "ref": "K. Hymavathi v. State of Andhra Pradesh, Para 8",
+         "quote": "Whether the debt was time-barred or not can be decided only after the evidence is adduced"
+        }
+       ],
+       "defence": "TIME_BARRED_DEBT"
+      },
+      {
+       "text": "The test is whether the dishonoured cheque represented a legally enforceable debt on the date of maturity or presentation, and the complaint dates the cheque 29 June 2026.",
+       "cites": [
+        {
+         "ref": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 30",
+         "quote": "the cheque that is dishonoured must represent a legally enforceable debt on the date of maturity or presentation"
+        },
+        {
+         "ref": "F15",
+         "quote": null
+        }
+       ],
+       "defence": null
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says whether the debt was time-barred is a question for the evidence at trial, not for decision on the papers. The limitation position for this loan is not fixed in the record."
+    },
+    {
+     "no": 4,
+     "gaps": [
+      "No paper in the record records any part payment by the accused, and the accused's version of any payment is not in the record.",
+      "No endorsement of a part payment on cheque 447190 is recorded in the cheque facts.",
+      "If a part payment made before encashment were proved, Dashrathbhai holds that the cheque would not then represent the enforceable debt for that sum. This is the main risk on this issue."
+     ],
+     "claims": [
+      {
+       "text": "The cheque, the return memo and the demand notice each state the sum as Rs. 1,60,000, and the check that the notice demands the cheque amount passes. This shows the papers agree, though it does not by itself exclude a payment.",
+       "cites": [
+        {
+         "ref": "F17",
+         "quote": null
+        },
+        {
+         "ref": "F22",
+         "quote": null
+        },
+        {
+         "ref": "F29",
+         "quote": null
+        },
+        {
+         "ref": "C4",
+         "quote": null
+        }
+       ],
+       "defence": "PART_PAYMENT"
+      },
+      {
+       "text": "Basalingappa says the accused must raise the probable defence. The standard of proof for rebutting the presumption is that of preponderance of probabilities.",
+       "cites": [
+        {
+         "ref": "Basalingappa v. Mudibasappa, Para 23",
+         "quote": "the onus is on the accused to raise the probable defence"
+        },
+        {
+         "ref": "Basalingappa v. Mudibasappa, Para 23",
+         "quote": "The standard of proof for rebutting the presumption is that of preponderance of probabilities"
+        }
+       ],
+       "defence": "PART_PAYMENT"
+      },
+      {
+       "text": "Dashrathbhai requires a part payment made before encashment to be endorsed on the cheque, so a part payment must be shown on the cheque or proved by the accused.",
+       "cites": [
+        {
+         "ref": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 29",
+         "quote": "such payment must be endorsed on the cheque under Section 56 of the Act"
+        }
+       ],
+       "defence": "PART_PAYMENT"
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says the cheque, the return memo and the demand notice state the same sum, and that no paper records a payment. The accused would have to raise and prove any part payment."
+    },
+    {
+     "no": 5,
+     "gaps": [
+      "The agreed repayment date for the loan is not in the record, so it cannot be shown whether the loan had fallen due before the cheque date.",
+      "The record does not say whether the cheque was given as security or as payment.",
+      "The record shows no repayment or altered situation, and the accused's version is not in the record.",
+      "Dashrathbhai says security cheques are issued with the contemplation that the sum may be paid before encashment, which supports the accused's reading (L33)."
+     ],
+     "claims": [
+      {
+       "text": "The complaint describes the money as a friendly loan, not as security.",
+       "cites": [
+        {
+         "ref": "F9",
+         "quote": null
+        }
+       ],
+       "defence": "SECURITY_CHEQUE"
+      },
+      {
+       "text": "Sripati Singh holds that a cheque given as security for a loan is not worthless paper in every case.",
+       "cites": [
+        {
+         "ref": "Sripati Singh v. State of Jharkhand, Para 16",
+         "quote": "A cheque issued as security pursuant to a financial transaction cannot be considered as a worthless piece of paper under every circumstance."
+        }
+       ],
+       "defence": "SECURITY_CHEQUE"
+      },
+      {
+       "text": "Sripati Singh says the drawer must show prior discharge of the loan or an altered situation to stop a security cheque being presented.",
+       "cites": [
+        {
+         "ref": "Sripati Singh v. State of Jharkhand, Para 17",
+         "quote": "the prior discharge of the loan or there being an altered situation"
+        }
+       ],
+       "defence": "SECURITY_CHEQUE"
+      },
+      {
+       "text": "Dashrathbhai says that where the borrower defaults in repaying the loan within the agreed timeline, a cheque given for security matures for presentation.",
+       "cites": [
+        {
+         "ref": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 12",
+         "quote": "Where the borrower agrees to repay the loan within a specified timeline and issues a cheque for security but defaults in repaying the loan within the timeline, the cheque matures for presentation"
+        }
+       ],
+       "defence": "SECURITY_CHEQUE"
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says the complaint describes a loan rather than security, and that a security cheque can still be presented unless the loan was repaid or the situation was altered. The agreed repayment date is not in the record."
+    },
+    {
+     "no": 6,
+     "gaps": [
+      "The date on which the complainant received the bank's information of the return is not in the record, so the demand window in proviso (b) to section 138 cannot be checked."
+     ],
+     "claims": [
+      {
+       "text": "The cheque was presented on 2 July 2026, within the six-month period in proviso (a) to section 138, and the check on presentation passes.",
+       "cites": [
+        {
+         "ref": "F23",
+         "quote": null
+        },
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 138",
+         "quote": "within a period of six months from the date on which it is drawn"
+        },
+        {
+         "ref": "C1",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "The return memo gives Funds Insufficient as the reason, and section 138 covers a return because the amount standing to the credit of the account is insufficient to honour the cheque.",
+       "cites": [
+        {
+         "ref": "F25",
+         "quote": null
+        },
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 138",
+         "quote": "the amount of money standing to the credit of that account is insufficient to honour the cheque"
+        },
+        {
+         "ref": "C2",
+         "quote": null
+        }
+       ],
+       "defence": null
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says presentation and the reason for return meet the tests in section 138 on this record. The date the complainant received the bank's return information is not in the record."
+    },
+    {
+     "no": 7,
+     "gaps": [
+      "The address used for the notice and the postal article is not in the record; the facts give only the addressee's name.",
+      "The record does not say whether the postal article went by registered post, which the presumption requires.",
+      "No certificate of posting is in the record, and there is no postal tracking record beyond the tracking number.",
+      "A letter signed by the accused asks for letters to go to a Pitampura address and predates the notice. The record does not show whether the notice went there.",
+      "The record does not show whether the accused replied to the notice or paid within 15 days of receiving the summons."
+     ],
+     "claims": [
+      {
+       "text": "The demand notice is dated 20 July 2026, is addressed to Shalini Dutta, gives 15 days to pay, and demands the cheque amount.",
+       "cites": [
+        {
+         "ref": "F26",
+         "quote": null
+        },
+        {
+         "ref": "F27",
+         "quote": null
+        },
+        {
+         "ref": "F30",
+         "quote": null
+        },
+        {
+         "ref": "C4",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "The notice was sent by postal article addressed to Shalini Dutta and dispatched on 21 July 2026.",
+       "cites": [
+        {
+         "ref": "F31",
+         "quote": null
+        },
+        {
+         "ref": "F32",
+         "quote": null
+        },
+        {
+         "ref": "F33",
+         "quote": null
+        }
+       ],
+       "defence": "NOTICE_NOT_SERVED"
+      },
+      {
+       "text": "Sainaba, applying K. Bhaskaran, says service may be deemed effected on the sendee unless the sendee establishes that the notice was not in fact served.",
+       "cites": [
+        {
+         "ref": "Sainaba v. State of Kerala, Para 20",
+         "quote": "service may be deemed to have been effected upon the sendee, unless the sendee establishes"
+        }
+       ],
+       "defence": "NOTICE_NOT_SERVED"
+      },
+      {
+       "text": "A rebuttable presumption of valid service arises under section 138 where the notice is sent by registered post to the correct address of the drawer.",
+       "cites": [
+        {
+         "ref": "Sainaba v. State of Kerala, Para 24",
+         "quote": "there exists a rebuttable presumption of valid service of a statutory notice under Section 138 of the Act, 1881"
+        }
+       ],
+       "defence": "NOTICE_NOT_SERVED"
+      },
+      {
+       "text": "Under C.C. Alavi Haji, a drawer who says the postal notice was not received can still pay within 15 days of receiving the summons and ask that the complaint be rejected.",
+       "cites": [
+        {
+         "ref": "C.C. Alavi Haji v. Palapetty Muhammed, Para 17",
+         "quote": "Any drawer who claims that he did not receive the notice sent by post, can, within 15 days of receipt of summons"
+        }
+       ],
+       "defence": "NOTICE_NOT_SERVED"
+      },
+      {
+       "text": "The postal proof records the endorsement Returned - Addressee Left Without Instructions, which is not among the endorsements that C.C. Alavi Haji treats as refusal or non-availability, so the complainant relies on the general presumption.",
+       "cites": [
+        {
+         "ref": "F34",
+         "quote": null
+        },
+        {
+         "ref": "C.C. Alavi Haji v. Palapetty Muhammed, Para 14",
+         "quote": "when a notice is sent by registered post and is returned with a postal endorsement"
+        }
+       ],
+       "defence": "NOTICE_NOT_SERVED"
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says the notice was addressed to the accused and sent by postal article, and that service may be presumed unless the accused shows non-service. The address used and the method of posting are not in the record."
+    },
+    {
+     "no": 8,
+     "gaps": [
+      "No paper gives the date on which the notice was received, so the fifteen-day period cannot be fixed.",
+      "The date that starts the one-month period under clause (c) of section 142 is not fixed in the record.",
+      "No explanation of sufficient cause for any delay is in the record.",
+      "The Sainaba return-date rule is stated for a notice returned as unclaimed. The endorsement in the postal proof is 'left without instructions', so whether the rule applies is open."
+     ],
+     "claims": [
+      {
+       "text": "If the postal return is treated as unclaimed, the return date starts the fifteen-day period under section 138, and the postal proof records that return on 3 August 2026.",
+       "cites": [
+        {
+         "ref": "Sainaba v. State of Kerala, Para 20",
+         "quote": "when a notice is returned by the sendee as unclaimed such date would be the commencing date in reckoning the period of 15 days"
+        },
+        {
+         "ref": "F35",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "The timing checks on filing too early and too late are unclear, not failed, because the date the notice was received is not in the record.",
+       "cites": [
+        {
+         "ref": "C5",
+         "quote": null
+        },
+        {
+         "ref": "C6",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "Section 142 allows the court to take cognizance after the one-month period if the complainant satisfies the court that there was sufficient cause for the delay.",
+       "cites": [
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 142",
+         "quote": "the cognizance of a complaint may be taken by the Court after the prescribed period"
+        }
+       ],
+       "defence": null
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says the timing checks are unclear, not failed, because the date the notice was received is not in the record. It relies on the postal return date and on the court's power to take cognizance after a delay."
+    },
+    {
+     "no": 9,
+     "gaps": [
+      "The court complex and its local limits are not in the record, so whether Naraina falls within them is not confirmed.",
+      "The record does not say whether the cheque was delivered for collection or presented directly.",
+      "The court's rank is not in the record. Section 142 needs a court not inferior to a Metropolitan Magistrate or a Judicial Magistrate of the first class."
+     ],
+     "claims": [
+      {
+       "text": "If the cheque was delivered for collection, section 142 places trial where the payee's branch is situated, and the complainant's account is at Janpath Specimen Bank, Naraina Branch, New Delhi.",
+       "cites": [
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 142",
+         "quote": "the branch of the bank where the payee or holder in due course, as the case may be, maintains the account, is situated"
+        },
+        {
+         "ref": "F12",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "If the cheque was presented directly, section 142 places trial where the drawee branch is situated, and the drawer's bank is Yamuna Demo Bank, Naraina Branch.",
+       "cites": [
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 142",
+         "quote": "the branch of the drawee bank where the drawer maintains the account, is situated"
+        },
+        {
+         "ref": "F6",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "Jai Balaji says the specific branch of the bank must be ascertained for jurisdiction, and the papers name a branch for each side.",
+       "cites": [
+        {
+         "ref": "Jai Balaji Industries v. HEG Ltd, Para 53",
+         "quote": "It is necessary to also ascertain the specific branch of the bank in which he maintains the account"
+        },
+        {
+         "ref": "F6",
+         "quote": null
+        },
+        {
+         "ref": "F12",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "The complainant's account is in this court's city, which passes the city check, though that check does not cover the court complex.",
+       "cites": [
+        {
+         "ref": "C7",
+         "quote": null
+        },
+        {
+         "ref": "F12",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "The usual papers are present (C8), and the check that the papers agree with each other passes (C9).",
+       "cites": [
+        {
+         "ref": "C8",
+         "quote": null
+        },
+        {
+         "ref": "C9",
+         "quote": null
+        }
+       ],
+       "defence": null
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says the complainant's account and the drawer's account are both at Naraina branches, and that the usual papers are present and consistent. The court complex and the method of delivery of the cheque are not confirmed."
+    }
+   ],
+   "defences": []
+  },
+  "accused-draft": {
+   "issues": [
+    {
+     "no": 1,
+     "gaps": [
+      "Whether the accused says the signature on cheque 447190 is not theirs. No statement from the accused is in the files.",
+      "No bank specimen signature or handwriting report is in the files.",
+      "No police complaint, bank stop-payment instruction or report of a lost cheque book or cheque leaf is in the files.",
+      "How and when the cheque left the accused's control is not shown; no account from the accused is in the files.",
+      "Whether the cheque was signed blank and filled in later is not shown."
+     ],
+     "claims": [
+      {
+       "text": "The return memo gives the reason as Funds Insufficient, not a signature mismatch (F25). That does not show the signature is genuine.",
+       "cites": [
+        {
+         "ref": "F25",
+         "quote": null
+        }
+       ],
+       "defence": null
+      }
+     ],
+     "stance": "CONCEDES",
+     "summary": "The record gives no support for a signature dispute or for a lost or stolen cheque. The accused's side does not put either point forward on this record."
+    },
+    {
+     "no": 2,
+     "gaps": [
+      "No loan document, bank transfer or receipt for the loan the complaint describes is in the files.",
+      "The complainant's financial capacity to lend the money is not shown; no statement of the complainant's means is in the files.",
+      "No reply to the demand notice is in the files, so it is not known whether a capacity point was raised.",
+      "The accused's own account of the transaction is not in the files."
+     ],
+     "claims": [
+      {
+       "text": "The file describes a loan only in the complaint, which calls the money a friendly loan (F9). No loan document, transfer or receipt for it is in the file.",
+       "cites": [
+        {
+         "ref": "F9",
+         "quote": null
+        }
+       ],
+       "defence": "NO_DEBT"
+      },
+      {
+       "text": "The accused may show that the complainant lacked the means to lend (L13). No statement of the complainant's means is in the file (F1).",
+       "cites": [
+        {
+         "ref": "Tedhi Singh v. Narayan Dass Mahant, Para 9",
+         "quote": "the accused has the right to demonstrate that the complainant in a particular case did not have the"
+        },
+        {
+         "ref": "F1",
+         "quote": null
+        }
+       ],
+       "defence": "NO_DEBT"
+      },
+      {
+       "text": "The presumption applies unless it is rebutted (L2). A bare denial of the debt is not enough to rebut it (L29).",
+       "cites": [
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 139",
+         "quote": "It shall be presumed, unless the contrary is proved, that the holder of a cheque"
+        },
+        {
+         "ref": "Basalingappa v. Mudibasappa, Para 17",
+         "quote": "bare denial of the passing of the consideration and existence of debt"
+        }
+       ],
+       "defence": "NO_DEBT"
+      },
+      {
+       "text": "No reply to the demand notice is in the file (F26). The failure of the accused to respond to the statutory notice leads the court to infer that the complainant's version has merit (L12).",
+       "cites": [
+        {
+         "ref": "F26",
+         "quote": null
+        },
+        {
+         "ref": "Kuntegowda v. Thurubaiah, Para 6.7",
+         "quote": "the failure of the accused to respond to the statutory notice"
+        }
+       ],
+       "defence": "NO_DEBT"
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The loan rests on the complainant's description alone, and the complainant's means to lend are not shown. The statutory presumption still applies, and a bare denial will not rebut it."
+    },
+    {
+     "no": 3,
+     "gaps": [
+      "The date on which the loan was due for repayment is not in the files.",
+      "The limitation period for recovering this loan is not in the files; no passage on the period is in the law files.",
+      "No signed writing by the accused acknowledging or promising to pay the loan is in the files.",
+      "Whether any demand or payment was made before the cheque date is not shown."
+     ],
+     "claims": [],
+     "stance": "CONCEDES",
+     "summary": "No paper on this record shows that the debt was unenforceable on the cheque date, so the accused's side does not argue the point. The due date of the loan and the limitation period are not in the file."
+    },
+    {
+     "no": 4,
+     "gaps": [
+      "No receipt, bank entry or other paper recording any part payment is in the files.",
+      "The files do not show whether the cheque bears any endorsement.",
+      "The amount, date and mode of any payment are not in the files.",
+      "The accused's own account of payments made is not in the files."
+     ],
+     "claims": [],
+     "stance": "CONCEDES",
+     "summary": "The accused's side has no paper showing any part payment on this record, so the point is not argued."
+    },
+    {
+     "no": 5,
+     "gaps": [
+      "No loan agreement, repayment schedule or due date is in the files.",
+      "No account from the accused of why the cheque was given, whether as security or otherwise, is in the files.",
+      "No evidence that the loan was repaid in another form, or that the situation changed, is in the files.",
+      "No understanding between the parties to defer repayment is shown in the files."
+     ],
+     "claims": [
+      {
+       "text": "The statutory presumption applies to the cheque unless it is rebutted (L2).",
+       "cites": [
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 139",
+         "quote": "It shall be presumed, unless the contrary is proved, that the holder of a cheque"
+        }
+       ],
+       "defence": null
+      }
+     ],
+     "stance": "CONCEDES",
+     "summary": "No account of why the cheque was given is on the record, and no prior discharge or altered situation is shown. The security point is therefore not argued."
+    },
+    {
+     "no": 6,
+     "gaps": [
+      "The bank's statement of the account balance on or about the presentation date is not in the files.",
+      "The original return memo and the bank's record of how and by whom the cheque was presented are not in the files.",
+      "Whether any overdraft or arrangement with the bank existed on the presentation date is not shown."
+     ],
+     "claims": [
+      {
+       "text": "Presentment within the time allowed is met (C1). The reason for return is one the section names (C2, L1).",
+       "cites": [
+        {
+         "ref": "C1",
+         "quote": null
+        },
+        {
+         "ref": "C2",
+         "quote": null
+        },
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 138",
+         "quote": "because of the amount of money standing to the credit of that account is insufficient"
+        }
+       ],
+       "defence": null
+      }
+     ],
+     "stance": "CONCEDES",
+     "summary": "Presentment and the reason for return are not contested on this record, so the point is conceded."
+    },
+    {
+     "no": 7,
+     "gaps": [
+      "The full address on the postal item and the notice is not in the files; the postal proof gives the name only, and whether the notice went to the address in the change-of-address paper is not shown.",
+      "Whether the notice was sent by registered post is not shown; the postal proof gives a tracking number only.",
+      "Whether the accused received the notice, or was at the address when it was delivered, is not shown; no statement from the accused is in the files.",
+      "The envelope and the postal return slip are not in the files.",
+      "Whether the accused replied to the notice, or paid after receiving the summons, is not shown."
+     ],
+     "claims": [
+      {
+       "text": "The accused signed a paper giving a new address before the notice was dispatched (F40, F41, F42, F33). The address given is 230, Canal View, Pitampura.",
+       "cites": [
+        {
+         "ref": "F40",
+         "quote": null
+        },
+        {
+         "ref": "F41",
+         "quote": null
+        },
+        {
+         "ref": "F42",
+         "quote": null
+        },
+        {
+         "ref": "F33",
+         "quote": null
+        }
+       ],
+       "defence": "NOTICE_NOT_SERVED"
+      },
+      {
+       "text": "The postal proof gives a tracking number and names only the addressee (F31, F32). Deemed service depends on sending by registered post to the proper address (L24).",
+       "cites": [
+        {
+         "ref": "F31",
+         "quote": null
+        },
+        {
+         "ref": "F32",
+         "quote": null
+        },
+        {
+         "ref": "General Clauses Act, 1897, Section 27",
+         "quote": "deemed to be effected by properly addressing, pre-paying and posting by registered post"
+        }
+       ],
+       "defence": "NOTICE_NOT_SERVED"
+      },
+      {
+       "text": "Under the Sainaba passage, a notice sent to the correct address is deemed served unless the sendee shows it was not really served (L23).",
+       "cites": [
+        {
+         "ref": "Sainaba v. State of Kerala, Para 20",
+         "quote": "the sendee establishes that the notice was not, in fact, served"
+        }
+       ],
+       "defence": "NOTICE_NOT_SERVED"
+      },
+      {
+       "text": "The postal proof records a date of 3 August 2026 (F35) and a status of returned, addressee left without instructions (F34). Where a notice comes back with such an endorsement, due service has to be presumed (L21).",
+       "cites": [
+        {
+         "ref": "F35",
+         "quote": null
+        },
+        {
+         "ref": "F34",
+         "quote": null
+        },
+        {
+         "ref": "C.C. Alavi Haji v. Palapetty Muhammed, Para 14",
+         "quote": "due service has to be presumed"
+        }
+       ],
+       "defence": "NOTICE_NOT_SERVED"
+      },
+      {
+       "text": "A drawer who says the notice was not received may submit to the Court that payment was made within 15 days of receipt of summons, and the complaint is then liable to be rejected (L22).",
+       "cites": [
+        {
+         "ref": "C.C. Alavi Haji v. Palapetty Muhammed, Para 17",
+         "quote": "submit to the Court that he had made payment within 15 days of receipt of summons"
+        }
+       ],
+       "defence": "NOTICE_NOT_SERVED"
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The notice may have gone to a former address, and the postal proof does not show the sending method or the address used. The return of the notice still raises a presumption of service, so this point depends on proof not yet in the record."
+    },
+    {
+     "no": 8,
+     "gaps": [
+      "The date on which the complainant received the bank's information of the return is not in the files; the memo dates alone are given.",
+      "The date on which the accused received the notice is not in the files, so the timing checks cannot be worked out.",
+      "Whether the return date of the postal item or the delivery date is the relevant date is not stated in the files.",
+      "The cause-of-action date for the one-month limit is not fixed in the files."
+     ],
+     "claims": [
+      {
+       "text": "Whether the complaint was filed too early or too late is unclear, because no paper says when the notice was received (C5, C6). The 15-day period runs from receipt of the notice (L1).",
+       "cites": [
+        {
+         "ref": "C5",
+         "quote": null
+        },
+        {
+         "ref": "C6",
+         "quote": null
+        },
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 138",
+         "quote": "within fifteen days of the receipt of the said notice"
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "The complaint must be made within one month of the cause of action, and that date is not fixed in the file (L4).",
+       "cites": [
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 142",
+         "quote": "such complaint is made within one month of the date on which the cause of action arises"
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "Where a notice is returned unclaimed, that return date can start the 15-day period (L23).",
+       "cites": [
+        {
+         "ref": "Sainaba v. State of Kerala, Para 20",
+         "quote": "such date would be the commencing date in reckoning the period of 15 days"
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "The court may still take cognizance after the prescribed period if sufficient cause is shown (L4).",
+       "cites": [
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 142",
+         "quote": "the cognizance of a complaint may be taken by the Court after the prescribed period"
+        }
+       ],
+       "defence": null
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The date the notice was received is not in the record, so the timing of the complaint is not shown. The law also allows a late complaint to be taken up for sufficient cause."
+    },
+    {
+     "no": 9,
+     "gaps": [
+      "Which court complex covers the Naraina branch area is not in the files.",
+      "How the cheque was presented, whether through the payee's account or directly, is not shown in the files, which decides which limb of the section applies."
+     ],
+     "claims": [
+      {
+       "text": "The drawee branch is at Naraina (F20). The city check does not show which court complex covers that area (C7).",
+       "cites": [
+        {
+         "ref": "F20",
+         "quote": null
+        },
+        {
+         "ref": "C7",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "The law places trial in a court whose local jurisdiction covers the relevant bank branch (L4).",
+       "cites": [
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 142",
+         "quote": "shall be inquired into and tried only by a court within whose local jurisdiction"
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "The usual papers are present, and they agree with each other on names, dates and amounts (C8, C9).",
+       "cites": [
+        {
+         "ref": "C8",
+         "quote": null
+        },
+        {
+         "ref": "C9",
+         "quote": null
+        }
+       ],
+       "defence": null
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The accused's side can ask that the court complex be confirmed, because the city check does not show which complex covers the area. The usual papers and their agreement are not disputed on this record."
+    }
+   ],
+   "defences": [
+    {
+     "key": "SECURITY_CHEQUE",
+     "reason": "No account from the accused of why the cheque was given is in the file, and no prior discharge of the loan or altered situation is shown.",
+     "status": "NOT_SUPPORTED",
+     "issue_no": 5
+    },
+    {
+     "key": "NO_DEBT",
+     "reason": "The loan is described only in the complaint and the complainant's means to lend are not shown, but the statutory presumption applies until rebutted.",
+     "status": "ARGUED",
+     "issue_no": 2
+    },
+    {
+     "key": "SIGNATURE_DISPUTED",
+     "reason": "No statement from the accused, bank specimen signature or handwriting report is in the files.",
+     "status": "NOT_SUPPORTED",
+     "issue_no": 1
+    },
+    {
+     "key": "STOLEN_CHEQUE",
+     "reason": "No police complaint, stop-payment instruction or report of a lost cheque book or leaf is in the files.",
+     "status": "NOT_SUPPORTED",
+     "issue_no": 1
+    },
+    {
+     "key": "PART_PAYMENT",
+     "reason": "No receipt, bank entry or endorsement recording any part payment is in the files.",
+     "status": "NOT_SUPPORTED",
+     "issue_no": 4
+    },
+    {
+     "key": "NOTICE_NOT_SERVED",
+     "reason": "The accused's own paper gives a new address before dispatch, and the postal proof does not show the address used or registered post, but the return of the notice still raises a presumption of service.",
+     "status": "ARGUED",
+     "issue_no": 7
+    },
+    {
+     "key": "TIME_BARRED_DEBT",
+     "reason": "The file gives no due date for the loan and no limitation period, and nothing shows the debt was unenforceable when the cheque was drawn.",
+     "status": "NOT_SUPPORTED",
+     "issue_no": 3
+    }
+   ]
+  },
+  "complainant-lead": {
+   "issues": [
+    {
+     "no": 1,
+     "gaps": [
+      "The record does not show whether the accused admits signing cheque 447190. The accused's reply, if any, is not in the record.",
+      "No police report, bank stop-payment instruction or other paper about a loss or theft of cheque 447190 is in the record.",
+      "No handwriting or signature comparison is in the record."
+     ],
+     "claims": [
+      {
+       "text": "The cheque is drawn on the accused's account at Yamuna Demo Bank, Naraina Branch, and names the complainant as payee.",
+       "cites": [
+        {
+         "ref": "F19",
+         "quote": null
+        },
+        {
+         "ref": "F20",
+         "quote": null
+        },
+        {
+         "ref": "F16",
+         "quote": null
+        }
+       ],
+       "defence": "SIGNATURE_DISPUTED"
+      },
+      {
+       "text": "Under Basalingappa, once execution of the cheque is admitted, section 139 mandates a presumption that the cheque was for a debt or liability.",
+       "cites": [
+        {
+         "ref": "Basalingappa v. Mudibasappa, Para 23",
+         "quote": "Once the execution of cheque is admitted Section 139 of the Act mandates a presumption"
+        }
+       ],
+       "defence": "SIGNATURE_DISPUTED"
+      },
+      {
+       "text": "Rangappa held, on its own facts, that a loss-of-blank-cheque defence taken up belatedly was not a probable defence.",
+       "cites": [
+        {
+         "ref": "Rangappa v. Sri Mohan, Para 15",
+         "quote": "the defence of the loss of a blank cheque was taken up belatedly"
+        }
+       ],
+       "defence": "STOLEN_CHEQUE"
+      },
+      {
+       "text": "Tedhi Singh noted that no complaint of the loss of a cheque book or signed cheque leaf was made to the police or the bank, which bears on a later plea of loss.",
+       "cites": [
+        {
+         "ref": "Tedhi Singh v. Narayan Dass Mahant, Para 10",
+         "quote": "No complaint was given of the loss of the cheque book or the signed cheque leaf either to the police or to the bank."
+        }
+       ],
+       "defence": "STOLEN_CHEQUE"
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says the cheque is drawn on the accused's account and names the complainant as payee. Whether the accused admits signing it is not yet in the record, and a plea of loss or theft would need support."
+    },
+    {
+     "no": 2,
+     "gaps": [
+      "The record has no loan agreement, receipt, bank transfer or ledger for the Rs. 1,60,000 said to be lent on 18 December 2025 (F9).",
+      "The record does not show how or when the money was handed over to the accused.",
+      "The record does not show the complainant's means to lend Rs. 1,60,000 at that time. If the accused's evidence questions those means, the complainant may have to explain them (L11).",
+      "The record does not say whether the accused replied to the demand notice (F26). Whether the complainant must show means depends on whether the reply raised them (L13).",
+      "The affidavit facts record only the deponent, the capacity and the date sworn (F36 to F38); what the affidavit says about the loan is not in the record."
+     ],
+     "claims": [
+      {
+       "text": "Section 139 presumes that the holder received the cheque for a debt or liability unless the contrary is proved.",
+       "cites": [
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 139",
+         "quote": "It shall be presumed, unless the contrary is proved, that the holder of a cheque received the cheque"
+        }
+       ],
+       "defence": "NO_DEBT"
+      },
+      {
+       "text": "Rangappa says there is an initial presumption favouring the complainant on the existence of a legally enforceable debt, and that this presumption is rebuttable.",
+       "cites": [
+        {
+         "ref": "Rangappa v. Sri Mohan, Para 14",
+         "quote": "there can be no doubt that there is an initial presumption which favours the complainant"
+        },
+        {
+         "ref": "Rangappa v. Sri Mohan, Para 14",
+         "quote": "this is of course in the nature of a rebuttable presumption"
+        }
+       ],
+       "defence": "NO_DEBT"
+      },
+      {
+       "text": "The complaint says the money was a friendly loan of Rs. 1,60,000 given on 18 December 2025.",
+       "cites": [
+        {
+         "ref": "F9",
+         "quote": null
+        }
+       ],
+       "defence": "NO_DEBT"
+      },
+      {
+       "text": "The cheque is for the same sum the complaint says was lent: the amount in figures is Rs. 1,60,000 and the amount in words is One Lakh Sixty Thousand Only.",
+       "cites": [
+        {
+         "ref": "F17",
+         "quote": null
+        },
+        {
+         "ref": "F18",
+         "quote": null
+        },
+        {
+         "ref": "F9",
+         "quote": null
+        }
+       ],
+       "defence": "NO_DEBT"
+      },
+      {
+       "text": "Tedhi Singh holds that the complainant need not first lead evidence of financial capacity unless the reply to the statutory notice sets up that the complainant lacked the means.",
+       "cites": [
+        {
+         "ref": "Tedhi Singh v. Narayan Dass Mahant, Para 9",
+         "quote": "it cannot be expected of the complainant to initially lead evidence to show that he had the financial capacity"
+        }
+       ],
+       "defence": "NO_DEBT"
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says the complaint describes a loan of the cheque sum, and that the statutory presumption favours the complainant until the accused raises a probable defence. The record contains no loan paper, and the accused may use that gap."
+    },
+    {
+     "no": 3,
+     "gaps": [
+      "No law passage in the files states the limitation period for recovering a loan of this kind.",
+      "No writing signed by the accused acknowledging the debt after 18 December 2025 is in the record.",
+      "The repayment due date for the loan is not in the record."
+     ],
+     "claims": [
+      {
+       "text": "K. Hymavathi, quoting S. Natarajan, held that whether a debt was time-barred can be decided only after the evidence is adduced.",
+       "cites": [
+        {
+         "ref": "K. Hymavathi v. State of Andhra Pradesh, Para 8",
+         "quote": "Whether the debt was time-barred or not can be decided only after the evidence is adduced"
+        }
+       ],
+       "defence": "TIME_BARRED_DEBT"
+      },
+      {
+       "text": "K. Hymavathi treats limitation as a mixed question of law and fact, to be decided on the evidence adduced by the parties.",
+       "cites": [
+        {
+         "ref": "K. Hymavathi v. State of Andhra Pradesh, Para 10",
+         "quote": "the question of limitation is a mixed question of law and fact"
+        },
+        {
+         "ref": "K. Hymavathi v. State of Andhra Pradesh, Para 10",
+         "quote": "the same is to be decided based on the evidence to be adduced by the parties"
+        }
+       ],
+       "defence": "TIME_BARRED_DEBT"
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says whether the debt was time-barred is a question for the evidence at trial, not for decision on the papers. The limitation position for this loan is not fixed in the record."
+    },
+    {
+     "no": 4,
+     "gaps": [
+      "No paper in the record records any part payment by the accused, and the accused's version of any payment is not in the record.",
+      "No endorsement of a part payment on cheque 447190 is recorded in the cheque facts (F14 to F20).",
+      "If a part payment made before encashment were proved, Dashrathbhai holds that the cheque would not then represent the enforceable debt for that sum (L19). This is the main risk on this issue."
+     ],
+     "claims": [
+      {
+       "text": "The cheque, the return memo and the demand notice each state Rs. 1,60,000, and the check that the notice demands the cheque amount passes.",
+       "cites": [
+        {
+         "ref": "F17",
+         "quote": null
+        },
+        {
+         "ref": "F22",
+         "quote": null
+        },
+        {
+         "ref": "F29",
+         "quote": null
+        },
+        {
+         "ref": "C4",
+         "quote": null
+        }
+       ],
+       "defence": "PART_PAYMENT"
+      },
+      {
+       "text": "Basalingappa says the accused must raise a probable defence, and must prove it on a preponderance of probabilities.",
+       "cites": [
+        {
+         "ref": "Basalingappa v. Mudibasappa, Para 23",
+         "quote": "the onus is on the accused to raise the probable defence"
+        },
+        {
+         "ref": "Basalingappa v. Mudibasappa, Para 23",
+         "quote": "The standard of proof for rebutting the presumption is that of preponderance of probabilities"
+        }
+       ],
+       "defence": "PART_PAYMENT"
+      },
+      {
+       "text": "The facts about the cheque mention no endorsement of any part payment on it.",
+       "cites": [
+        {
+         "ref": "F14",
+         "quote": null
+        },
+        {
+         "ref": "F17",
+         "quote": null
+        },
+        {
+         "ref": "F20",
+         "quote": null
+        }
+       ],
+       "defence": "PART_PAYMENT"
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says the cheque, the return memo and the demand notice state the same sum, and that no paper in the record records a payment. The accused would have to raise and prove any part payment."
+    },
+    {
+     "no": 5,
+     "gaps": [
+      "The agreed repayment date for the loan is not in the record, so it cannot be shown whether the loan fell due before 29 June 2026 (F4).",
+      "The record does not say whether the cheque was given as security or as payment.",
+      "The record shows no repayment or altered situation, and the accused's version is not in the record.",
+      "Dashrathbhai says security cheques are issued with the contemplation that the sum may be paid before encashment, which supports the accused's reading (L33)."
+     ],
+     "claims": [
+      {
+       "text": "The complaint describes the money as a friendly loan.",
+       "cites": [
+        {
+         "ref": "F9",
+         "quote": null
+        }
+       ],
+       "defence": "SECURITY_CHEQUE"
+      },
+      {
+       "text": "Sripati Singh holds that a cheque issued as security for a loan cannot be treated as worthless paper in every circumstance.",
+       "cites": [
+        {
+         "ref": "Sripati Singh v. State of Jharkhand, Para 16",
+         "quote": "cannot be considered as a worthless piece of paper under every circumstance"
+        }
+       ],
+       "defence": "SECURITY_CHEQUE"
+      },
+      {
+       "text": "Sripati Singh says the drawer's defences to a security cheque are the prior discharge of the loan or an altered situation.",
+       "cites": [
+        {
+         "ref": "Sripati Singh v. State of Jharkhand, Para 17",
+         "quote": "the prior discharge of the loan or there being an altered situation"
+        },
+        {
+         "ref": "Sripati Singh v. State of Jharkhand, Para 17",
+         "quote": "These are only the defences that would be available to"
+        }
+       ],
+       "defence": "SECURITY_CHEQUE"
+      },
+      {
+       "text": "Where a borrower agrees to repay a loan within a set time and issues a cheque for security, a default in repaying within that time makes the cheque mature for presentation.",
+       "cites": [
+        {
+         "ref": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 12",
+         "quote": "Where the borrower agrees to repay the loan within a specified timeline and issues a cheque for security but defaults in repaying the loan within the timeline, the cheque matures for presentation"
+        }
+       ],
+       "defence": "SECURITY_CHEQUE"
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says the complaint describes a loan rather than security, and that a security cheque can still be presented unless the loan was repaid or the situation was altered. The agreed repayment date is not in the record."
+    },
+    {
+     "no": 6,
+     "gaps": [
+      "The date on which the complainant received the bank's information of the return is not in the record. Proviso (b) to section 138 measures the thirty-day demand window from that information (L1)."
+     ],
+     "claims": [
+      {
+       "text": "The cheque was presented on 2 July 2026, within the six-month period in proviso (a) to section 138, and the check on presentation passes.",
+       "cites": [
+        {
+         "ref": "F23",
+         "quote": null
+        },
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 138",
+         "quote": "within a period of six months from the date on which it is drawn"
+        },
+        {
+         "ref": "C1",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "The return memo gives Funds Insufficient as the reason, and section 138 covers a return because the amount standing to the credit of the account is insufficient to honour the cheque.",
+       "cites": [
+        {
+         "ref": "F25",
+         "quote": null
+        },
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 138",
+         "quote": "the amount of money standing to the credit of that account is insufficient to honour the cheque"
+        },
+        {
+         "ref": "C2",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "The return memo is dated 3 July 2026, and the demand notice is dated 20 July 2026, so the notice was issued after the dishonour was recorded.",
+       "cites": [
+        {
+         "ref": "F24",
+         "quote": null
+        },
+        {
+         "ref": "F26",
+         "quote": null
+        }
+       ],
+       "defence": null
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says presentation and the reason for return meet the tests in section 138 on this record, and that the demand notice was dated after the return memo. The date the complainant received the bank's return information is not in the record."
+    },
+    {
+     "no": 7,
+     "gaps": [
+      "The address to which the notice and postal article were sent is not in the record. The facts give only the addressee's name (F27, F32).",
+      "The record does not say whether the postal article was sent by registered post, which the presumption requires.",
+      "No certificate of posting, and no postal tracking record beyond the tracking number (F31), is in the record. A letter signed by the accused asks for letters to go to a Pitampura address and predates the notice (F42); the record does not show whether the notice went there.",
+      "The record does not show whether the accused paid within 15 days of receiving the summons, and no reply by the accused to the notice is in the record.",
+      "Passage LC10 ends with a note, 'JUDGMENT IN M.D. THOMAS IS PER INCURIAM', which has no source in the file. This answer does not rely on LC10."
+     ],
+     "claims": [
+      {
+       "text": "The demand notice is dated 20 July 2026, is addressed to Shalini Dutta, gives 15 days to pay, and demands the cheque amount.",
+       "cites": [
+        {
+         "ref": "F26",
+         "quote": null
+        },
+        {
+         "ref": "F27",
+         "quote": null
+        },
+        {
+         "ref": "F30",
+         "quote": null
+        },
+        {
+         "ref": "C4",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "The notice was sent by postal article, tracking number ED453502648IN, addressed to Shalini Dutta, and dispatched on 21 July 2026.",
+       "cites": [
+        {
+         "ref": "F31",
+         "quote": null
+        },
+        {
+         "ref": "F32",
+         "quote": null
+        },
+        {
+         "ref": "F33",
+         "quote": null
+        }
+       ],
+       "defence": "NOTICE_NOT_SERVED"
+      },
+      {
+       "text": "Sainaba, applying K. Bhaskaran, says that where a notice is sent by registered post to the correct address, service may be deemed effected on the sendee unless the sendee establishes non-service.",
+       "cites": [
+        {
+         "ref": "Sainaba v. State of Kerala, Para 20",
+         "quote": "where the sender has dispatched the notice by registered post to the correct address, service may be deemed to have been effected upon the sendee, unless the sendee establishes"
+        }
+       ],
+       "defence": "NOTICE_NOT_SERVED"
+      },
+      {
+       "text": "Any drawer who says the postal notice was not received may pay within 15 days of receiving the summons, and a drawer who does not pay cannot then contend that service was improper.",
+       "cites": [
+        {
+         "ref": "C.C. Alavi Haji v. Palapetty Muhammed, Para 17",
+         "quote": "Any drawer who claims that he did not receive the notice sent by post, can, within 15"
+        },
+        {
+         "ref": "C.C. Alavi Haji v. Palapetty Muhammed, Para 17",
+         "quote": "cannot obviously contend that there was no proper service of notice as required under Section 138"
+        }
+       ],
+       "defence": "NOTICE_NOT_SERVED"
+      },
+      {
+       "text": "The postal proof records the delivery status as Returned - Addressee Left Without Instructions. C.C. Alavi Haji's list of endorsements does not name this wording, so the complainant relies on the general presumption of service.",
+       "cites": [
+        {
+         "ref": "F34",
+         "quote": null
+        },
+        {
+         "ref": "C.C. Alavi Haji v. Palapetty Muhammed, Para 14",
+         "quote": "“refused” or “not available in the house” or “house locked” or “shop closed” or “addressee not in station”"
+        },
+        {
+         "ref": "Sainaba v. State of Kerala, Para 20",
+         "quote": "service may be deemed to have been effected upon the sendee, unless the sendee establishes"
+        }
+       ],
+       "defence": "NOTICE_NOT_SERVED"
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says the notice was addressed to the accused and sent by postal article, and that service may be presumed unless the accused shows non-service. The address used and the method of posting are not in the record."
+    },
+    {
+     "no": 8,
+     "gaps": [
+      "No paper gives the date on which the notice was received, so the fifteen-day period cannot be fixed (C5, C6).",
+      "The date that starts the one-month period under clause (c) of section 142 is not fixed in the record.",
+      "No explanation of sufficient cause for any delay is in the record.",
+      "The return-date rule is stated for a notice returned as unclaimed. The postal endorsement is 'left without instructions' (F34), so whether the rule applies is open."
+     ],
+     "claims": [
+      {
+       "text": "If the postal return is treated as an unclaimed return, the return date starts the fifteen-day period under section 138, and the postal proof dates that return 3 August 2026.",
+       "cites": [
+        {
+         "ref": "Sainaba v. State of Kerala, Para 20",
+         "quote": "when a notice is returned by the sendee as unclaimed such date would be the commencing date in reckoning the period of 15 days"
+        },
+        {
+         "ref": "F35",
+         "quote": null
+        },
+        {
+         "ref": "F34",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "Neither timing check fails on this record. Both are unclear because no paper gives the date on which the notice was received.",
+       "cites": [
+        {
+         "ref": "C5",
+         "quote": null
+        },
+        {
+         "ref": "C6",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "Section 142 allows the court to take cognizance after the one-month period if the complainant satisfies the court that there was sufficient cause for the delay.",
+       "cites": [
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 142",
+         "quote": "the cognizance of a complaint may be taken by the Court after the prescribed period"
+        }
+       ],
+       "defence": null
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says the timing checks are unclear, not failed, because the date the notice was received is not in the record. It relies on the postal return date and on the court's power to take cognizance after a delay."
+    },
+    {
+     "no": 9,
+     "gaps": [
+      "The court complex and its local limits are not in the record, so whether Naraina falls within them is not confirmed.",
+      "The record does not say whether the cheque was delivered for collection or presented directly.",
+      "The court's rank is not in the record. Section 142(1)(c) needs a court not inferior to a Metropolitan Magistrate or a Judicial Magistrate of the first class."
+     ],
+     "claims": [
+      {
+       "text": "Section 142(2) places trial where the payee's branch is situated if the cheque was delivered for collection, and where the drawee branch that holds the drawer's account is situated if it was presented directly. Both banks named in the papers have branches at Naraina.",
+       "cites": [
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 142",
+         "quote": "the branch of the bank where the payee or holder in due course, as the case may be, maintains the account, is situated"
+        },
+        {
+         "ref": "Negotiable Instruments Act, 1881, Section 142",
+         "quote": "the branch of the drawee bank where the drawer maintains the account, is situated"
+        },
+        {
+         "ref": "F6",
+         "quote": null
+        },
+        {
+         "ref": "F12",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "Jai Balaji says the specific branch of the bank must be ascertained for jurisdiction, and the papers name a branch for each side.",
+       "cites": [
+        {
+         "ref": "Jai Balaji Industries v. HEG Ltd, Para 53",
+         "quote": "It is necessary to also ascertain the specific branch of the bank in which he maintains the account"
+        },
+        {
+         "ref": "F6",
+         "quote": null
+        },
+        {
+         "ref": "F12",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "The complainant's account is at Janpath Specimen Bank, Naraina Branch, New Delhi, which is in this court's city. The city check does not cover which court complex within the city hears the case.",
+       "cites": [
+        {
+         "ref": "C7",
+         "quote": null
+        },
+        {
+         "ref": "F12",
+         "quote": null
+        }
+       ],
+       "defence": null
+      },
+      {
+       "text": "The usual papers are present (C8), and the check that the papers agree with each other passes (C9).",
+       "cites": [
+        {
+         "ref": "C8",
+         "quote": null
+        },
+        {
+         "ref": "C9",
+         "quote": null
+        }
+       ],
+       "defence": null
+      }
+     ],
+     "stance": "ARGUES",
+     "summary": "The complainant's side says the complainant's account and the drawer's account are both at Naraina branches, and that the usual papers are present and consistent. The court complex and the method of delivery of the cheque are not confirmed."
+    }
+   ],
+   "defences": []
+  }
+ }
+}

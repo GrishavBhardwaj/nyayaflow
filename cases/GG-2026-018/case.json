@@ -1,0 +1,246 @@
+{
+  "reference": "GG-2026-018",
+  "title": "जसप्रीत सिंह बनाम रुबीना खातून",
+  "court": "GURUGRAM",
+  "language": "hi",
+  "about": "Hindi papers. The month to file starts on the 31st and ends in a month with 30 days.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "जसप्रीत सिंह"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "रुबीना खातून"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "467213"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-04-15"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "110000"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "हरियाणा नमूना बैंक, सेक्टर 4 शाखा"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-04-21"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "अपर्याप्त राशि"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "दोस्ताना उधार के 1,10,000 रुपये"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-05-11"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-05-12"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": "2026-05-15"
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "अरावली नमूना बैंक, सेक्टर 4 शाखा, गुरुग्राम"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-06-30"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "467213"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-04-15"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "जसप्रीत सिंह"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "110000"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "एक लाख दस हज़ार मात्र"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "रुबीना खातून"
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "हरियाणा नमूना बैंक, सेक्टर 4 शाखा"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "467213"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "110000"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-04-20"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-04-21"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "अपर्याप्त राशि"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-05-11"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "रुबीना खातून"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "467213"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "110000"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "EH222960734IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "रुबीना खातून"
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-05-12"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Item Delivered"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": "2026-05-15"
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "जसप्रीत सिंह"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "परिवादी"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-06-30"
+        }
+      ]
+    }
+  ]
+}

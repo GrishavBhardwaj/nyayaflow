@@ -1,0 +1,246 @@
+{
+  "reference": "DL-2026-013",
+  "title": "फ़ातिमा बेगम बनाम विनोद गुप्ता",
+  "court": "DELHI",
+  "language": "hi",
+  "about": "Hindi papers. Complaint filed before the fifteen days to pay had ended.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "फ़ातिमा बेगम"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "विनोद गुप्ता"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "581460"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-03-05"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "135000"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "यमुना नमूना बैंक, लाजपत नगर शाखा"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-03-11"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "अपर्याप्त राशि"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "कपड़े के माल का बकाया 1,35,000 रुपये"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-04-06"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-04-07"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": "2026-04-10"
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "राजधानी नमूना बैंक, लाजपत नगर शाखा, दिल्ली"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-04-24"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "581460"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-03-05"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "फ़ातिमा बेगम"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "135000"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "एक लाख पैंतीस हज़ार मात्र"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "विनोद गुप्ता"
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "यमुना नमूना बैंक, लाजपत नगर शाखा"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "581460"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "135000"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-03-10"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-03-11"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "अपर्याप्त राशि"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-04-06"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "विनोद गुप्ता"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "581460"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "135000"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "ED452533904IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "विनोद गुप्ता"
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-04-07"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Item Delivered"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": "2026-04-10"
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "फ़ातिमा बेगम"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "परिवादी"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-04-24"
+        }
+      ]
+    }
+  ]
+}

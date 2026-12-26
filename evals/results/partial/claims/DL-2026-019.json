@@ -1,0 +1,1168 @@
+{
+    "runs": [
+        {
+            "side": null,
+            "error": null,
+            "stage": "FRAME",
+            "status": "IMPORTED"
+        },
+        {
+            "side": "COMPLAINANT",
+            "error": "Wrong format: /issues/2/facts: must have at most 12 items but found 13",
+            "stage": "RESEARCH",
+            "status": "REJECTED"
+        },
+        {
+            "side": "ACCUSED",
+            "error": null,
+            "stage": "RESEARCH",
+            "status": "IMPORTED"
+        },
+        {
+            "side": "ACCUSED",
+            "error": null,
+            "stage": "DRAFT",
+            "status": "IMPORTED"
+        },
+        {
+            "side": "ACCUSED",
+            "error": null,
+            "stage": "LEAD",
+            "status": "IMPORTED"
+        }
+    ],
+    "claims": [
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "For an account-payee cheque, the court with power to try the complaint is the one within whose local jurisdiction the payee's home branch is situated (L28). The complainant's branch is Janpath Specimen Bank, Hauz Khas Branch (F13), and the city-level check does not show which court complex covers it (C8).",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "is vested in the court within whose local jurisdiction the branch of the bank",
+                    "source": "Jai Balaji Industries v. HEG Ltd, Para 76",
+                    "matches": true,
+                    "passage": "76. In view of the aforesaid discussion, it is as clear as a noon day that the\njurisdiction to try a complaint filed under Section 138 in respect of a cheque\ndelivered for collection through an account, i.e., an account payee cheque,\nis vested in the court within whose local jurisdiction the branch of the bank\nin which the payee maintains the account, i.e., the payee’s home branch, is\nsituated. Therefore, we find no force in the petitioner’s argument that as per\nthe relevant provisions of the CrPC, the jurisdiction to try the complaint under Section 138 is vested in the court within whose local bounds the\ndrawee bank is situated where the cheque was dishonoured. We say so\nbecause the enactment of the Amendment Act, 2015 and the introduction of\nSection 142(2) thereby, being a special legislation, occupies the field over a\ngeneral procedural legislation viz. CrPC. Thus, the MM, Kolkata does not\nhave jurisdiction to try the case.\nb. Whether a case of transfer of the complaint from the court of JMFC, Bhopal to MM, Kolkata is made out?",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Janpath Specimen Bank, Hauz Khas Branch, New Delhi",
+                    "quote": "Janpath Specimen Bank, Hauz Khas Branch, New Delhi",
+                    "source": "Complainant's bank branch (COMPLAINT)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "The complainant's account is at: Janpath Specimen Bank, Hauz Khas Branch, New Delhi. That is in this court's city. This does not check which court complex within the city.",
+                    "quote": "The complainant's account is at: Janpath Specimen Bank, Hauz Khas Branch, New Delhi. That is in this court's city. This does not check which court complex within the city.",
+                    "source": "Check: Filed in the right court",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 1,
+            "label": "A1",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "Section 142(2) fixes the court by reference to a bank branch, either the payee's collection branch or the drawee branch (L4). The papers give only the presentation date (F24), and both branches named in the papers are at Hauz Khas (F13, F21), so the point turns on which court complex covers them.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "if the cheque is delivered for collection through an account, the branch of the bank where the payee",
+                    "source": "Negotiable Instruments Act, 1881, Section 142",
+                    "matches": true,
+                    "passage": "142. Cognizance of offences.— [(1)] Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974),—\n(a) no court shall take cognizance of any offence punishable under section 138 except upon a complaint, in writing, made by the payee or, as the case may be, the holder in due course of the cheque;\n(b) such complaint is made within one month of the date on which the cause of action arises under clause (c) of the proviso to section 138:\n[Provided that the cognizance of a complaint may be taken by the Court after the prescribed period, if the complainant satisfies the Court that he had sufficient cause for not making a complaint within such period;]\n(c) no court inferior to that of a Metropolitan Magistrate or a Judicial Magistrate of the first class shall try any offence punishable under section 138.].\n[(2) The offence under section 138 shall be inquired into and tried only by a court within whose local jurisdiction,—\n(a) if the cheque is delivered for collection through an account, the branch of the bank where the payee or holder in due course, as the case may be, maintains the account, is situated; or\n(b) if the cheque is presented for payment by the payee or holder in due course, otherwise through an account, the branch of the drawee bank where the drawer maintains the account, is situated.\nExplanation.—For the purposes of clause (a), where a cheque is delivered for collection at any\nbranch of the bank of the payee or holder in due course, then, the cheque shall be deemed to have been delivered to the branch of the bank in which the payee or holder in due course, as the case may be, maintains the account.]",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "2026-04-15",
+                    "quote": "2026-04-15",
+                    "source": "Presented on (RETURN_MEMO)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Janpath Specimen Bank, Hauz Khas Branch, New Delhi",
+                    "quote": "Janpath Specimen Bank, Hauz Khas Branch, New Delhi",
+                    "source": "Complainant's bank branch (COMPLAINT)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Capital Demo Bank, Hauz Khas Branch",
+                    "quote": "Capital Demo Bank, Hauz Khas Branch",
+                    "source": "Bank and branch (CHEQUE)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 1,
+            "label": "A2",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The cheque was presented on 15 April 2026 (F24), within the six-month limit in the Act (L1). The presentation check passes (C1).",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "within a period of six months from the date on which it is drawn",
+                    "source": "Negotiable Instruments Act, 1881, Section 138",
+                    "matches": true,
+                    "passage": "138. Dishonour of cheque for insufficiency, etc., of funds in the account.—Where any cheque drawn by a person on an account maintained by him with a banker for payment of any amount of money to another person from out of that account for the discharge, in whole or in part, of any debt or other liability, is returned by the bank unpaid, either because of the amount of money standing to the credit of that account is insufficient to honour the cheque or that it exceeds the amount arranged to be paid from that account by an agreement made with that bank, such person shall be deemed to have committed an offence and shall, without prejudice to any other provision of this Act, be punished with imprisonment for [a term which may be extended to two years’], or with fine which may extend to twice the amount of the cheque, or with both:\nProvided that nothing contained in this section shall apply unless—\n(a) thecheque has been presented to the bank within a period of six months from the date on which it is drawn or within the period of its validity, whichever is earlier;\n(b) the payee or the holder in due course of the cheque, as the case may be, makes a demand for the payment of the said amount of money by giving a notice; in writing, to the drawer of the cheque, [within thirty days] of the receipt of information by him from the bank regarding the return of the cheque as unpaid; and\n(c) the drawer of such cheque fails to make the payment of the said amount of money to the payee or, as the case may be, to the holder in due course of the cheque, within fifteen days of the receipt of the said notice.\nExplanation.—For the purposes of this section, “debt of other liability” means a legally enforceable debt or other liability.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "2026-04-15",
+                    "quote": "2026-04-15",
+                    "source": "Presented on (RETURN_MEMO)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Presented on 15 April 2026. The last day was 9 July 2026 or 10 July 2026.",
+                    "quote": "Presented on 15 April 2026. The last day was 9 July 2026 or 10 July 2026.",
+                    "source": "Check: Cheque presented in time",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 2,
+            "label": "A3",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The complaint was filed on 5 June 2026 (F14). The Act allows one month from the cause of action for the complaint (L4). The checks that the complaint was neither too early nor too late pass (C5, C6).",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "within one month of the date on which the cause of action arises",
+                    "source": "Negotiable Instruments Act, 1881, Section 142",
+                    "matches": true,
+                    "passage": "142. Cognizance of offences.— [(1)] Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974),—\n(a) no court shall take cognizance of any offence punishable under section 138 except upon a complaint, in writing, made by the payee or, as the case may be, the holder in due course of the cheque;\n(b) such complaint is made within one month of the date on which the cause of action arises under clause (c) of the proviso to section 138:\n[Provided that the cognizance of a complaint may be taken by the Court after the prescribed period, if the complainant satisfies the Court that he had sufficient cause for not making a complaint within such period;]\n(c) no court inferior to that of a Metropolitan Magistrate or a Judicial Magistrate of the first class shall try any offence punishable under section 138.].\n[(2) The offence under section 138 shall be inquired into and tried only by a court within whose local jurisdiction,—\n(a) if the cheque is delivered for collection through an account, the branch of the bank where the payee or holder in due course, as the case may be, maintains the account, is situated; or\n(b) if the cheque is presented for payment by the payee or holder in due course, otherwise through an account, the branch of the drawee bank where the drawer maintains the account, is situated.\nExplanation.—For the purposes of clause (a), where a cheque is delivered for collection at any\nbranch of the bank of the payee or holder in due course, then, the cheque shall be deemed to have been delivered to the branch of the bank in which the payee or holder in due course, as the case may be, maintains the account.]",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "2026-06-05",
+                    "quote": "2026-06-05",
+                    "source": "Complaint filed on (COMPLAINT)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Filed on 5 June 2026. The time to pay ended on 17 May 2026.",
+                    "quote": "Filed on 5 June 2026. The time to pay ended on 17 May 2026.",
+                    "source": "Check: Complaint not filed too early",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Filed on 5 June 2026. The last day was 18 June 2026.",
+                    "quote": "Filed on 5 June 2026. The last day was 18 June 2026.",
+                    "source": "Check: Complaint not filed late",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 2,
+            "label": "A4",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The return reason, Funds Insufficient (F26), is one the section names (L1). The reason check passes (C2).",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "because of the amount of money standing to the credit of that account is insufficient to honour the",
+                    "source": "Negotiable Instruments Act, 1881, Section 138",
+                    "matches": true,
+                    "passage": "138. Dishonour of cheque for insufficiency, etc., of funds in the account.—Where any cheque drawn by a person on an account maintained by him with a banker for payment of any amount of money to another person from out of that account for the discharge, in whole or in part, of any debt or other liability, is returned by the bank unpaid, either because of the amount of money standing to the credit of that account is insufficient to honour the cheque or that it exceeds the amount arranged to be paid from that account by an agreement made with that bank, such person shall be deemed to have committed an offence and shall, without prejudice to any other provision of this Act, be punished with imprisonment for [a term which may be extended to two years’], or with fine which may extend to twice the amount of the cheque, or with both:\nProvided that nothing contained in this section shall apply unless—\n(a) thecheque has been presented to the bank within a period of six months from the date on which it is drawn or within the period of its validity, whichever is earlier;\n(b) the payee or the holder in due course of the cheque, as the case may be, makes a demand for the payment of the said amount of money by giving a notice; in writing, to the drawer of the cheque, [within thirty days] of the receipt of information by him from the bank regarding the return of the cheque as unpaid; and\n(c) the drawer of such cheque fails to make the payment of the said amount of money to the payee or, as the case may be, to the holder in due course of the cheque, within fifteen days of the receipt of the said notice.\nExplanation.—For the purposes of this section, “debt of other liability” means a legally enforceable debt or other liability.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Funds Insufficient",
+                    "quote": "Funds Insufficient",
+                    "source": "Reason for return (RETURN_MEMO)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "The bank's reason: Funds Insufficient. The section names this reason.",
+                    "quote": "The bank's reason: Funds Insufficient. The section names this reason.",
+                    "source": "Check: Reason for return is covered",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 2,
+            "label": "A5",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The demand notice asks for ₹2,20,000 (F30), the same as the cheque amount (F18, C4). The demand must be for the cheque amount, which judgments of this Court have read as the amount on the cheque (L8).",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "has been interpreted by judgments of this Court to mean the cheque amount",
+                    "source": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 30",
+                    "matches": true,
+                    "passage": "30. In view of the discussion above, we summarise our findings below:\n(i) For the commission of an offence under Section 138, the cheque that is dishonoured must represent a legally enforceable debt on the date of maturity or presentation;\n(ii) If the drawer of the cheque pays a part or whole of the sum between the period when the cheque is drawn and when it is encashed upon maturity, then the legally enforceable debt on the date of maturity would not be the sum represented on the cheque;\n(iii) When a part or whole of the sum represented on the cheque is paid by the drawer of the cheque, it must be endorsed on the cheque as prescribed in Section 56 of the Act. The cheque endorsed with the payment made may be used to negotiate the balance, if any. If the cheque that is endorsed is dishonoured when it is sought to be encashed upon maturity, then the offence under Section 138 will stand attracted;\n(iv) The first respondent has made part-payments after the debt was incurred and before the cheque was encashed upon maturity. The sum of rupees twenty lakhs represented on the cheque was not the ‘legally enforceable debt’ on the date of maturity. Thus, the first respondent cannot be deemed to have committed an offence under Section 138 of the Act when the cheque was dishonoured for insufficient funds; and\n(v) The notice demanding the payment of the ‘said amount of money’ has been interpreted by judgments of this Court to mean the cheque amount. The conditions stipulated in the provisos to Section 138 need to be fulfilled in addition to the ingredients in the substantive part of Section 138. Since in this case, the first respondent has not committed an offence under Section 138, the validity of the form of the notice need not be decided.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "220000",
+                    "quote": "220000",
+                    "source": "Amount demanded (DEMAND_NOTICE)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "220000",
+                    "quote": "220000",
+                    "source": "Amount in figures (CHEQUE)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Cheque total ₹2,20,000. Notice demands ₹2,20,000. They are the same.",
+                    "quote": "Cheque total ₹2,20,000. Notice demands ₹2,20,000. They are the same.",
+                    "source": "Check: Notice demands the cheque amount",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 2,
+            "label": "A6",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "If a drawer who says the notice was not received does not pay within fifteen days of receiving the summons, that drawer cannot obviously contend that there was no proper service (L22). The record does not show whether any payment was made after the summons.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "cannot obviously contend that there was no proper service of notice as required under Section 138",
+                    "source": "C.C. Alavi Haji v. Palapetty Muhammed, Para 17",
+                    "matches": true,
+                    "passage": "17. It is also to be borne in mind that the requirement of giving of notice is a clear departure from the rule of Criminal Law, where there is no stipulation of giving of a notice before filing a complaint. Any drawer who claims that he did not receive the notice sent by post, can, within 15 days of receipt of summons from the court in respect of the complaint under Section 138 of the Act, make payment of the cheque amount and submit to the Court that he had made payment within 15 days of receipt of summons (by receiving a copy of complaint with the summons) and, therefore, the complaint is liable to be rejected. A person who does not pay within 15 days of receipt of the summons from the Court along with the copy of the complaint under Section 138 of the Act, cannot obviously contend that there was no proper service of notice as required under Section 138, by ignoring statutory presumption to the contrary under Section 27 of the G.C. Act and Section 114 of the Evidence Act. In our view, any other interpretation of the proviso would defeat the very object of the legislation. As observed in Bhaskaran’s case (supra), if the “giving of notice” in the context of Clause (b) of the proviso was the same as the “receipt of notice” a trickster cheque drawer would get the premium to avoid receiving the notice by adopting different strategies and escape from legal consequences of Section 138 of the Act.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 3,
+            "label": "A10",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The deemed-service rule applies where the notice was dispatched by registered post to the correct address (L23). The papers give a tracking number (F32) and the addressee (F33), but not the mode of posting or the address used.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "dispatched the notice by registered post to the correct address",
+                    "source": "Sainaba v. State of Kerala, Para 20",
+                    "matches": true,
+                    "passage": "20. In K. Bhaskaran vs. Sankaran Vaidhyan Balan & Anr., (1999) 7 SCC 510, the issue before this Court was whether any cause of action arises if the notice sent by the complainant to the accused is returned as unclaimed. This Court held that ‘giving of notice’ is different from ‘receiving of notice’. It was further held that where the sender has dispatched the notice by registered post to the correct address, service may be deemed to have been effected upon the sendee, unless the sendee establishes that the notice was not, in fact, served and that such non-service was not attributable to him. The relevant portion of the judgment in K. Bhaskaran (supra) is reproduced hereinbelow: “24. No doubt Section 138 of the Act does not require that the notice should be given only by “post”. Nonetheless the principle incorporated in Section 27 (quoted above) can profitably be imported in a case where the sender has despatched the notice by post with the correct address written on it. Then it can be deemed to have been served on the sendee unless he proves that it was not really served and that he was not responsible for such non-service. Any other interpretation can lead to a very tenuous position as the drawer of the cheque who is liable to pay the amount would resort to the strategy of subterfuge by successfully avoiding the notice. 25. Thus, when a notice is returned by the sendee as unclaimed such date would be the commencing date in reckoning the period of 15 days contemplated in clause (c) to the proviso of Section 138 of the Act. Of course such reckoning would be without prejudice to the right of the drawer of the cheque to show that he had no knowledge that the notice was brought to his address. In the present case the accused did not even attempt to discharge the burden to rebut the aforesaid presumption.” (emphasis supplied)",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "ED453011872IN",
+                    "quote": "ED453011872IN",
+                    "source": "Tracking number (POSTAL_PROOF)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Aisha Merchant",
+                    "quote": "Aisha Merchant",
+                    "source": "Addressed to (POSTAL_PROOF)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 3,
+            "label": "A7",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The statutory presumption of service is tied to posting by registered post (L24). The postal record gives the status Item Delivered (F35) and a date of 2 May 2026 (F36), and the facts name no person who received the item.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "properly addressing, pre-paying and posting by registered post",
+                    "source": "General Clauses Act, 1897, Section 27",
+                    "matches": true,
+                    "passage": "27. Meaning of service by post.—Where any [Central Act] or Regulation made after the commencement of this Act authorizes or requires any document to be served by post, whether the expression “serve” or either of the expressions “give” or “send” or any other expression is used, then, unless a different intention appears, the service shall be deemed to be effected by properly addressing, pre-paying and posting by registered post, a letter containing the document, and, unless the contrary is proved, to have been effected at the time at which the letter would be delivered in the ordinary course of post.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Item Delivered",
+                    "quote": "Item Delivered",
+                    "source": "Delivery status (POSTAL_PROOF)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "2026-05-02",
+                    "quote": "2026-05-02",
+                    "source": "Delivery or return date (POSTAL_PROOF)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 3,
+            "label": "A8",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The route left to the accused is to prove that the notice was not in fact served, and that the non-service was not attributable to them (L23). The papers contain no such account yet.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "unless the sendee establishes that the notice was not, in fact, served",
+                    "source": "Sainaba v. State of Kerala, Para 20",
+                    "matches": true,
+                    "passage": "20. In K. Bhaskaran vs. Sankaran Vaidhyan Balan & Anr., (1999) 7 SCC 510, the issue before this Court was whether any cause of action arises if the notice sent by the complainant to the accused is returned as unclaimed. This Court held that ‘giving of notice’ is different from ‘receiving of notice’. It was further held that where the sender has dispatched the notice by registered post to the correct address, service may be deemed to have been effected upon the sendee, unless the sendee establishes that the notice was not, in fact, served and that such non-service was not attributable to him. The relevant portion of the judgment in K. Bhaskaran (supra) is reproduced hereinbelow: “24. No doubt Section 138 of the Act does not require that the notice should be given only by “post”. Nonetheless the principle incorporated in Section 27 (quoted above) can profitably be imported in a case where the sender has despatched the notice by post with the correct address written on it. Then it can be deemed to have been served on the sendee unless he proves that it was not really served and that he was not responsible for such non-service. Any other interpretation can lead to a very tenuous position as the drawer of the cheque who is liable to pay the amount would resort to the strategy of subterfuge by successfully avoiding the notice. 25. Thus, when a notice is returned by the sendee as unclaimed such date would be the commencing date in reckoning the period of 15 days contemplated in clause (c) to the proviso of Section 138 of the Act. Of course such reckoning would be without prejudice to the right of the drawer of the cheque to show that he had no knowledge that the notice was brought to his address. In the present case the accused did not even attempt to discharge the burden to rebut the aforesaid presumption.” (emphasis supplied)",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 3,
+            "label": "A9",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The reply's stated defence is repayment (F39). The cheque record does not address the signature (F15), and the papers state no basis to dispute it.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "quote": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "source": "Defence stated (REPLY)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "604417",
+                    "quote": "604417",
+                    "source": "Cheque number (CHEQUE)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 4,
+            "label": "A11",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "No paper says the cheque was lost or stolen, and no police complaint or stop-payment instruction is in the record (F39). Where a loss was not set up in the reply to the notice, the court weighed that against the accused in Tedhi Singh (L17).",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "the case is not set up about the loss of cheque book",
+                    "source": "Tedhi Singh v. Narayan Dass Mahant, Para 10",
+                    "matches": true,
+                    "passage": "10. We have gone through the nature of the evidence in this case. We also bear in mind the fact that three Courts have held in favour of the respondent. In this regard we bear in mind that though it is true that reply notice was sent by the appellant, therein he admits the case of the respondent that the parties were having a cordial relationship. In the reply notice the appellant has not set up any case that the respondent did not have the financial capacity to advance the loan. In fact even we notice that there is no reference to the loss of the cheque book or signed cheque leaf. No complaint was given of the loss of the cheque book or the signed cheque leaf either to the police or to the bank. In the evidence of DW5, the son of the appellant, the version given is that on 5.10.2011, PW5 had left home with the cheque book of the appellant which had a cheque signed by the appellant for withdrawing money, if needed in the absence of the appellant. He set up the version that he drove away an unowned cow. in the field. Thereafter, while sitting in the bus he saw the cheque book was not with him. He further deposed that since his father was not at home he could not tell him about the incident and got engrossed in his study and forgot the incident. In his statement under Section 313 Cr.PC given on 10.01.2013, appellant has taken the stand that he informed the Bank. It is relevant to notice that DW5 has further deposed that when the appellant received the notice he asked him about the cheque book and then he told him about the incident of the loss of cheque book. Still, at the time when the reply notice was sent, the case is not set up about the loss of cheque book and about the cheque relied upon by the respondent being one which is brought into existence using the lost signed cheque leaf. We have already noticed that there is no evidence to establish that the appellant had informed the Bank about the loss of the cheque book containing blank cheque. In fact, In the statement under Section 313 Cr.PC. appellant had stated that this cheque book containing a blank cheque was lost. Appellant has no case that the signature on the cheque in question was not put by him.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "quote": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "source": "Defence stated (REPLY)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 4,
+            "label": "A12",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The cheque names the accused as account holder (F20). Even where a signed blank cheque was given to a payee, the onus stays on the accused to show the cheque was not given for a debt (L18).",
+            "cites": [
+                {
+                    "note": null,
+                    "says": "Aisha Merchant",
+                    "quote": "Aisha Merchant",
+                    "source": "Account holder (CHEQUE)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "The onus would still be on the accused to prove that the cheque was not in discharge of a debt or liability",
+                    "source": "Bir Singh v. Mukesh Kumar, Para 38",
+                    "matches": true,
+                    "passage": "38. If a signed blank cheque is voluntarily presented to a payee, towards some payment, the payee may fill up the amount and other particulars. This in itself would not invalidate the cheque. The onus would still be on the accused to prove that the cheque was not in discharge of a debt or liability by adducing evidence.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 4,
+            "label": "A13",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The reply's stated defence is repayment (F39), not that no loan was made. The complaint describes a loan of ₹2,20,000 given on 6 October 2025 (F9), and the complainant's receipt refers to the loan as being settled in full (F47).",
+            "cites": [
+                {
+                    "note": null,
+                    "says": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "quote": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "source": "Defence stated (REPLY)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "a friendly loan of Rs. 2,20,000 given on 6 October 2025",
+                    "quote": "a friendly loan of Rs. 2,20,000 given on 6 October 2025",
+                    "source": "Debt or liability claimed (COMPLAINT)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Received Rs. 2,20,000 from Aisha Merchant in full settlement of the loan. Cheque No. 604417 will be returned and will not be presented.",
+                    "quote": "Received Rs. 2,20,000 from Aisha Merchant in full settlement of the loan. Cheque No. 604417 will be returned and will not be presented.",
+                    "source": "What it states (OTHER_PAPER)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 5,
+            "label": "A14",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "If a debt or liability exists on the date of the cheque, s.138 is attracted, and the complaint dates the loan before the cheque of 10 April 2026 (L38). The complaint's dates are F4 and F9.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "exists or the amount has become legally recoverable, the Section is attracted and not otherwise",
+                    "source": "Sripati Singh v. State of Jharkhand, Para 14",
+                    "matches": true,
+                    "passage": "14. In fact, it would be apposite to take note of the decision of this Court in the case of Sampelly Satyanarayana Rao (supra) wherein this Court while answering the issue as to what constitutes a legally enforceable debt or other liability as contained in the\nExplanation 2 to Section 138 of N.I. Act has held as hereunder:- “10. We have given due consideration to the submission advanced on behalf of the appellant as well as the observations of this Court in Indus Airways (supra) with reference to the explanation to Section 138 of the Act and the expression \"for discharge of any debt or other liability\" occurring in Section 138 of the Act. We are of the view that the question whether a post-dated cheque is for \"discharge of debt or liability\" depends on the nature of the transaction. If on the date of the cheque liability or debt exists or the amount has become legally recoverable, the Section is attracted and not otherwise. 11. Reference to the facts of the present case clearly shows that though the word \"security\" is used in Clause 3.l (iii) of the agreement, the said expression refers to the cheques being towards repayment of instalments. The repayment becomes due under the agreement, the moment the loan is advanced and the instalment falls due. It is undisputed that the loan was duly disbursed on 28th February, 2002 which was prior to the date of the cheques. Once the loan was disbursed and instalments have fallen due on the date of the cheque as per the agreement, dishonour of such cheques would fall under Section 138 of the Act. The cheques undoubtedly represent the outstanding liability. 12. Judgment in Indus Airways (supra) is clearly distinguishable. As already noted, it was held therein that liability arising out of claim for breach of contract under Section 138, which arises on account of dishonour of cheque issued was not by itself at par with criminal liability towards discharge of acknowledged and admitted debt under a loan transaction. Dishonour of cheque issued for discharge of later liability is clearly covered by the statute in question. Admittedly, on the date of the cheque there was a debt/liability in presenti in terms of the loan agreement, as against the case of Indus Airways (supra), where the purchase order had been cancelled and cheque issued towards advance payment for the purchase order was dishonoured. In that case, it was found that the cheque had not been issued for discharge of liability but as advance for the purchase order which was cancelled. Keeping in mind this fine but real distinction, the said judgment cannot be applied to a case of present nature where the cheque was for repayment of loan instalment which had fallen due though such deposit of cheques towards repayment' of instalments was also described as \"security\" in the loan agreement. In applying the judgment in Indus Airways (supra), one cannot lose sight of the difference between a transaction of purchase order which is cancelled and that of a loan transaction where loan has actually been advanced and its repayment is due on the date of the cheque. 13. Crucial question to determine applicability of Section 138 of the Act is whether the cheque represents discharge of existing enforceable debt or liability or whether it represents advance payment without there being subsisting debt or liability. While approving the views of different High Courts noted earlier, this is the underlying principle as can be discerned from discussion of the said cases in the judgment of this Court.” (emphasis supplied) The said conclusion was reached by this Court while distinguishing the decision of this Court in the case of Indus Airways Pvt. Ltd. Vs. Magnum Aviation Pvt. Ltd. (2014) 12 SCC 539 which was a case wherein the issue was of dishonour of post-dated cheque issued by way of advance payment against a purchase order that had arisen for consideration. In that circumstance, it was held that the same cannot be considered as a cheque issued towards discharge of legally enforceable debt.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "2026-04-10",
+                    "quote": "2026-04-10",
+                    "source": "Cheque date (COMPLAINT)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "a friendly loan of Rs. 2,20,000 given on 6 October 2025",
+                    "quote": "a friendly loan of Rs. 2,20,000 given on 6 October 2025",
+                    "source": "Debt or liability claimed (COMPLAINT)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 5,
+            "label": "A15",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "A cheque issued as security for a loan is not worthless in every case (L9). The papers do not say the cheque was given as security, and no loan agreement or note is in the file.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "cannot be considered as a worthless piece of paper under every circumstance",
+                    "source": "Sripati Singh v. State of Jharkhand, Para 16",
+                    "matches": true,
+                    "passage": "16. A cheque issued as security pursuant to a financial transaction cannot be considered as a worthless piece of paper under every circumstance. ‘Security’ in its true sense is the state of being safe and the security given for a loan is something given as a pledge of payment. It is given, deposited or pledged to make certain the fulfilment of an obligation to which the parties to the transaction are bound. If in a transaction, a loan is advanced and the borrower agrees to repay the amount in a specified timeframe and issues a cheque as security to secure such repayment; if the loan amount is not repaid in any other form before the due date or if there is no other understanding or agreement between the parties to defer the payment of amount, the cheque which is issued as security would mature for presentation and the drawee of the cheque would be entitled to present the same. On such presentation, if the same is dishonoured, the consequences contemplated under Section 138 and the other provisions of N.I. Act would flow.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 5,
+            "label": "A16",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "Limitation in a cheque case is decided on evidence at trial, since it is a mixed question of law and fact (L25). The loan date (F9) and the cheque date (F4) give no sign of a time-barred debt.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "the question of limitation is a mixed question of law and fact",
+                    "source": "K. Hymavathi v. State of Andhra Pradesh, Para 10",
+                    "matches": true,
+                    "passage": "10. From a perusal of the legal position enunciated, it is crystal clear that this Court keeping in perspective the nature of the proceedings arising under the NI Act and also keeping in view that the cheque itself is a promise to pay even if the debt is barred by time has in that circumstance kept in view the provision contained in Section 25(3) of the Contract Act and has indicated that if the question as to whether the debt or liability being barred by limitation was an issue to be considered in such proceedings, the same is to be decided based on the evidence to be adduced by the parties since the question of limitation is a mixed question of law and fact. It is only in cases wherein an amount which is out and out non-recoverable, towards which a cheque is issued, dishonoured and for recovery of which a criminal action is initiated, the question of threshold jurisdiction will arise. In such cases, the Court exercising jurisdiction under Section 482 CrPC will be justified in interfering but not otherwise. In that light, this Court was of the view that entertaining a petition under Section 482 CrPC to quash the proceedings at the stage earlier to the evidence would not be justified.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "a friendly loan of Rs. 2,20,000 given on 6 October 2025",
+                    "quote": "a friendly loan of Rs. 2,20,000 given on 6 October 2025",
+                    "source": "Debt or liability claimed (COMPLAINT)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "2026-04-10",
+                    "quote": "2026-04-10",
+                    "source": "Cheque date (COMPLAINT)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 6,
+            "label": "A17",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "For money lent, the Schedule gives three years from the time the loan is made (LA1). The loan is dated 6 October 2025 (F9) and the cheque is dated 10 April 2026 (F4), and no fact on the record shows that the period has run.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "For money payable for money lent. Three years. When the loan is made.",
+                    "source": "Limitation Act, 1963, The Schedule",
+                    "matches": true,
+                    "passage": "THE SCHEDULE\n(PERIODS OF LIMITATION)\n[See sections 2(j) and 3]\nFIRST DIVISION—SUITS\nDescription of suit Period of limitation Time from which period begins to run\nPART I.—SUITS RELATING TO ACCOUNTS\n1. For the balance due on a mutual, Three years. The close of the year in which the last open and current account, where item admitted or proved is entered in there have been reciprocal the account; such year to be computed demands between the parties. as in the account.\n2. Against a factor for an account. Three years. When the account is, during the continuance of the agency, demanded and refused or, where no such demand is made, when the agency terminates.\n3. By a principal against his agent for Three years. When the account is, during the movable property received by the continuance of the agency, demanded latter and not accounted for. and refused or, where no such demand is made, when the agency terminates.\n4. Other suits by principals against Three years. When the neglect or misconduct becomes agents for neglect or misconduct. known to the plaintiff.\n5. For an account and a share of the Three years. The date of the dissolution. profits of a dissolved partnership.\nPART II.—SUITS RELATING TO CONTRACTS\n6. For a seaman’s wages Three years. The end of the voyage during which the wages are earned.\n7. For wages in the case of any other Three years. When the wages accrue due. person.\n8. For the price of food or drink sold Three years. When the food or drink is delivered. by the keeper of a hotel, tavern or lodging-house.\n9. For the price of lodging. Three years. When the price becomes payable.\n10. Against a carrier for compensation Three years. When the loss or injury occurs. for losing or injuring goods.\n11. Against a carrier for compensation Three years. When the goods ought to be delivered. for non-delivery of, or delay in delivering, goods.\n12. For the hire of animals, vehicles, Three years. When the hire becomes payable. boats or household furniture.\n13. For the balance of money advanced Three years. When the goods ought to be delivered. in payment of goods to be delivered.\n14. For the price of goods sold and Three years. The date of the delivery of the goods. delivered where no fixed period of credit is agreed upon.\n15. For the price of goods sold and Three years. When the period of credit expires. delivered to be paid for after the expiry of a fixed period of credit. 16. For the price of goods sold and Three years. When the period of the proposed bill delivered to be paid for by a bill elapses. of exchange, no such bill being given.\n17. For the price of trees or growing Three years. The date of the sale. crops sold by the plaintiff to the defendant where no fixed period of credit is agreed upon.\n18. For the price of work done by the Three years. When the work is done. plaintiff for the defendant at his request, where no time has been fixed for payment.\n19. For money payable for money lent. Three years. When the loan is made.\n20. Like suit when the lender has given Three years. When the cheque is paid. a cheque for the money.\n21. For money lent under an agreement Three years. When the loan is made. that it shall be payable on demand.\n22. For money deposited under an Three years. When the demand is made. agreement that it shall be payable on demand, including money of a customer in the hands of his banker so payable.\n23. For money payable to the plaintiff Three years. When the money is paid. for money paid for the defendant.\n24. For money payable by the Three years. When the money is received. defendant to the plaintiff for money received by the defendant, for the plaintiff's use.\n25. For money payable for interest Three years. When the interest becomes due. upon money due from the defendant to the plaintiff.\n26. For money payable to the plaintiff Three years. When the accounts are stated in writing for money found to be due from signed by the defendant or his agent the defendant to the plaintiff on duly authorised in this behalf, unless accounts stated between them. where the debt is, by a simultaneous agreement in writing signed as aforesaid, made payable at a future time, and then when that time arrives.\n27. For compensation for breach of a Three years. When the time specified arrives or the promise to do anything at a contingency happens. specified time, or upon the happening of a specified contingency.\n28. On a single bond, where a day is Three years. The day so specified. specified for payment.\n29. On a single bond, where no such Three years. The date of executing the bond. day is specified.\n30. On a bond subject to a condition. Three years. When the condition is broken. 31. On a bill of exchange or promissory Three years. When the bill or note falls due. note payable at a fixed time after date.\n32. On a bill of exchange payable at Three years. When the bill is presented. sight, or after sight, but not at a fixed time. 33. On a bill of exchange accepted Three years. When the bill is presented at that place. payable at a particular place. 34. On a bill of exchange or promissory Three years. When the fixed time expires. note payable at a fixed time after sight or after demand. 35. On a bill of exchange or promissory Three years. The date of the bill or note. note payable on demand and not accompanied by any writing restraining or postponing the right to sue. 36. On a promissory note or bond Three years. The expiration of the first term of payable by instalments. payment as to the part then payable; and for the other parts, the expiration of the respective terms of payment. 37. On a promissory note or bond Three years. When the default is made, unless where payable by instalments, which the payee or obligee waives the provides that, if default be made benefit of the provision and then in payment of one or more when fresh default is made in respect instalments, the whole shall be of which there is no such waiver. due. 38. On a promissory note given by the Three years. The date of the delivery to the payee. maker to a third person to be delivered to the payee after a certain event should happen. 39. On a dishonoured foreign bill Three years. When the notice is given. where protest has been made and notice given. 40. By the payee against the drawer of Three years. The date of the refusal to accept. a bill of exchange, which has been dishonoured bynon-acceptance. 41. By the acceptor of an Three years. When the acceptor pays the amount of the accommodation-bill against the bill. drawer. 42. By a surety against the principal Three years. When the surety pays the creditor. debtor.\n43. By a surety against a co-surety. Three years. When the surety pays anything in excess of his own share. 44. (a) On a policy of insurance when Three years. The date of the death of the deceased, or the sum insured is payable after where the claim on the policy is proof of the death has been denied, either partly or wholly, the given to or received by the date of such denial. insurers.\n(b) On a policy of insurance when Three years. The date of the occurrence causing the the sum insured is payable after loss, or where the claim on the policy proof of the loss has been given is denied, either partly or wholly, the to or received by the insurers. date of such denial. 45. By the assured to recover premia Three years. When the insurers elect to avoid the paid under a policy voidable at policy. the election of the insurers.\n46. Under the Indian Succession Act, Three years. The date of the payment or distribution. 1925 (39 of 1925), section 360 or section 361, to compel a refund by a person to whom an executor or administrator has paid a legacy or distributed assets.\n47. For money paid upon an existing Three years. The date of the failure. consideration which afterwards fails.\n48. For contribution by a party who has Three years. The date of the payment in excess of the paid the whole or more than his plaintiff’s own share. share of the amount due under a joint decree, or by a sharer in a joint estate who has paid the whole or more than his share of the amount of revenue due from himself and his co-sharers.\n49. By a co-trustee to enforce against Three years. When the right to contribution accrues. the estate of a deceased trustee a claim for contribution.\n50. By the manager of a joint estate of Three years. The date of the payment. an undivided family for contribution, in respect of a payment made by him on account of the estate.\n51. For the profits of immovable Three years. When the profits are received. property belonging to the plaintiff which have been wrongfully received by the defendant.\n52. For arrears of rent. Three years. When the arrears become due.\n53. By a vendor of immovable property Three years. The time fixed for completing the sale, for personal payment of unpaid or (where the title is accepted after purchase-money. the time fixed for completion) the date of the acceptance.\n54. For specific performance of a Three years. The date fixed for the performance, or, if contract. no such date is fixed, when the plaintiff has notice that performance is refused.\n55. For compensation for the breach of Three years. When the contract is broken or (where any contract, express or implied there are successive breaches) when not herein specially provided the breach in respect of which the for. suit is instituted occurs or (where the breach is continuing) when it ceases. PART III.—SUITS RELATING TO DECLARATIONS\n56. To declare the forgery of an Three years. When the issue or registration becomes instrument issued or registered. known to the plaintiff.\n57. To obtain a declaration that an Three years. When the alleged adoption becomes alleged adoption is invalid, or known to the plaintiff. never, in fact, took place.\n58. To obtain any other declaration. Three years. When the right to sue first accrues.\nPART IV.—SUITS RELATING TO DECREES AND INSTRUMENTS\n59. To cancel or set aside an instrument Three years. When the facts entitling the plaintiff to or decree or for the rescission of have the instrument or decree a contract. cancelled or set aside or the contract rescinded first become known to him.\n60. To set aside a transfer of property made by the guardian of a ward—\n(a) by the ward who has attained Three years. When the ward attains majority. majority;\n(b)by the ward’s legal representative—\n(i) when the ward dies within Three years. When the ward attains majority. three years from the date of attaining majority.\n(ii) when the ward dies before Three years. When the ward dies. attaining majority.\nPART V.—SUITS RELATING TO IMMOVABLE PROPERTY\n61. By a mortgagor—\n(a)to redeem or recover Thirty years. When the right to redeem or to recover possession of immovable possession accrues. property mortgaged;\n(b)to recover possession of Twelve years. When the transfer becomes known to the immovable property mortgaged plaintiff. and afterwards transferred by the mortgagee for a valuable consideration;\n(c) to recover surplus collections Three years. When the mortgagor re-enters on the received by the mortgagee after mortgaged property. the mortgage has been satisfied.\n62. To enforce payment of money Twelve years. When the money sued for becomes due. secured by a mortgage or otherwise charged upon immovable property.\n63. By a mortgagee—\n(a) for foreclosure; Thirty years. When the money secured by the mortgage becomes due.\n(b) for possession of immovable Twelve years. When the mortgagee becomes entitled to property mortgaged. possession. Twelve years. The date of dispossession. 64. For possession of immovable property based on previous possession and not on title, when the plaintiff while in possession of the property has been dispossessed. Twelve years. When the possession of the defendant 65. For possession of immovable property or any interest therein becomes adverse to the plaintiff. based on title.\nExplanation.—For the purposes of this article—\n(a)where the suit is by a remainderman, a reversioner (other than a landlord) or a devisee, the possession of the defendant shall be deemed to become adverse only when the estate of the remainderman, reversioner or devisee, as the case may be, falls into possession;\n(b) where the suit is by a Hindu or Muslim entitled to the possession of immovable property on the death of a Hindu or Muslim female, the possession of the defendant shall be deemed to become adverse only when the female dies;\n(c)where the suit is by a purchaser at a sale in execution of a decree when the judgment-debtor was out of possession at the date of the sale, the purchaser shall be deemed to be a representative of the judgment-debtor who was out of possession.\n66. For possession of immovable Twelve years. When the forfeiture is incurred or the property when the plaintiff has condition is broken. become entitled to possession by reason of any forfeiture or breach of condition.\n67. By a landlord to recover possession Twelve years. When the tenancy is determined. from a tenant.\nPART VI.—SUITS RELATING TO MOVABLE PROPERTY\n68. For specific movable property lost, Three years. When the person having the right to the or acquired by theft, or dishonest possession of the property first learns misappropriation or conversion. in whose possession it is.\n69. For other specific movable property. Three years. When the property is wrongfully taken.\n70. To recover movable property Three years. The date of refusal after demand. deposited or pawned from a depositary or pawnee. Description of suit Period of Time from which period begins to run limitation\n71. To recover movable property Three years. When the sale becomes known to the deposited or pawned, and plaintiff. afterwards bought from the depository or pawnee for a valuable consideration.\nPART VII.—SUITS RELATING TO TORT\n72. For compensation for doing or for One year. When the act or omission takes place. omitting to do an act alleged to be in pursuance of any enactment in force for the time being in the territories to which this Act extends.\n73. For compensation for false One year. When the imprisonment ends. imprisonment.\n74. For compensation for a malicious One year. When the plaintiff is acquitted or the prosecution. prosecution is otherwise terminated.\n75. For compensation for libel. One year. When the libel is published.\n76. For compensation for slander. One year. When the words are spoken, or, if the words are not actionable in themselves, when the special damage complained of results.\n77. For compensation for loss of service One year. When the loss occurs. occasioned by the seduction of the plaintiff’s servant or daughter.\n78. For compensation for inducing a One year. The date of the breach. person to break a contract with the plaintiff.\n79. For compensation for an illegal, One year. The date of the distress. irregular or excessive distress.\n80. For compensation for wrongful One year. The date of the seizure. seizure of movable property under legal process.\n81. By executors, administrators or One year. The date of the death of the person representatives under the Legal wronged. Representatives’ Suits Act, 1855 (12 of 1855).\n82. By executors, administrators or Two years. The date of the death of the person killed. representatives under the Indian Fatal Accidents Act, 1855 (13 of 1855).\n83. Under the Legal Representatives’ Two years. When the wrong complained of is done. Suits Act, 1855 (12 of 1855), against an executor, an administrator or any other representative.\n84. Against one who, having a right to Two years. When the perversion first becomes known use property for specific to the person injured thereby. purposes, perverts it to other purposes. 85. For compensation for obstructing a Three years. The date of the obstruction. way or a water-course. 86. For compensation for diverting a Three years. The date of the diversion. water-course.\n87. For compensation for trespass upon Three years. The date of the trespass. immovable property. 88. For compensation for infringing Three years. The date of the infringement. copyright or any other exclusive privilege. 89. To restrain waste. Three years. When the waste begins. 90. For compensation for injury caused Three years. When the injunction ceases. by an injunction wrongfully obtained. 91. For compensation,—\n(a)for wrongfully taking or detaining Three years. When the person having the right to the any specific movable possession of the property first learns property lost, oracquired by theft, in whose possession it is. or dishonest misappropriation, or conversion;\n(b) for wrongfully taking or injuring Three years. When the property is wrongfully taken or or wrongfully detaining any other injured, or when the detainer’s specific movable property. possession becomes unlawful. PART VIII.—SUITS RELATING TO TRUSTS AND TRUST PROPERTY 92. To recover possession of immovable Twelve years. When the transfer becomes known to the property conveyed or bequeathed plaintiff. in trust and afterwards transferred by the trustee for a valuable consideration. 93. To recover possession of movable Three years. When the transfer becomes known to the property conveyed or bequeathed plaintiff. in trust and afterwards transferred by the trustee for a valuable consideration. 94. To set aside a transfer of immovable Twelve years. When the transfer becomes known to the property comprised in a Hindu, plaintiff. Muslim or Buddhist religious or charitable endowment, made by a manager thereof for a valuable consideration.\n95. To set aside a transfer of movable Three years. When the transfer becomes known to the property comprised in a Hindu, plaintiff. Muslim or Buddhist religious or charitable endowment, made by a manager thereof for a valuable consideration. 96. By the manager of Hindu, Muslim or Twelve years. The date of death, resignation or removal Buddhist religious or charitable of the transferor or the date of endowment to recover possession appointment of the plaintiff as of movable or immovable manager of the endowment, properly comprised in the whichever is later. endowment which has been transferred by a previous manager for a valuable consideration. PART IX.—SUITS RELATING TO MISCELLANEOUS MATTERS 97. To enforce a right of pre-emption One year. When the purchaser take under the sale whether the right is founded on sought to be impeached, physical law or general usage or on possession of the whole or part of the special contract. property sold, or, where the subject matter of the sale does not admit of physical possession of the whole or part of the property, when the instrument of sale is registered. 98. By a person against whom [an One year. The date of the final order. order referred to in rule 63 or in rule 103] of Order XXI of the Code of Civil Procedure, 1908 (5 of 1908), or an order under section 28 of thePresidency Small Cause Courts Act, 1882 (15 of 1882), has been made, to establish the right which he claims to the property comprised in the order. 99. To set aside a sale by a civil or One year. When the sale is confirmed or would revenue court or a sale for otherwise have become final and arrears of Government revenue conclusive had no such suit been or for any demand recoverable brought. as such arrears. 100. To alter or set aside any decision One year. The date of the final decision or order by the or order of a civil court in any court or the date of the act or order of proceeding other than a suit or the officer, as the case may be. any act or order of an officer of Government in his official capacity. 101. Upon a judgment, including a Three years. The date of the judgment or recognisance. foreign judgment, or a recognisance. 102. For property which the plaintiff has Three years. When the plaintiff is restored to sanity conveyed while insane. and has knowledge of the conveyance. 103. To make good out of the general Three years. The date of the trustee's death or if the estate of a deceased trustee the loss has not then resulted, the date of loss occasioned by a breach of the loss. trust. 104. To establish a periodically Three years. When the plaintiff is first refused the recurring right. enjoyment of the right. 105. By a Hindu for arrears of Three years. When the arrears are payable. maintenance. 106. For a legacy or for a share of a Twelve years. When the legacy or share becomes residur bequeathed by a testator payable or deliverable. or for a distributive share of the property of an intestate against an executor or an administrator or some other person legally charged with the duty of distributing the estate. 107. For possession of a hereditary Twelve years. When the defendant takes possession of office. the office adversely to the plaintiff.\nExplanation.—A hereditary office is possessed when the properties thereof are usually received, or (if there are no properties) when the duties thereof are usually performed.\n108. Suit during the life of a Hindu or Twelve years. The date of the alienation. Muslim female by a Hindu or Muslim who, if the female died at the date of instituting the suit, would be entitled to the possession of land, to have an alienation of such land made by the female declared to be void except for her life or until her re-marriage.\n109. By a Hindu governed by Twelve years. When the alienee takes possession of the Mitakshara law to set aside his property. father’s alienation of ancestral property.\n110. By a person excluded from a joint Twelve years. When the exclusion becomes known to family property to enforce a the plaintiff. right to share therein.\n111. By or on behalf of any local Thirty years. The date of the dispossession or authority for possession of any discontinuance. public street or road or any part thereof from which it has been dispossessed or of which it has discontinued the possession.\n112. Any suit (except a suit before the Thirty years. When the period of limitation would Supreme Court in the exercise of begin to run under this Act against a its original jurisdiction) by or on like suit by a private person. behalf of the Central Government or any State Government, including the Government of the State of Jammu and Kashmir.\nPART X.—SUITS FOR WHICH THERE IS NO PRESCRIBED PERIOD\n113. Any suit for which no period of Three years. When the right to sue accrues. limitation is provided elsewhere in this Schedule.\nSECOND DIVISION—APPEALS\n114. Appeal from an order of acquittal,—\n(a)under sub-section (1) or sub- Ninety days. The date of the order appealed from. section (2) of section 417 of the Code of Criminal Procedure, 1898 (5 of 1898);\n(b)under sub-section (3) of Thirty days. The date of the grant of special leave. section 417 of that Code. 115. Under the Code of Criminal Procedure, 1898 (5 of 1898)—\n(a) from a sentence of death Thirty days. The date of the sentence. passed by a court of session or by a High Court in the exercise of its original criminal jurisdiction;\n(b) from any other sentence or any order not being an order of acquittal—\n(i) to the High Court Sixty days. The date of the sentence or order.\n(ii) to any other court Thirty days. The date of the sentence or order.\n116. Under the Code of Civil Procedure, 1908 (5 of 1908)—\n(a) to a High Court from any Ninety days. The date of the decree or order. decree or order.\n(b) to any other court from any Thirty days. The date of the decree or order. decree or order.\n117. From a decree or order of any High Thirty days. The date of the decree or order. Court to the same Court.\nTHIRD DIVISION—APPLICATIONS\nPART I.—APPLICATIONS IN SPECIFIED CASES\n118. For leave to appear and defend a Ten days. When the summons is served. suit under summary procedure.\n119. Under the Arbitration Act, 1940 (10 of 1940),—\n(a) for the filing in court of an Thirty days. The date of service of the notice of the award; making of the award;\n(b) for setting aside an award Thirty days. The date of service of the notice of the or getting an award remitted filing of the award. for reconsideration.\n120. Under the Code of Civil Ninety days. The date of death of the plaintiff, Procedure, 1908 (5 of 1908), appellant, defendant or respondent, as to have the legalrepresentative the case may be. of a deceased plaintiff or appellant or of a deceased defendant or respondent, made a party.\n121. Under the same Code for an order Sixty days. The date of abatement. to set aside an abatement.\n122. To restore a suit or appeal or Thirty days. The date of dismissal. application for review or revision dismissed for default of appearance or for want of prosecution or for failure to pay costs of service of process or to furnish security for costs. 123. To set aside a decree passed ex Thirty days. The date of the decree or where the parte or to rehear an appeal summons or notice was not duly decreed or heard ex parte. served, when the applicant had knowledge of the decree.\nExplanation.—For the purpose of this article, substituted service under rule 20 of Order V of the Code of Civil Procedure, 1908 (5 of 1908) shall not be deemed to be due service.\n124. For a review of judgment by a Thirty days. The date of the decree or order. court other than the Supreme Court.\n125. To record an adjustment or Thirty days. When the payment or adjustment is made. satisfaction of a decree.\n126. For the payment of the amount of Thirty days. The date of the decree. a decree by instalments.\n127. To set aside a sale in execution of [Sixty days]. The date of the sale. a decree, including any such application by a judgment-debtor.\n128. For possession by one Thirty days. The date of the dispossession. dispossessed of immovable property and disputing the right of the decree-holder or purchaser at a sale in execution of a decree.\n129. For possession after removing Thirty days. The date of resistance or obstruction. resistance or obstruction to delivery of possession of immovable property decreed or sold in execution of a decree.\n130. For leave to appeal as a pauper—\n(a) to the High Court; Sixty days. The date of decree appealed from.\n(b) to any other court. Thirty days. The date of decree appealed from.\n131. To any court for the exercise of Ninety days. The date of the decree or order or its powers of revision under sentence sought to be revised. the Code of Civil Procedure, 1908 (5 of 1908), or the Code of Criminal Procedure, 1898 (5 of 1898).\n132. To the High Court for a Sixty days. The date of the decree, order or sentence. certificate of fitness to appeal to the Supreme Court under clause (1) of article 132, article 133 or sub-clause (c) of clause (1) of article 134 of the Constitution or under any other law for the time being in force. 133. To the Supreme Court for special leave to appeal,—\n(a) in a case involving death Sixty days. The date of the judgment final order or sentence; sentence.\n(b) in a case where leave to Sixty days. The date of the order of refusal. appeal was refused by the High Court;\n(c) in any other case. Ninety days. The date of the judgment or order.\n134. For delivery of possession by a One year. When the sale becomes absolute. purchaser of immovable property at a sale in execution of a decree.\n135. For the enforcement of a decree Three years. The date of the decree or where a date is granting a mandatory fixed for performance, such date. injunction.\n136. For the execution of any decree Twelve years. [When] the decree or order becomes (other than a decree granting a enforceable or where the decree or any mandatory injunction) or subsequent order directs any payment order of any civil court. of money or the delivery of any property to be made at a certain date or at recurring periods, when default in making the payment or delivery in respect of which execution is sought, takes place:\nProvided that an application for the enforcement or execution of a decree granting a perpetual injunction shall not be subject to any period of limitation.\nPART II—OTHER APPLICATION\n137. Any other application for which Three years. When the right to apply accrues. no period of limitation is\nprovided elsewhere in this Division. STATEMENT OF OBJECTS AND REASONS\nThis Bill seeks to implement the Third Report of the Law Corn-mission on the Indian Limitation Act, 1908, with one important modification. While giving effect to the recommendations of the Commission as respects the re-arrangement of the articles contained in the First Schedule in accordance with their subject-matter and the rationalisation of the periods of limitation as far as possible, it is felt that it would be more advantageous to adhere to the existing scheme which in almost all cases indicates the specific point of time from which the period of limitation begins to run.\nAn earlier Bill on the subject introduced in the Lok Sabha on the 23rd December, 1960 lapsed on its dissolution.\nThe notes on clauses explain in detail the provisions of the Bill.\nNEW DELHI; A.K.SEN. The 15th June, 1962.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "a friendly loan of Rs. 2,20,000 given on 6 October 2025",
+                    "quote": "a friendly loan of Rs. 2,20,000 given on 6 October 2025",
+                    "source": "Debt or liability claimed (COMPLAINT)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "2026-04-10",
+                    "quote": "2026-04-10",
+                    "source": "Cheque date (COMPLAINT)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 6,
+            "label": "A18",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "A signed written acknowledgment of the debt would start a fresh period (L27). None is in the file, and whether the reply (F37) is signed by the accused is not shown (F38).",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "a fresh period of limitation shall be computed from the time when the acknowledgment was so signed",
+                    "source": "Limitation Act, 1963, Section 18",
+                    "matches": true,
+                    "passage": "18. Effect of acknowledgment in writing.—(1) Where, before the expiration of the prescribed period for a suit or application in respect of any property or right, an acknowledgment of liability in respect of such property or right has been made in writing signed by the party against whom such property or right is claimed, or by any person through whom he derives his title or liability, a fresh period of limitation shall be computed from the time when the acknowledgment was so signed.\n(2) Where the writing containing the acknowledgment is undated, oral evidence may be given of the time when it was signed; but subject to the provisions of the Indian Evidence Act, 1872 (1 of 1872), oral evidence of its contents shall not be received.\nExplanation.—For the purposes of this section,—\n(a) an acknowledgment may be sufficient though it omits to specify the exact nature of the property or right, or avers that the time for payment, delivery, performance or enjoyment has not yet come or is accompanied by a refusal to pay, deliver, perform or permit to enjoy, or is coupled with a claim to set off, or is addressed to a person other than a person entitled to the property or right,\n(b) the word “signed” means signed either personally or by an agent duly authorised in this behalf, and\n(c) an application for the execution of a decree or order shall not be deemed to be an application in respect of any property or right.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "2026-05-11",
+                    "quote": "2026-05-11",
+                    "source": "Reply date (REPLY)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Aisha Merchant",
+                    "quote": "Aisha Merchant",
+                    "source": "Sent by or for (REPLY)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 6,
+            "label": "A19",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "A payment made after the cheque is drawn and before it is encashed means the legally enforceable debt on maturity would not be the sum on the cheque (L8). The presumption is that a dated instrument was drawn on its date (L3), so the cheque is taken as drawn on 10 April 2026 (F16). The reply says the transfer was made on 12 April 2026 (F39), before presentation on 15 April 2026 (F24).",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "then the legally enforceable debt on the date of maturity would not be the sum represented on the cheque",
+                    "source": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 30",
+                    "matches": true,
+                    "passage": "30. In view of the discussion above, we summarise our findings below:\n(i) For the commission of an offence under Section 138, the cheque that is dishonoured must represent a legally enforceable debt on the date of maturity or presentation;\n(ii) If the drawer of the cheque pays a part or whole of the sum between the period when the cheque is drawn and when it is encashed upon maturity, then the legally enforceable debt on the date of maturity would not be the sum represented on the cheque;\n(iii) When a part or whole of the sum represented on the cheque is paid by the drawer of the cheque, it must be endorsed on the cheque as prescribed in Section 56 of the Act. The cheque endorsed with the payment made may be used to negotiate the balance, if any. If the cheque that is endorsed is dishonoured when it is sought to be encashed upon maturity, then the offence under Section 138 will stand attracted;\n(iv) The first respondent has made part-payments after the debt was incurred and before the cheque was encashed upon maturity. The sum of rupees twenty lakhs represented on the cheque was not the ‘legally enforceable debt’ on the date of maturity. Thus, the first respondent cannot be deemed to have committed an offence under Section 138 of the Act when the cheque was dishonoured for insufficient funds; and\n(v) The notice demanding the payment of the ‘said amount of money’ has been interpreted by judgments of this Court to mean the cheque amount. The conditions stipulated in the provisos to Section 138 need to be fulfilled in addition to the ingredients in the substantive part of Section 138. Since in this case, the first respondent has not committed an offence under Section 138, the validity of the form of the notice need not be decided.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "that every negotiable instrument bearing a date was made or drawn on such date",
+                    "source": "Negotiable Instruments Act, 1881, Section 118",
+                    "matches": true,
+                    "passage": "118. Presumptions as to negotiable instruments.—Until the contrary is proved, the following presumptions shall be made:—\n(a) of consideration:—that every negotiable instrument was made or drawn for consideration, and that every such instrument, when it has been accepted, indorsed, negotiated or transferred, was accepted, indorsed, negotiated or transferred for consideration;\n(b) as to date:—that every negotiable instrument bearing a date was made or drawn on such date;\n(c) as to time of acceptance:—that every accepted bill of exchange was accepted within a reasonable time after its date and before its maturity;\n(d) as to time of transfer:—that every transfer of a negotiable instrument was made before its naturity;\n(e) as to order of indorsements:—that the indorsements appearing upon a negotiable instrument were made in the order in which they appear then on;\n(f) as to stamp:— that a lost promissory note, bill of exchange or cheque was duly stamped;\n(g) that holder is a holder in due course:—that the holder of a negotiable instrument is a holder in due course: provided that, where the instrutment has been obtained from its lawful owner, or from any person in lawful custody thereof, by means of an offence or fraud, or has been obtained from the maker or acceptor thereof by means of an offence or fraud, or for unlawful consideration, the burden of proving that the holder is a holder in due course lies upon him.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "2026-04-10",
+                    "quote": "2026-04-10",
+                    "source": "Cheque date (CHEQUE)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "quote": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "source": "Defence stated (REPLY)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "2026-04-15",
+                    "quote": "2026-04-15",
+                    "source": "Presented on (RETURN_MEMO)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 7,
+            "label": "A20",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "A part-payment made after drawing must be endorsed on the cheque. If the unendorsed cheque is dishonoured on presentation, s.138 is not attracted (L19). The papers do not show an endorsement on the cheque (F15, F21), so the cheque itself needs checking.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "If the unendorsed cheque is dishonoured on presentation, the offence under Section 138 would not be attracted",
+                    "source": "Dashrathbhai Trikambhai Patel v. Hitesh Mahendrabhai Patel, Para 29",
+                    "matches": true,
+                    "passage": "29. Under Section 56 read with Section 15 of the Act, an endorsement may be made by recording the part-payment of the debt in the cheque or in a note appended to the cheque. When such an endorsement is made, the instrument could still be used to negotiate the balance amount. If the endorsed cheque when presented for encashment of the balance amount is dishonoured, then the drawee can take recourse to the provisions of Section 138. Thus, when a part-payment of the debt is made after the cheque was drawn but before the cheque is encashed, such payment must be endorsed on the cheque under Section 56 of the Act. The cheque cannot be presented for encashment without recording the part payment. If the unendorsed cheque is dishonoured on presentation, the offence under Section 138 would not be attracted since the cheque does not represent a legally enforceable debt at the time of encashment.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "604417",
+                    "quote": "604417",
+                    "source": "Cheque number (CHEQUE)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Capital Demo Bank, Hauz Khas Branch",
+                    "quote": "Capital Demo Bank, Hauz Khas Branch",
+                    "source": "Bank and branch (CHEQUE)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 7,
+            "label": "A21",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The receipt is signed by the complainant and dated 12 April 2026 (F45, F46). It records Rs. 2,20,000 received from the accused in full settlement of the loan (F47).",
+            "cites": [
+                {
+                    "note": null,
+                    "says": "2026-04-12",
+                    "quote": "2026-04-12",
+                    "source": "Date of the paper (OTHER_PAPER)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Sandeep Kohli",
+                    "quote": "Sandeep Kohli",
+                    "source": "Signed or issued by (OTHER_PAPER)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Received Rs. 2,20,000 from Aisha Merchant in full settlement of the loan. Cheque No. 604417 will be returned and will not be presented.",
+                    "quote": "Received Rs. 2,20,000 from Aisha Merchant in full settlement of the loan. Cheque No. 604417 will be returned and will not be presented.",
+                    "source": "What it states (OTHER_PAPER)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 7,
+            "label": "A22",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The receipt says the cheque 'will be returned and will not be presented' (F47), yet the return memo records presentation on 15 April 2026 (F24). For a cheque given as security, prior discharge of the loan or an altered situation with an understanding between the parties bars presentation (L10). The papers do not say the cheque was given as security, and do not explain the conflict.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "the prior discharge of the loan or there being an altered situation due to which there would be understanding",
+                    "source": "Sripati Singh v. State of Jharkhand, Para 17",
+                    "matches": true,
+                    "passage": "17. When a cheque is issued and is treated as ‘security’ towards repayment of an amount with a time period being stipulated for repayment, all that it ensures is that such cheque which is issued as ‘security’ cannot be presented prior to the loan or the instalment maturing for repayment towards which such cheque is issued as security. Further, the borrower would have the option of repaying the loan amount or such financial liability in any other form and in that manner if the amount of loan due and payable has been discharged within the agreed period, the cheque issued as security cannot thereafter be presented. Therefore, the prior discharge of the loan or there being an altered situation due to which there would be understanding between the parties is a sine qua non to not present the cheque which was issued as security. These are only the defences that would be available to the drawer of the cheque in a proceedings initiated under Section 138 of the N.I. Act. Therefore, there cannot be a hard and fast rule that a cheque which is issued as security can never be presented by the drawee of the cheque. If such is the understanding a cheque would also be reduced to an ‘on demand promissory note’ and in all circumstances, it would only be a civil litigation to recover the amount, which is not the intention of the statute. When a cheque is issued even though as ‘security’ the consequence flowing therefrom is also known to the drawer of the cheque and in the circumstance stated above if the cheque is presented and dishonoured, the holder of the cheque/drawee would have the option of initiating the civil proceedings for recovery or the criminal proceedings for punishment in the fact situation, but in any event, it is not for the drawer of the cheque to dictate terms with regard to the nature of litigation.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Received Rs. 2,20,000 from Aisha Merchant in full settlement of the loan. Cheque No. 604417 will be returned and will not be presented.",
+                    "quote": "Received Rs. 2,20,000 from Aisha Merchant in full settlement of the loan. Cheque No. 604417 will be returned and will not be presented.",
+                    "source": "What it states (OTHER_PAPER)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "2026-04-15",
+                    "quote": "2026-04-15",
+                    "source": "Presented on (RETURN_MEMO)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 7,
+            "label": "A23",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "Whether the payment was made, and on what date, is unclear on these papers (C7). The reply's transfer of 12 April 2026 (F39) has no bank record in the file.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": "The reply says ₹2,20,000 was already paid. If that was after the cheque was written and before it was presented, the cheque no longer showed the debt. The date of payment is needed.",
+                    "quote": "The reply says ₹2,20,000 was already paid. If that was after the cheque was written and before it was presented, the cheque no longer showed the debt. The date of payment is needed.",
+                    "source": "Check: No part payment to look into",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "quote": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "source": "Defence stated (REPLY)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 7,
+            "label": "A24",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "Whether the receipt and the repayment account displace the presumption depends on when the payment was made, and that is unclear (C7). The repayment account is stated in the reply (F39).",
+            "cites": [
+                {
+                    "note": null,
+                    "says": "The reply says ₹2,20,000 was already paid. If that was after the cheque was written and before it was presented, the cheque no longer showed the debt. The date of payment is needed.",
+                    "quote": "The reply says ₹2,20,000 was already paid. If that was after the cheque was written and before it was presented, the cheque no longer showed the debt. The date of payment is needed.",
+                    "source": "Check: No part payment to look into",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "quote": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "source": "Defence stated (REPLY)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 8,
+            "label": "A25",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "A probable defence that creates doubt about a legally enforceable debt can defeat the prosecution (L5). The reply's repayment account (F39) is the accused's case on that point.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "defence which creates doubts about the existence of a legally enforceable debt or liability, the prosecution can fail",
+                    "source": "Rangappa v. Sri Mohan, Para 14",
+                    "matches": true,
+                    "passage": "14. In light of these extracts, we are in agreement with the respondent-claimant that the presumption mandated by Section 139 of the Act does indeed include the existence of a legally enforceable debt or liability. To that extent, the impugned observations in Krishna Janardhan Bhat (supra) may not be correct. However, this does not in any way cast doubt on the correctness of the decision in that case since it was based on the specific facts and circumstances therein. As noted in the citations, this is of course in the nature of a rebuttable presumption and it is open to the accused to raise a defence wherein the existence of a legally enforceable debt or liability can be contested. However, there can be no doubt that there is an initial presumption which favours the complainant. Section 139 of the Act is an example of a reverse onus clause that has been included in furtherance of the legislative objective of improving the credibility of negotiable instruments. While Section 138 of the Act specifies a strong criminal remedy in relation to the dishonour of cheques, the rebuttable presumption under Section 139 is a device to prevent undue delay in the course of litigation. However, it must be remembered that the offence made punishable by Section 138 can be better described as a regulatory offence since the bouncing of a cheque is largely in the nature of a civil wrong whose impact is usually confined to the private parties involved in commercial transactions. In such a scenario, the test of proportionality should guide the construction and interpretation of reverse onus clauses and the accused/defendant cannot be expected to discharge an unduly high standard or proof. In the absence of compelling justifications, reverse onus clauses usually impose an evidentiary burden and not a persuasive burden. Keeping this in view, it is a settled position that when an accused has to rebut the presumption under Section 139, the standard of proof for doing so is that of ‘preponderance of probabilities’. Therefore, if the accused is able to raise a probable defence which creates doubts about the existence of a legally enforceable debt or liability, the prosecution can fail. As clarified in the citations, the accused can rely on the materials submitted by the complainant in order to raise such a defence and it is conceivable that in some cases the accused may not need to adduce evidence of his/her own.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "quote": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "source": "Defence stated (REPLY)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 8,
+            "label": "A26",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The accused can rely on the complainant's own materials to raise a probable defence (L5). The receipt signed by the complainant (F46, F47) is such material.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "the accused can rely on the materials submitted by the complainant in order to raise such a defence",
+                    "source": "Rangappa v. Sri Mohan, Para 14",
+                    "matches": true,
+                    "passage": "14. In light of these extracts, we are in agreement with the respondent-claimant that the presumption mandated by Section 139 of the Act does indeed include the existence of a legally enforceable debt or liability. To that extent, the impugned observations in Krishna Janardhan Bhat (supra) may not be correct. However, this does not in any way cast doubt on the correctness of the decision in that case since it was based on the specific facts and circumstances therein. As noted in the citations, this is of course in the nature of a rebuttable presumption and it is open to the accused to raise a defence wherein the existence of a legally enforceable debt or liability can be contested. However, there can be no doubt that there is an initial presumption which favours the complainant. Section 139 of the Act is an example of a reverse onus clause that has been included in furtherance of the legislative objective of improving the credibility of negotiable instruments. While Section 138 of the Act specifies a strong criminal remedy in relation to the dishonour of cheques, the rebuttable presumption under Section 139 is a device to prevent undue delay in the course of litigation. However, it must be remembered that the offence made punishable by Section 138 can be better described as a regulatory offence since the bouncing of a cheque is largely in the nature of a civil wrong whose impact is usually confined to the private parties involved in commercial transactions. In such a scenario, the test of proportionality should guide the construction and interpretation of reverse onus clauses and the accused/defendant cannot be expected to discharge an unduly high standard or proof. In the absence of compelling justifications, reverse onus clauses usually impose an evidentiary burden and not a persuasive burden. Keeping this in view, it is a settled position that when an accused has to rebut the presumption under Section 139, the standard of proof for doing so is that of ‘preponderance of probabilities’. Therefore, if the accused is able to raise a probable defence which creates doubts about the existence of a legally enforceable debt or liability, the prosecution can fail. As clarified in the citations, the accused can rely on the materials submitted by the complainant in order to raise such a defence and it is conceivable that in some cases the accused may not need to adduce evidence of his/her own.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Sandeep Kohli",
+                    "quote": "Sandeep Kohli",
+                    "source": "Signed or issued by (OTHER_PAPER)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "Received Rs. 2,20,000 from Aisha Merchant in full settlement of the loan. Cheque No. 604417 will be returned and will not be presented.",
+                    "quote": "Received Rs. 2,20,000 from Aisha Merchant in full settlement of the loan. Cheque No. 604417 will be returned and will not be presented.",
+                    "source": "What it states (OTHER_PAPER)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 8,
+            "label": "A27",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The accused must meet a standard of preponderance of probabilities, similar to a defendant in a civil proceeding (L7). That standard is not as heavy as proof beyond reasonable doubt.",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "similar to a defendant in a civil proceeding",
+                    "source": "Rajesh Jain v. Ajay Singh, Para 40",
+                    "matches": true,
+                    "passage": "40. The standard of proof to discharge this evidential burden is not as heavy as that usually seen in situations where the prosecution is required to prove the guilt of an accused. The accused is not expected to prove the non-existence of the presumed fact beyond reasonable doubt. The accused must meet the standard of ‘preponderance of probabilities’, similar to a defendant in a civil proceeding. [Rangappa vs. Mohan (AIR 2010 SC 1898)]",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 8,
+            "label": "A28",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "The accused may also show that the complainant lacked the means to lend, by the complainant's own materials or by cross-examination (L14). The reply does not set up that point, and its stated defence is repayment (F37, F39).",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "It is also open to him to establish the very same aspect by pointing to the materials produced by the complainant himself.",
+                    "source": "Tedhi Singh v. Narayan Dass Mahant, Para 9",
+                    "matches": true,
+                    "passage": "9. The Trial Court and the First Appellate Court have noted that in the case under Section 138 of the N. I. Act the complainant need not show in the first instance that he had the capacity. The proceedings under Section 138 of the N. I. Act is not a civil suit. At the time, when the complainant gives his evidence, unless a case is set up in the reply notice to the statutory notice sent, that the complainant did not have the wherewithal, it cannot be expected of the complainant to initially lead evidence to show that he had the financial capacity. To that extent the Courts in our view were right in holding on those lines. However, the accused has the right to demonstrate that the complainant in a particular case did not have the capacity and therefore, the case of the accused is acceptable which he can do by producing independent materials, namely, by examining his witnesses and producing documents. It is also open to him to establish the very same aspect by pointing to the materials produced by the complainant himself. He can further, more importantly, achieve this result through the cross examination of the witnesses of the complainant. Ultimately, it becomes the duty of the Courts to consider carefully and appreciate the totality of the evidence and then come to a conclusion whether in the given case, the accused has shown that the case of the complainant is in peril for the reason that the accused has established a probable defence.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "2026-05-11",
+                    "quote": "2026-05-11",
+                    "source": "Reply date (REPLY)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "quote": "the whole loan was repaid by bank transfer on 12 April 2026, before the cheque was presented, and the complainant signed a receipt for it",
+                    "source": "Defence stated (REPLY)",
+                    "matches": true,
+                    "passage": null,
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 8,
+            "label": "A29",
+            "whole": "UNCHECKED",
+            "blocked": true
+        },
+        {
+            "note": null,
+            "part": "ACCUSED",
+            "text": "Bir Singh says the onus stays on the accused to prove that the cheque was not for a debt (L18). Rangappa says the accused may not need to adduce evidence of their own where the complainant's material raises a probable defence (L5).",
+            "cites": [
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "The onus would still be on the accused to prove that the cheque was not in discharge of a debt or liability",
+                    "source": "Bir Singh v. Mukesh Kumar, Para 38",
+                    "matches": true,
+                    "passage": "38. If a signed blank cheque is voluntarily presented to a payee, towards some payment, the payee may fill up the amount and other particulars. This in itself would not invalidate the cheque. The onus would still be on the accused to prove that the cheque was not in discharge of a debt or liability by adducing evidence.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                },
+                {
+                    "note": null,
+                    "says": null,
+                    "quote": "it is conceivable that in some cases the accused may not need to adduce evidence of his/her own",
+                    "source": "Rangappa v. Sri Mohan, Para 14",
+                    "matches": true,
+                    "passage": "14. In light of these extracts, we are in agreement with the respondent-claimant that the presumption mandated by Section 139 of the Act does indeed include the existence of a legally enforceable debt or liability. To that extent, the impugned observations in Krishna Janardhan Bhat (supra) may not be correct. However, this does not in any way cast doubt on the correctness of the decision in that case since it was based on the specific facts and circumstances therein. As noted in the citations, this is of course in the nature of a rebuttable presumption and it is open to the accused to raise a defence wherein the existence of a legally enforceable debt or liability can be contested. However, there can be no doubt that there is an initial presumption which favours the complainant. Section 139 of the Act is an example of a reverse onus clause that has been included in furtherance of the legislative objective of improving the credibility of negotiable instruments. While Section 138 of the Act specifies a strong criminal remedy in relation to the dishonour of cheques, the rebuttable presumption under Section 139 is a device to prevent undue delay in the course of litigation. However, it must be remembered that the offence made punishable by Section 138 can be better described as a regulatory offence since the bouncing of a cheque is largely in the nature of a civil wrong whose impact is usually confined to the private parties involved in commercial transactions. In such a scenario, the test of proportionality should guide the construction and interpretation of reverse onus clauses and the accused/defendant cannot be expected to discharge an unduly high standard or proof. In the absence of compelling justifications, reverse onus clauses usually impose an evidentiary burden and not a persuasive burden. Keeping this in view, it is a settled position that when an accused has to rebut the presumption under Section 139, the standard of proof for doing so is that of ‘preponderance of probabilities’. Therefore, if the accused is able to raise a probable defence which creates doubts about the existence of a legally enforceable debt or liability, the prosecution can fail. As clarified in the citations, the accused can rely on the materials submitted by the complainant in order to raise such a defence and it is conceivable that in some cases the accused may not need to adduce evidence of his/her own.",
+                    "problem": null,
+                    "supports": "UNCHECKED"
+                }
+            ],
+            "issue": 8,
+            "label": "A30",
+            "whole": "UNCHECKED",
+            "blocked": true
+        }
+    ],
+    "critic": [
+    ]
+}

@@ -1,0 +1,13 @@
+{
+  "always": ["ni Section 138", "ni Section 139", "ni Section 118", "ni Section 142", "rangappa Para 14", "basalingappa Para 23", "rajesh-jain Para 40"],
+  "company": ["ni Section 141", "uttamchandani Para 23, page 16", "uttamchandani Para 25"],
+  "defences": [
+    { "key": "SECURITY_CHEQUE", "label": "The cheque was given only as security", "law": ["sripati-singh Para 16", "sripati-singh Para 17", "dashrathbhai Para 14"] },
+    { "key": "NO_DEBT", "label": "No debt or liability was owed", "law": ["basalingappa Para 28", "kuntegowda Para 6.7", "tedhi-singh Para 9"] },
+    { "key": "SIGNATURE_DISPUTED", "label": "The signature is not the accused's", "law": ["laxmi-dyechem Para 15", "basalingappa Para 23"] },
+    { "key": "STOLEN_CHEQUE", "label": "The cheque was lost or stolen", "law": ["rangappa Para 15", "tedhi-singh Para 10", "bir-singh Para 38"] },
+    { "key": "PART_PAYMENT", "label": "Part of the money was already paid", "law": ["dashrathbhai Para 30", "dashrathbhai Para 29", "ni Section 56"] },
+    { "key": "NOTICE_NOT_SERVED", "label": "The demand notice was not served", "law": ["alavi-haji Para 14", "alavi-haji Para 17", "sainaba Para 20", "gca Section 27"] },
+    { "key": "TIME_BARRED_DEBT", "label": "The debt was too old to enforce", "law": ["hymavathi Para 10", "contract Section 25", "limitation Section 18"] }
+  ]
+}

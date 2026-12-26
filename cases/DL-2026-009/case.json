@@ -1,0 +1,246 @@
+{
+  "reference": "DL-2026-009",
+  "title": "Thomas Varghese v. Nisha Arora",
+  "court": "DELHI",
+  "language": "en",
+  "about": "The last day to file is a Delhi court holiday. Filed the next open day.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "Thomas Varghese"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "Nisha Arora"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "415508"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-02-20"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "210000"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "Capital Demo Bank, Saket Branch"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-02-25"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "Funds Insufficient"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "a friendly loan of Rs. 2,10,000 given on 14 October 2025"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-03-12"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-03-13"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": "2026-03-16"
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "Janpath Specimen Bank, Saket Branch, New Delhi"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-05-02"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "415508"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-02-20"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "Thomas Varghese"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "210000"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "Two Lakh Ten Thousand Only"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "Nisha Arora"
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "Capital Demo Bank, Saket Branch"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "415508"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "210000"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-02-24"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-02-25"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "Funds Insufficient"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-03-12"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "Nisha Arora"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "415508"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "210000"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "ED452310466IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "Nisha Arora"
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-03-13"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Item Delivered"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": "2026-03-16"
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "Thomas Varghese"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "Complainant"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-05-02"
+        }
+      ]
+    }
+  ]
+}

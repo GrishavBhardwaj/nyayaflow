@@ -1,0 +1,272 @@
+{
+  "reference": "GG-2026-002",
+  "title": "सुनीता यादव बनाम मनोज कुमार",
+  "court": "GURUGRAM",
+  "language": "hi",
+  "about": "Hindi papers. The accused says the cheque was security only.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "सुनीता यादव"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "मनोज कुमार"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "118302"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-02-16"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "240000"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "हरियाणा नमूना बैंक, सोहना रोड शाखा"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-02-20"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "अपर्याप्त राशि"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "घर की मरम्मत के लिए दिया गया 2,40,000 रुपये का उधार"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-03-05"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-03-06"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": "2026-03-09"
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "अरावली नमूना बैंक, सेक्टर 14 शाखा, गुरुग्राम"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-04-15"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "118302"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-02-16"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "सुनीता यादव"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "240000"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "दो लाख चालीस हज़ार मात्र"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "मनोज कुमार"
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "हरियाणा नमूना बैंक, सोहना रोड शाखा"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "118302"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "240000"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-02-19"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-02-20"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "अपर्याप्त राशि"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-03-05"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "मनोज कुमार"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "118302"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "240000"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "EH220415906IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "मनोज कुमार"
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-03-06"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Item Delivered"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": "2026-03-09"
+        }
+      ]
+    },
+    {
+      "file": "reply.pdf",
+      "type": "REPLY",
+      "expected": [
+        {
+          "key": "reply_date",
+          "item": 1,
+          "value": "2026-03-18"
+        },
+        {
+          "key": "sender_name",
+          "item": 1,
+          "value": "मनोज कुमार"
+        },
+        {
+          "key": "defence_stated",
+          "item": 1,
+          "value": "यह चेक केवल सुरक्षा के लिए दिया गया था, भुगतान के लिए नहीं"
+        },
+        {
+          "key": "amount_already_paid",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "सुनीता यादव"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "परिवादी"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-04-15"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "COMPLAINT": {"label": "Complaint", "fields": [
+    ["complainant_name", "Complainant", "TEXT"], ["accused_name", "Accused", "TEXT"],
+    ["cheque_number", "Cheque number", "TEXT", "per_cheque"], ["cheque_date", "Cheque date", "DATE", "per_cheque"],
+    ["cheque_amount", "Cheque amount", "AMOUNT", "per_cheque"], ["drawee_bank", "Drawer's bank", "TEXT", "per_cheque"],
+    ["return_memo_date", "Return memo date", "DATE", "per_cheque"], ["return_reason", "Reason for return", "TEXT", "per_cheque"],
+    ["liability_basis", "Debt or liability claimed", "TEXT"], ["notice_date", "Demand notice date", "DATE"],
+    ["notice_dispatch_date", "Notice dispatched on", "DATE"], ["notice_service_date", "Notice served on", "DATE"],
+    ["complainant_bank_branch", "Complainant's bank branch", "TEXT"], ["filing_date", "Complaint filed on", "DATE"],
+    ["delay_condonation", "Delay condonation sought", "TEXT"]]},
+  "CHEQUE": {"label": "Cheque", "fields": [
+    ["cheque_number", "Cheque number", "TEXT"], ["cheque_date", "Cheque date", "DATE"], ["payee_name", "Payee", "TEXT"],
+    ["amount_figures", "Amount in figures", "AMOUNT"], ["amount_words", "Amount in words", "TEXT"],
+    ["drawer_name", "Account holder", "TEXT"], ["bank_branch", "Bank and branch", "TEXT"]]},
+  "RETURN_MEMO": {"label": "Bank return memo", "fields": [
+    ["cheque_number", "Cheque number", "TEXT"], ["amount", "Amount", "AMOUNT"], ["presentation_date", "Presented on", "DATE"],
+    ["memo_date", "Memo date", "DATE"], ["return_reason", "Reason for return", "TEXT"]]},
+  "DEMAND_NOTICE": {"label": "Demand notice", "fields": [
+    ["notice_date", "Notice date", "DATE"], ["addressee_name", "Addressed to", "TEXT"], ["cheque_number", "Cheque number", "TEXT", "per_cheque"],
+    ["amount_demanded", "Amount demanded", "AMOUNT"], ["payment_days", "Days given to pay", "INTEGER"]]},
+  "POSTAL_PROOF": {"label": "Postal proof", "fields": [
+    ["tracking_number", "Tracking number", "TEXT"], ["addressee_name", "Addressed to", "TEXT"], ["dispatch_date", "Dispatched on", "DATE"],
+    ["delivery_status", "Delivery status", "TEXT"], ["delivery_date", "Delivery or return date", "DATE"]]},
+  "REPLY": {"label": "Reply to notice", "fields": [
+    ["reply_date", "Reply date", "DATE"], ["sender_name", "Sent by or for", "TEXT"], ["defence_stated", "Defence stated", "TEXT"],
+    ["amount_already_paid", "Amount said to be already paid", "AMOUNT"]]},
+  "AFFIDAVIT": {"label": "Affidavit", "fields": [
+    ["deponent_name", "Deponent", "TEXT"], ["deponent_capacity", "Capacity", "TEXT"], ["affidavit_date", "Sworn on", "DATE"]]},
+  "OTHER_PAPER": {"label": "Other paper", "fields": [
+    ["paper_title", "Title of the paper", "TEXT"], ["paper_date", "Date of the paper", "DATE"], ["signed_by", "Signed or issued by", "TEXT"],
+    ["main_statement", "What it states", "TEXT"], ["amount_stated", "Amount stated", "AMOUNT"]]}
+}

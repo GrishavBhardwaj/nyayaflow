@@ -1,0 +1,272 @@
+{
+  "reference": "DL-2026-003",
+  "title": "Farah Siddiqui v. Deepak Bansal",
+  "court": "DELHI",
+  "language": "en",
+  "about": "The demand notice went out more than a month after the return memo.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "Farah Siddiqui"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "Deepak Bansal"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "770941"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-01-05"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "96500"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "Capital Demo Bank, Shahdara Branch"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-01-12"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "Payment Stopped by Drawer"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "the unpaid price of garments supplied under invoice FS/311 dated 11 November 2025"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-02-16"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-02-17"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": "2026-02-20"
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "Janpath Specimen Bank, Laxmi Nagar Branch, Delhi"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-03-25"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "770941"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-01-05"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "Farah Siddiqui"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "96500"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "Ninety Six Thousand Five Hundred Only"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "Deepak Bansal"
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "Capital Demo Bank, Shahdara Branch"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "770941"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "96500"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-01-09"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-01-12"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "Payment Stopped by Drawer"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-02-16"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "Deepak Bansal"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "770941"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "96500"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "ED450662018IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "Deepak Bansal"
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-02-17"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Item Delivered"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": "2026-02-20"
+        }
+      ]
+    },
+    {
+      "file": "reply.pdf",
+      "type": "REPLY",
+      "expected": [
+        {
+          "key": "reply_date",
+          "item": 1,
+          "value": "2026-03-02"
+        },
+        {
+          "key": "sender_name",
+          "item": 1,
+          "value": "Deepak Bansal"
+        },
+        {
+          "key": "defence_stated",
+          "item": 1,
+          "value": "the goods supplied were defective and were returned, so no amount is due"
+        },
+        {
+          "key": "amount_already_paid",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "Farah Siddiqui"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "Complainant"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-03-25"
+        }
+      ]
+    }
+  ]
+}

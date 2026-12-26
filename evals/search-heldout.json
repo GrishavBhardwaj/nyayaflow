@@ -1,0 +1,32 @@
+{
+  "_about": "Never used to tune. 'en' was written after the first search run but before any tuning. The first five Hindi questions there were seen failing, so they moved to search.json, and the ones here were written before Hindi search was reworked. Not yet reviewed by a lawyer.",
+  "en": [
+    { "q": "Must the court order interim compensation in every case or can it refuse?", "want": ["rakesh-ranjan Para 14", "rakesh-ranjan Para 16", "rakesh-ranjan Para 19", "ni Section 143A"] },
+    { "q": "when can the appeal court let the convicted person off the deposit", "want": ["muskan Para 9", "muskan Para 26", "muskan Para 27", "ni Section 148"] },
+    { "q": "who has to sign the certificate for electronic evidence", "want": ["bsa Section 63", "iea Section 65B", "bsa The Schedule"] },
+    { "q": "reasons before converting a summary trial into a summons trial", "want": ["speedy-trial Para 8", "speedy-trial Para 24", "ni Section 143", "sanjabij Para 36, page 15"] },
+    { "q": "drawer says he never got the notice but can pay after receiving the court summons", "want": ["alavi-haji Para 17"] },
+    { "q": "loan above twenty thousand rupees given in cash", "want": ["sanjabij Para 19", "sanjabij Para 20"] },
+    { "q": "liability of a partner in a firm for a bounced cheque", "want": ["ni Section 141"] },
+    { "q": "bank's return memo as proof of dishonour", "want": ["ni Section 146"] },
+    { "q": "written acknowledgment of debt gives a fresh limitation period", "want": ["limitation Section 18"] },
+    { "q": "changing the date or amount on a cheque without consent", "want": ["ni Section 87"] },
+    { "q": "who is a holder in due course", "want": ["ni Section 9"] },
+    { "q": "sentence suspended and bail while the appeal is heard", "want": ["bnss Section 430", "crpc Section 389"] },
+    { "q": "promise to pay a debt that is barred by limitation", "want": ["contract Section 25", "hymavathi Para 6", "hymavathi Para 8", "hymavathi Para 10"] },
+    { "q": "which side carries the burden of proving a fact", "want": ["bsa Section 104", "iea Section 101", "bsa Section 105", "iea Section 102", "bsa Section 106", "iea Section 103"] },
+    { "q": "defence that the drawer did not expect the cheque to bounce", "want": ["ni Section 140"] }
+  ],
+  "hi": [
+    { "q": "चेक का धारक किसे कहते हैं?", "want": ["ni Section 8", "ni Section 9"] },
+    { "q": "बैंक की पर्ची से चेक का अनादर साबित होना", "want": ["ni Section 146"] },
+    { "q": "संक्षिप्त विचारण की प्रक्रिया", "want": ["ni Section 143", "bnss Section 285", "crpc Section 262", "bnss Section 283", "crpc Section 260", "speedy-trial Para 8", "speedy-trial Para 9"] },
+    { "q": "आरोपी यह बचाव नहीं ले सकता कि उसे चेक बाउंस होने का अंदाज़ा नहीं था", "want": ["ni Section 140"] },
+    { "q": "सिक्योरिटी के तौर पर दिया गया चेक", "want": ["sripati-singh Para 16", "sripati-singh Para 17", "sripati-singh Para 21", "dashrathbhai Para 12", "dashrathbhai Para 14", "dashrathbhai Para 15"] },
+    { "q": "खाली चेक पर हस्ताक्षर करके दे दिया", "want": ["bir-singh Para 38", "bir-singh Para 40", "ni Section 20"] },
+    { "q": "शिकायतकर्ता की उधार देने की आर्थिक क्षमता", "want": ["basalingappa Para 24", "basalingappa Para 25", "basalingappa Para 28", "tedhi-singh Para 9", "tedhi-singh Para 10", "ashok-singh Para 22", "kuntegowda Para 6.6", "kuntegowda Para 6.7", "kuntegowda Para 4.1"] },
+    { "q": "देरी से दायर शिकायत के लिए पर्याप्त कारण", "want": ["ni Section 142", "nagesh Para 13", "nagesh Para 14"] },
+    { "q": "सभी अपराध समझौता योग्य हैं", "want": ["ni Section 147"] },
+    { "q": "नया कानून लागू होने से पहले लंबित मामले", "want": ["bnss Section 531", "bsa Section 170"] }
+  ]
+}

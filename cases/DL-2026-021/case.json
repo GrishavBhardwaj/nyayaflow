@@ -1,0 +1,272 @@
+{
+  "reference": "DL-2026-021",
+  "title": "हरीश वर्मा बनाम नसरीन अख़्तर",
+  "court": "DELHI",
+  "language": "hi",
+  "about": "Hindi papers. The loan is more than seven years old, and the accused says it is time-barred.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "हरीश वर्मा"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "नसरीन अख़्तर"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "249083"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-06-08"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "175000"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "यमुना नमूना बैंक, पटेल नगर शाखा"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-06-12"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "अपर्याप्त राशि"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "10 जनवरी 2019 को दिया गया 1,75,000 रुपये का उधार"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-06-24"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-06-25"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": "2026-06-29"
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "राजधानी नमूना बैंक, पटेल नगर शाखा, दिल्ली"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-08-04"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "249083"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-06-08"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "हरीश वर्मा"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "175000"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "एक लाख पचहत्तर हज़ार मात्र"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "नसरीन अख़्तर"
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "यमुना नमूना बैंक, पटेल नगर शाखा"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "249083"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "175000"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-06-11"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-06-12"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "अपर्याप्त राशि"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-06-24"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "नसरीन अख़्तर"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "249083"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "175000"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "ED453140996IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "नसरीन अख़्तर"
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-06-25"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Item Delivered"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": "2026-06-29"
+        }
+      ]
+    },
+    {
+      "file": "reply.pdf",
+      "type": "REPLY",
+      "expected": [
+        {
+          "key": "reply_date",
+          "item": 1,
+          "value": "2026-07-10"
+        },
+        {
+          "key": "sender_name",
+          "item": 1,
+          "value": "नसरीन अख़्तर"
+        },
+        {
+          "key": "defence_stated",
+          "item": 1,
+          "value": "यह उधार जनवरी 2019 का है और तीन वर्ष से अधिक पुराना होने के कारण कानूनन वसूल नहीं किया जा सकता"
+        },
+        {
+          "key": "amount_already_paid",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "हरीश वर्मा"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "परिवादी"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-08-04"
+        }
+      ]
+    }
+  ]
+}

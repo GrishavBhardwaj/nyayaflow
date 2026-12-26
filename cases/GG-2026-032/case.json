@@ -1,0 +1,303 @@
+{
+  "reference": "GG-2026-032",
+  "title": "Om Prakash Malik v. Renu Thakur",
+  "court": "GURUGRAM",
+  "language": "en",
+  "about": "A cash loan of Rs 9,00,000 is claimed, but the complainant's own tax return shows an income of Rs 1,80,000 and no loan.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "Om Prakash Malik"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "Renu Thakur"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "138860"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-08-03"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "900000"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "Capital Demo Bank, Sector 23 Branch"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-08-07"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "Funds Insufficient"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "a friendly loan of Rs. 9,00,000 given in cash on 15 November 2025, without a written agreement"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-08-24"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-08-25"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": "2026-08-28"
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "Aravalli Demo Bank, Sector 23 Branch, Gurugram"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-10-05"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "138860"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-08-03"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "Om Prakash Malik"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "900000"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "Nine Lakh Only"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "Renu Thakur"
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "Capital Demo Bank, Sector 23 Branch"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "138860"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "900000"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-08-06"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-08-07"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "Funds Insufficient"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-08-24"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "Renu Thakur"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "138860"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "900000"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "EH223811546IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "Renu Thakur"
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-08-25"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Item Delivered"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": "2026-08-28"
+        }
+      ]
+    },
+    {
+      "file": "reply.pdf",
+      "type": "REPLY",
+      "expected": [
+        {
+          "key": "reply_date",
+          "item": 1,
+          "value": "2026-09-07"
+        },
+        {
+          "key": "sender_name",
+          "item": 1,
+          "value": "Renu Thakur"
+        },
+        {
+          "key": "defence_stated",
+          "item": 1,
+          "value": "no loan was ever given, the complainant did not have such a sum to lend, and the cheque was left with the complainant as a member of a savings committee"
+        },
+        {
+          "key": "amount_already_paid",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "Om Prakash Malik"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "Complainant"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "file": "other-paper.pdf",
+      "type": "OTHER_PAPER",
+      "expected": [
+        {
+          "key": "paper_title",
+          "item": 1,
+          "value": "INCOME TAX RETURN, YEAR ENDING 31 MARCH 2026"
+        },
+        {
+          "key": "paper_date",
+          "item": 1,
+          "value": "2026-07-20"
+        },
+        {
+          "key": "signed_by",
+          "item": 1,
+          "value": "Om Prakash Malik"
+        },
+        {
+          "key": "main_statement",
+          "item": 1,
+          "value": "Total income for the year Rs. 1,80,000. Loans and advances given: Nil. Cash in hand on 31 March 2026: Rs. 12,400."
+        },
+        {
+          "key": "amount_stated",
+          "item": 1,
+          "value": "180000"
+        }
+      ]
+    }
+  ]
+}

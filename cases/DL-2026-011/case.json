@@ -1,0 +1,246 @@
+{
+  "reference": "DL-2026-011",
+  "title": "कमला देवी बनाम सुरेश पाल",
+  "court": "DELHI",
+  "language": "hi",
+  "about": "Hindi papers. Cheque presented exactly three months after its date.",
+  "reviewed_by_lawyer": false,
+  "documents": [
+    {
+      "file": "complaint.pdf",
+      "type": "COMPLAINT",
+      "expected": [
+        {
+          "key": "complainant_name",
+          "item": 1,
+          "value": "कमला देवी"
+        },
+        {
+          "key": "accused_name",
+          "item": 1,
+          "value": "सुरेश पाल"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "733019"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-01-08"
+        },
+        {
+          "key": "cheque_amount",
+          "item": 1,
+          "value": "65000"
+        },
+        {
+          "key": "drawee_bank",
+          "item": 1,
+          "value": "यमुना नमूना बैंक, जनकपुरी शाखा"
+        },
+        {
+          "key": "return_memo_date",
+          "item": 1,
+          "value": "2026-04-09"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "अपर्याप्त राशि"
+        },
+        {
+          "key": "liability_basis",
+          "item": 1,
+          "value": "किराये की जमा राशि के 65,000 रुपये की वापसी"
+        },
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-04-18"
+        },
+        {
+          "key": "notice_dispatch_date",
+          "item": 1,
+          "value": "2026-04-20"
+        },
+        {
+          "key": "notice_service_date",
+          "item": 1,
+          "value": "2026-04-23"
+        },
+        {
+          "key": "complainant_bank_branch",
+          "item": 1,
+          "value": "राजधानी नमूना बैंक, जनकपुरी शाखा, दिल्ली"
+        },
+        {
+          "key": "filing_date",
+          "item": 1,
+          "value": "2026-05-25"
+        },
+        {
+          "key": "delay_condonation",
+          "item": 1,
+          "value": null
+        }
+      ]
+    },
+    {
+      "file": "cheque-1.png",
+      "type": "CHEQUE",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "733019"
+        },
+        {
+          "key": "cheque_date",
+          "item": 1,
+          "value": "2026-01-08"
+        },
+        {
+          "key": "payee_name",
+          "item": 1,
+          "value": "कमला देवी"
+        },
+        {
+          "key": "amount_figures",
+          "item": 1,
+          "value": "65000"
+        },
+        {
+          "key": "amount_words",
+          "item": 1,
+          "value": "पैंसठ हज़ार मात्र"
+        },
+        {
+          "key": "drawer_name",
+          "item": 1,
+          "value": "सुरेश पाल"
+        },
+        {
+          "key": "bank_branch",
+          "item": 1,
+          "value": "यमुना नमूना बैंक, जनकपुरी शाखा"
+        }
+      ]
+    },
+    {
+      "file": "return-memo-1.jpg",
+      "type": "RETURN_MEMO",
+      "expected": [
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "733019"
+        },
+        {
+          "key": "amount",
+          "item": 1,
+          "value": "65000"
+        },
+        {
+          "key": "presentation_date",
+          "item": 1,
+          "value": "2026-04-08"
+        },
+        {
+          "key": "memo_date",
+          "item": 1,
+          "value": "2026-04-09"
+        },
+        {
+          "key": "return_reason",
+          "item": 1,
+          "value": "अपर्याप्त राशि"
+        }
+      ]
+    },
+    {
+      "file": "demand-notice.pdf",
+      "type": "DEMAND_NOTICE",
+      "expected": [
+        {
+          "key": "notice_date",
+          "item": 1,
+          "value": "2026-04-18"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "सुरेश पाल"
+        },
+        {
+          "key": "cheque_number",
+          "item": 1,
+          "value": "733019"
+        },
+        {
+          "key": "amount_demanded",
+          "item": 1,
+          "value": "65000"
+        },
+        {
+          "key": "payment_days",
+          "item": 1,
+          "value": "15"
+        }
+      ]
+    },
+    {
+      "file": "postal-proof.png",
+      "type": "POSTAL_PROOF",
+      "expected": [
+        {
+          "key": "tracking_number",
+          "item": 1,
+          "value": "ED452477125IN"
+        },
+        {
+          "key": "addressee_name",
+          "item": 1,
+          "value": "सुरेश पाल"
+        },
+        {
+          "key": "dispatch_date",
+          "item": 1,
+          "value": "2026-04-20"
+        },
+        {
+          "key": "delivery_status",
+          "item": 1,
+          "value": "Item Delivered"
+        },
+        {
+          "key": "delivery_date",
+          "item": 1,
+          "value": "2026-04-23"
+        }
+      ]
+    },
+    {
+      "file": "affidavit.pdf",
+      "type": "AFFIDAVIT",
+      "expected": [
+        {
+          "key": "deponent_name",
+          "item": 1,
+          "value": "कमला देवी"
+        },
+        {
+          "key": "deponent_capacity",
+          "item": 1,
+          "value": "परिवादी"
+        },
+        {
+          "key": "affidavit_date",
+          "item": 1,
+          "value": "2026-05-25"
+        }
+      ]
+    }
+  ]
+}

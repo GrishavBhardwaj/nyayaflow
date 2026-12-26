@@ -1,0 +1,9 @@
+{
+  "CONVICT": {
+    "both": ["ni Section 138", "ni Section 143", "bir-singh Para 28", "bir-singh Para 29", "sanjabij Para 35", "ni Section 148"],
+    "new": ["bnss Section 395", "bnss Section 278"], "old": ["crpc Section 357", "crpc Section 255"]
+  },
+  "ACQUIT": { "both": [], "new": ["bnss Section 278"], "old": ["crpc Section 255"] },
+  "DISMISS": { "both": ["ni Section 142"], "new": ["bnss Section 226"], "old": ["crpc Section 203"] },
+  "PROCEED": { "both": ["ni Section 143", "ni Section 147", "sanjabij Para 38"], "new": ["bnss Section 274"], "old": ["crpc Section 251"] }
+}
