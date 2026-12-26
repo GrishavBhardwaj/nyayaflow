@@ -1,0 +1,21 @@
+.env
+jobs/*
+!jobs/.gitkeep
+jobs-test/
+node_modules/
+target/
+dist/
+test-results/
+playwright-report/
+cases/node_modules/
+.claude/settings.local.json
+logs-test/
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+backend/bin/
+# Downloaded Acts and judgments. The app ships their text; legal_data/build.sh fetches the files again.
+legal_data/files/
+legal_data/work/
